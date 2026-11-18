@@ -14,7 +14,7 @@ Reports marked **(eval)** are the five documents with ground-truth annotations.
 | 5 | Security Bulletin - february 2026.pdf **(eval)** | CERT Vanuatu (CERTVU) — Monthly Security Bulletin, February 2026 | https://cert.gov.vu/index.php/information/security-bulletin/120-february-2026-bulletin |
 | 6 | 2025_Threat_Analysis_2026_Predictions_en.pdf | AhnLab — 2025 Threat Landscape & 2026 Outlook | https://www.ahnlab.com/en/contents/content-center/36029 |
 | 7 | 2026-Cyber-Security-Report.pdf | Check Point Research — Cyber Security Report 2026 | https://research.checkpoint.com/2026/cyber-security-report-2026 |
-| 8 | avc_apts_2026.pdf | AV-Comparatives — APT Detection Coverage 2026 | [LINK] |
+| 8 | avc_apts_2026.pdf | AV-Comparatives — APT Detection Coverage 2026 | https://av-comparatives.org/wp-content/uploads/2026/03/avc_apts_2026.pdf |
 | 9 | CYBER_ASP Cyber Threat Assessment Report_2025_2026_v4.pdf | INTERPOL — Asia and South Pacific Cyber Threat Assessment Report 2025/2026 | https://www.interpol.int/content/download/24327/file/CYBER_ASP%20Cyber%20Threat%20Assessment%20Report_2025_2026_v4.pdf |
 | 10 | Flashpoint_2026_Global_Threat_Intelligence_Report.pdf | Flashpoint | https://go.flashpoint-intel.com/2026-global-threat-intelligence-report |
 | 11 | GRIT-2026-Ransomware-and-Cyber-Threat-Report.pdf | GuidePoint Security (GRIT) | https://www.guidepointsecurity.com/grit-2026-ransomware-and-cyber-threat-report/ |
