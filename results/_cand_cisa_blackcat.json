@@ -1,0 +1,317 @@
+[
+  {
+    "type": "hash",
+    "value": "944153fb9692634d6c70899b83676575",
+    "llm": true,
+    "regex": true,
+    "context": "MD5 hash for ALPHV Windows Encryptor"
+  },
+  {
+    "type": "hash",
+    "value": "341d43d4d5c2e526cadd88ae8da70c1c",
+    "llm": true,
+    "regex": true,
+    "context": "MD5 hash for Anti Virus Tools Killer (363.sys)"
+  },
+  {
+    "type": "hash",
+    "value": "34aac5719824e5f13b80d6fe23cbfa07",
+    "llm": true,
+    "regex": true,
+    "context": "MD5 hash for CobaltStrike BEACON (LMtool.exe)"
+  },
+  {
+    "type": "hash",
+    "value": "eea9ab1f36394769d65909f6ae81834b",
+    "llm": true,
+    "regex": true,
+    "context": "MD5 hash for CobaltStrike BEACON (Info.exe / ConnectivityDiagnos.exe)"
+  },
+  {
+    "type": "hash",
+    "value": "379bf8c60b091974f856f08475a03b04",
+    "llm": true,
+    "regex": true,
+    "context": "MD5 hash for ALPHV Linux Encryptor (him)"
+  },
+  {
+    "type": "hash",
+    "value": "ebca4398e949286cb7f7f6c68c28e838",
+    "llm": true,
+    "regex": true,
+    "context": "MD5 hash for SimpleHelp Remote Management tool (first.exe)"
+  },
+  {
+    "type": "hash",
+    "value": "c04c386b945ccc04627d1a885b500edf",
+    "llm": true,
+    "regex": true,
+    "context": "MD5 hash for Tunneler Tool (conhost.exe)"
+  },
+  {
+    "type": "hash",
+    "value": "824d0e31fd08220a25c06baee1044818",
+    "llm": true,
+    "regex": true,
+    "context": "MD5 hash for Anti Virus Tools Killer (ibmModule.dll)"
+  },
+  {
+    "type": "hash",
+    "value": "61804a029e9b1753d58a6bf0274c25a6",
+    "llm": true,
+    "regex": true,
+    "context": "MD5 hash for MeshCentral Agent (WPEHOSTSVC64.exe)"
+  },
+  {
+    "type": "hash",
+    "value": "83deea3b61b6a734e7e4a566dbb6bffa",
+    "llm": true,
+    "regex": true,
+    "context": "MD5 hash for ScreenConnect & attacker tools installer (deployService.exe)"
+  },
+  {
+    "type": "hash",
+    "value": "8738b8637a20fa65c6e64d84d1cfe570",
+    "llm": true,
+    "regex": true,
+    "context": "MD5 hash for Suspected Proxy Tool (socks32.exe)"
+  },
+  {
+    "type": "hash",
+    "value": "c64300cf8bacc4e42e74715edf3f8c3287a780c9c0a38b0d9675d01e7e231f16",
+    "llm": true,
+    "regex": true,
+    "context": "SHA256 hash for ALPHV Windows Encryptor"
+  },
+  {
+    "type": "hash",
+    "value": "1f5e4e2c78451623cfbf32cf517a92253b7abfe0243297c5ddf7dd1448e460d5",
+    "llm": true,
+    "regex": true,
+    "context": "SHA256 hash for Anti Virus Tools Killer"
+  },
+  {
+    "type": "hash",
+    "value": "3670dd4663adca40f168f3450fa9e7e84bc1a612d78830004020b73bd40fcd71",
+    "llm": true,
+    "regex": true,
+    "context": "SHA256 hash for CobaltStrike BEACON"
+  },
+  {
+    "type": "hash",
+    "value": "af28b78c64a9effe3de0e5ccc778527428953837948d913d64dbd0fa45942021",
+    "llm": true,
+    "regex": true,
+    "context": "SHA256 hash for CobaltStrike BEACON"
+  },
+  {
+    "type": "hash",
+    "value": "bbfe7289de6ab1f374d0bcbeecf31cad2333b0928ea883ca13b9e733b58e27b1",
+    "llm": true,
+    "regex": true,
+    "context": "SHA256 hash for ALPHV Linux Encryptor"
+  },
+  {
+    "type": "hash",
+    "value": "5d1df950b238825a36fa6204d1a2935a5fbcfe2a5991a7fc69c74f476df67905",
+    "llm": true,
+    "regex": true,
+    "context": "SHA256 hash for SimpleHelp Remote Management tool"
+  },
+  {
+    "type": "hash",
+    "value": "bd9edc3bf3d45e3cdf5236e8f8cd57a95ca3b41f61e4cd5c6c0404a83519058e",
+    "llm": true,
+    "regex": true,
+    "context": "SHA256 hash for Tunneler Tool"
+  },
+  {
+    "type": "hash",
+    "value": "732e24cb5d7ab558effc6dc88854f756016352c923ff5155dcb2eece35c19bc0",
+    "llm": true,
+    "regex": true,
+    "context": "SHA256 hash for Anti Virus Tools Killer"
+  },
+  {
+    "type": "hash",
+    "value": "3dd0f674526f30729bced4271e6b7eb0bb890c52",
+    "llm": true,
+    "regex": true,
+    "context": "SHA1 hash for ALPHV Windows Encryptor"
+  },
+  {
+    "type": "hash",
+    "value": "d6d442e8b3b0aef856ac86391e4a57bcb93c19ad",
+    "llm": true,
+    "regex": true,
+    "context": "SHA1 hash for Anti Virus Tools Killer"
+  },
+  {
+    "type": "hash",
+    "value": "6b52543e4097f7c39cc913d55c0044fcf673f6fc",
+    "llm": true,
+    "regex": true,
+    "context": "SHA1 hash for CobaltStrike BEACON"
+  },
+  {
+    "type": "hash",
+    "value": "004ba0454feb2c4033ff0bdb2ff67388af0c41b6",
+    "llm": true,
+    "regex": true,
+    "context": "SHA1 hash for CobaltStrike BEACON"
+  },
+  {
+    "type": "hash",
+    "value": "430bd437162d4c60227288fa6a82cde8a5f87100",
+    "llm": true,
+    "regex": true,
+    "context": "SHA1 hash for SimpleHelp Remote Management tool"
+  },
+  {
+    "type": "hash",
+    "value": "1376ac8b5a126bb163423948bd1c7f861b4bfe32",
+    "llm": true,
+    "regex": true,
+    "context": "SHA1 hash for Tunneler Tool"
+  },
+  {
+    "type": "hash",
+    "value": "380f941f8047904607210add4c6da2da8f8cd398",
+    "llm": true,
+    "regex": true,
+    "context": "SHA1 hash for Anti Virus Tools Killer"
+  },
+  {
+    "type": "domain",
+    "value": "resources.docusong.com",
+    "llm": true,
+    "regex": true,
+    "context": "Domain resources.docusong[.]com Command and Control Server"
+  },
+  {
+    "type": "domain",
+    "value": "fisa99.screenconnect.com",
+    "llm": true,
+    "regex": true,
+    "context": "Domain Fisa99.screenconnect[.]com ScreenConnect Remote Access"
+  },
+  {
+    "type": "ipv4",
+    "value": "5.199.168.24",
+    "llm": true,
+    "regex": true,
+    "context": "IP Address 5.199.168.24 Command and Control Server"
+  },
+  {
+    "type": "ipv4",
+    "value": "91.92.254.193",
+    "llm": true,
+    "regex": true,
+    "context": "IP Address 91.92.254.193 SimpleHelp Remote Access"
+  },
+  {
+    "type": "domain",
+    "value": "pcrendal.com",
+    "llm": true,
+    "regex": true,
+    "context": "Domain pcrendal[.]com Command and Control Server"
+  },
+  {
+    "type": "domain",
+    "value": "instance-qqemas-relay.screenconnect.com",
+    "llm": true,
+    "regex": false,
+    "context": "Domain instance-qqemas-relay[.]screenconnect[.]com ScreenConnect Remote Access"
+  },
+  {
+    "type": "domain",
+    "value": "instance-rbjvws-relay.screenconnect.com",
+    "llm": true,
+    "regex": false,
+    "context": "Domain instance-rbjvws-relay.screenconnect[.]com ScreenConnect Remote Access"
+  },
+  {
+    "type": "ipv4",
+    "value": "5.199.168.233",
+    "llm": true,
+    "regex": true,
+    "context": "IP Address 5.199.168[.]233 IP Address used by Threat Actor"
+  },
+  {
+    "type": "ipv4",
+    "value": "92.223.89.55",
+    "llm": true,
+    "regex": true,
+    "context": "IP Address 92.223.89[.]55 IP Address used by Threat Actor"
+  },
+  {
+    "type": "ipv4",
+    "value": "185.195.59.218",
+    "llm": true,
+    "regex": true,
+    "context": "IP Address 185.195.59[.]218 IP Address used by Threat Actor"
+  },
+  {
+    "type": "ipv4",
+    "value": "51.159.103.112",
+    "llm": true,
+    "regex": true,
+    "context": "IP Address 51.159.103[.]112 IP Address used by Threat Actor"
+  },
+  {
+    "type": "ipv4",
+    "value": "45.32.141.168",
+    "llm": true,
+    "regex": true,
+    "context": "IP Address 45.32.141[.]168 Command and Control Server"
+  },
+  {
+    "type": "ipv4",
+    "value": "45.77.0.92",
+    "llm": true,
+    "regex": true,
+    "context": "IP Address 45.77.0[.]92 Command and Control Server"
+  },
+  {
+    "type": "email",
+    "value": "report@cisa.dhs.gov",
+    "llm": false,
+    "regex": true,
+    "context": "...es or technical assistance related to these threats, contact CISA at report@cisa.dhs.gov. This document is marked TLP:CLEAR. Disclosure is not limited. Sourc..."
+  },
+  {
+    "type": "domain",
+    "value": "stopransomware.gov",
+    "llm": false,
+    "regex": true,
+    "context": "...omise (IOCs) to help organizations protect against ransomware. Visit stopransomware.gov to see all #StopRansomware advisories and to learn more about other..."
+  },
+  {
+    "type": "domain",
+    "value": "mega.nz",
+    "llm": false,
+    "regex": true,
+    "context": "...domain controller, the logs are cleared on the exchange server. Then Mega.nz or Dropbox are used to move, exfiltrate, and/or download victim data..."
+  },
+  {
+    "type": "domain",
+    "value": "relay.screenconnect.com",
+    "llm": false,
+    "regex": true,
+    "context": "...pcrendal[.]com Command and Control Server Domain instance-qqemas- relay[.]screenconnect[.]com ScreenConnect Remote Access Domain instance-rbjvws- relay.screenco..."
+  },
+  {
+    "type": "email",
+    "value": "report@cisa.gov",
+    "llm": false,
+    "regex": true,
+    "context": "...mise or phishing incident to CISA via CISA’s 24/7 Operations Center (report@cisa.gov or 888-282-0870). State, local, tribal, or territorial government ent..."
+  },
+  {
+    "type": "email",
+    "value": "soc@cisecurity.org",
+    "llm": false,
+    "regex": true,
+    "context": "...ibal, or territorial government entities can also report to MS-ISAC (SOC@cisecurity.org or 866-787-4722). 6. To report spoofing or phishing attempts (or to..."
+  }
+]

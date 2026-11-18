@@ -1,0 +1,242 @@
+{
+  "file_name": "Iranian_APT_TTP_Report_2026.pdf",
+  "total_iocs": 28,
+  "iocs_by_type": {
+    "cve": 26,
+    "md5": 0,
+    "sha1": 0,
+    "sha256": 0,
+    "ipv4": 0,
+    "ipv6": 0,
+    "domain": 2,
+    "url": 0,
+    "email": 0
+  },
+  "iocs": [
+    {
+      "type": "domain",
+      "value": "horizon3.ai",
+      "page_number": 1,
+      "source": "pdf_text",
+      "context": "IRANIAN APT THREAT INTELLIGENCE REPORT | TLP: WHITE | Horizon3.ai | March 2026 IRANIAN APT THREAT INTELLIGENCE REPORT...",
+      "confidence": "medium"
+    },
+    {
+      "type": "cve",
+      "value": "CVE-2024-30088",
+      "page_number": 4,
+      "source": "pdf_text",
+      "context": "...e East, US, Europe, India, Iraq Notable Campaigns (2023–2025): • CVE-2024-30088 Exploitation — Windows Kernel TOCTOU race condition (CVSS 7.0) exploi...",
+      "confidence": "high"
+    },
+    {
+      "type": "cve",
+      "value": "CVE-2017-11882",
+      "page_number": 4,
+      "source": "pdf_text",
+      "context": "...1566.001 Spearphishing Attachment Malicious Office docs exploiting CVE-2017-11882 Horizon3.ai — Threat Research — March 2026 — Page 4",
+      "confidence": "high"
+    },
+    {
+      "type": "cve",
+      "value": "CVE-2019-0604",
+      "page_number": 5,
+      "source": "pdf_text",
+      "context": "...17-11882 — Microsoft Office Equation Editor memory corruption RCE • CVE-2019-0604 — Microsoft SharePoint RCE • CVE-2020-0688 — Microsoft Exchange Ser...",
+      "confidence": "high"
+    },
+    {
+      "type": "cve",
+      "value": "CVE-2020-0688",
+      "page_number": 5,
+      "source": "pdf_text",
+      "context": "...emory corruption RCE • CVE-2019-0604 — Microsoft SharePoint RCE • CVE-2020-0688 — Microsoft Exchange Server EoP • CVE-2021-26855 — Microsoft Exchan...",
+      "confidence": "high"
+    },
+    {
+      "type": "cve",
+      "value": "CVE-2021-26855",
+      "page_number": 5,
+      "source": "pdf_text",
+      "context": "...SharePoint RCE • CVE-2020-0688 — Microsoft Exchange Server EoP • CVE-2021-26855 — Microsoft Exchange Server SSRF (ProxyLogon) — part of web shell de...",
+      "confidence": "high"
+    },
+    {
+      "type": "domain",
+      "value": "temp.zagros",
+      "page_number": 5,
+      "source": "pdf_text",
+      "context": "...own as: Static Kitten, MERCURY, Earth Vetala, Mango Sandstorm, TA450, TEMP.Zagros Affiliation: Ministry of Intelligence and Security (MOIS) | Active S...",
+      "confidence": "medium"
+    },
+    {
+      "type": "cve",
+      "value": "CVE-2024-55591",
+      "page_number": 6,
+      "source": "pdf_text",
+      "context": "...OneDrive updater processes (VAXOne). • Fortinet Mass Exploitation — CVE-2024-55591 (CVSS 9.8), CVE-2024-23113 (CVSS 9.8), CVE-2022-42475 for edge devic...",
+      "confidence": "high"
+    },
+    {
+      "type": "cve",
+      "value": "CVE-2024-23113",
+      "page_number": 6,
+      "source": "pdf_text",
+      "context": "...(VAXOne). • Fortinet Mass Exploitation — CVE-2024-55591 (CVSS 9.8), CVE-2024-23113 (CVSS 9.8), CVE-2022-42475 for edge device RCE. • N-able N-central...",
+      "confidence": "high"
+    },
+    {
+      "type": "cve",
+      "value": "CVE-2022-42475",
+      "page_number": 6,
+      "source": "pdf_text",
+      "context": "...Exploitation — CVE-2024-55591 (CVSS 9.8), CVE-2024-23113 (CVSS 9.8), CVE-2022-42475 for edge device RCE. • N-able N-central Exploitation (2025) — CVE-2...",
+      "confidence": "high"
+    },
+    {
+      "type": "cve",
+      "value": "CVE-2025-9316",
+      "page_number": 6,
+      "source": "pdf_text",
+      "context": "...42475 for edge device RCE. • N-able N-central Exploitation (2025) — CVE-2025-9316 mass exploitation against Managed Service Providers (MSPs). • Chro...",
+      "confidence": "high"
+    },
+    {
+      "type": "cve",
+      "value": "CVE-2023-27350",
+      "page_number": 7,
+      "source": "pdf_text",
+      "context": "...6 — N-able N-central RCE — mass exploitation against MSPs in 2025 • CVE-2023-27350 — PaperCut NG/MF unauthenticated RCE (CVSS 9.8) — exploited 2023 •...",
+      "confidence": "high"
+    },
+    {
+      "type": "cve",
+      "value": "CVE-2020-1472",
+      "page_number": 7,
+      "source": "pdf_text",
+      "context": "...22-42475 — Fortinet FortiOS SSL-VPN buffer overﬂow RCE (CVSS 9.3) • CVE-2020-1472 — Zerologon, Windows Netlogon EoP to domain compromise (CVSS 10.0) 3...",
+      "confidence": "high"
+    },
+    {
+      "type": "cve",
+      "value": "CVE-2017-11774",
+      "page_number": 8,
+      "source": "pdf_text",
+      "context": "...INTELLIGENCE REPORT | TLP: WHITE | Horizon3.ai | March 2026 • CVE-2017-11774 — Microsoft Outlook home page property RCE (persistence mechanism) •...",
+      "confidence": "high"
+    },
+    {
+      "type": "cve",
+      "value": "CVE-2018-20250",
+      "page_number": 8,
+      "source": "pdf_text",
+      "context": "...Microsoft Outlook home page property RCE (persistence mechanism) • CVE-2018-20250 — WinRAR ACE archive code execution 4. APT35 / Charming Kitten / Min...",
+      "confidence": "high"
+    },
+    {
+      "type": "cve",
+      "value": "CVE-2019-11510",
+      "page_number": 10,
+      "source": "pdf_text",
+      "context": "...— Fox Kitten is Iran's primary VPN/edge exploitation specialist: • CVE-2019-11510 — Pulse Connect Secure arbitrary ﬁle read, pre-auth credential theft...",
+      "confidence": "high"
+    },
+    {
+      "type": "cve",
+      "value": "CVE-2019-19781",
+      "page_number": 10,
+      "source": "pdf_text",
+      "context": "...Secure arbitrary ﬁle read, pre-auth credential theft (CVSS 10.0) • CVE-2019-19781 — Citrix NetScaler ADC/Gateway path traversal to RCE (CVSS 9.8) • C...",
+      "confidence": "high"
+    },
+    {
+      "type": "cve",
+      "value": "CVE-2020-5902",
+      "page_number": 10,
+      "source": "pdf_text",
+      "context": "...1 — Citrix NetScaler ADC/Gateway path traversal to RCE (CVSS 9.8) • CVE-2020-5902 — F5 BIG-IP TMUI RCE (CVSS 9.8) • CVE-2022-1388 — F5 BIG-IP iContro...",
+      "confidence": "high"
+    },
+    {
+      "type": "cve",
+      "value": "CVE-2022-1388",
+      "page_number": 10,
+      "source": "pdf_text",
+      "context": "...RCE (CVSS 9.8) • CVE-2020-5902 — F5 BIG-IP TMUI RCE (CVSS 9.8) • CVE-2022-1388 — F5 BIG-IP iControl REST API authentication bypass to RCE (CVSS 9.8)...",
+      "confidence": "high"
+    },
+    {
+      "type": "cve",
+      "value": "CVE-2023-3519",
+      "page_number": 10,
+      "source": "pdf_text",
+      "context": "...BIG-IP iControl REST API authentication bypass to RCE (CVSS 9.8) • CVE-2023-3519 — Citrix NetScaler ADC/Gateway unauthenticated RCE (CVSS 9.8) • CVE...",
+      "confidence": "high"
+    },
+    {
+      "type": "cve",
+      "value": "CVE-2024-21887",
+      "page_number": 10,
+      "source": "pdf_text",
+      "context": "...519 — Citrix NetScaler ADC/Gateway unauthenticated RCE (CVSS 9.8) • CVE-2024-21887 — Ivanti Connect Secure command injection (CVSS 9.1); paired with CV...",
+      "confidence": "high"
+    },
+    {
+      "type": "cve",
+      "value": "CVE-2024-21893",
+      "page_number": 10,
+      "source": "pdf_text",
+      "context": "...87 — Ivanti Connect Secure command injection (CVSS 9.1); paired with CVE-2024-21893 (SSRF, CVSS 8.2) • CVE-2024-3400 — Palo Alto PAN-OS GlobalProtect O...",
+      "confidence": "high"
+    },
+    {
+      "type": "cve",
+      "value": "CVE-2024-3400",
+      "page_number": 10,
+      "source": "pdf_text",
+      "context": "...njection (CVSS 9.1); paired with CVE-2024-21893 (SSRF, CVSS 8.2) • CVE-2024-3400 — Palo Alto PAN-OS GlobalProtect OS command injection (CVSS 10.0)...",
+      "confidence": "high"
+    },
+    {
+      "type": "cve",
+      "value": "CVE-2023-30799",
+      "page_number": 14,
+      "source": "pdf_text",
+      "context": "...osoft, Mandiant, CrowdStrike, and Palo Alto Unit42. Note on MikroTik CVE-2023-30799: this is an authenticated privilege escalation (requires admin creden...",
+      "confidence": "high"
+    },
+    {
+      "type": "cve",
+      "value": "CVE-2022-40684",
+      "page_number": 15,
+      "source": "pdf_text",
+      "context": "...Fortinet FortiOS SSL-VPN Buffer Overﬂow RCE 9.3 MuddyWater Yes CVE-2022-40684 Fortinet FortiOS/FGT/FS M Auth Bypass 9.8 Multiple Yes CVE-202...",
+      "confidence": "high"
+    },
+    {
+      "type": "cve",
+      "value": "CVE-2021-44228",
+      "page_number": 15,
+      "source": "pdf_text",
+      "context": "...22-1388 F5 BIG-IP iControl Auth Bypass RCE 9.8 Fox Kitten Yes CVE-2021-44228 Apache Log4j (Log4Shell) RCE via JNDI Injection 10.0 IRGC-Affil...",
+      "confidence": "high"
+    },
+    {
+      "type": "cve",
+      "value": "CVE-2021-34473",
+      "page_number": 15,
+      "source": "pdf_text",
+      "context": "...4j (Log4Shell) RCE via JNDI Injection 10.0 IRGC-Affiliated Yes CVE-2021-34473 CVE-2021-26855 MS Exchange (ProxyLogon) SSRF → RCE Cha...",
+      "confidence": "high"
+    },
+    {
+      "type": "cve",
+      "value": "CVE-2021-36260",
+      "page_number": 19,
+      "source": "pdf_text",
+      "context": "...) Multiple (C2 relay) MEDIUM HIKVISION IP Cameras Default Creds, CVE-2021-36260 CyberAv3ngers MEDIUM PaperCut NG/MF CVE-2023-27350 MuddyWater M...",
+      "confidence": "high"
+    }
+  ],
+  "processing_time_seconds": 0.159
+}

@@ -1,0 +1,93 @@
+[
+  {
+    "filename": "Security Bulletin - february 2026.pdf",
+    "total_chunks": 6,
+    "iocs": [
+      {
+        "type": "cve",
+        "value": "CVE-2026-21902",
+        "context": "The security issue is identified as CVE-2026-21902 and is caused by incorrect permission assignment in the 'On-Box Anomaly Detection' framework",
+        "confidence": "high"
+      },
+      {
+        "type": "cve",
+        "value": "CVE-2026-20127",
+        "context": "Cisco is warning that a critical authentication bypass vulnerability in Cisco Catalyst SD-WAN, tracked as CVE-2026-20127, was actively exploited in zero-day attacks",
+        "confidence": "high"
+      },
+      {
+        "type": "cve",
+        "value": "CVE-2026-22769",
+        "context": "Mandiant and Google Threat Intelligence Group (GTIG) have identified the zero-day exploitation of a high-risk vulnerability in Dell RecoverPoint for Virtual Machines, tracked as CVE-2026-22769, with a CVSSv3.1 score of 10.0.",
+        "confidence": "high"
+      },
+      {
+        "type": "cve",
+        "value": "CVE-2026-0488",
+        "context": "The first critical security note released on SAP's February 2026 security patch day addresses CVE-2026-0488 (CVSS score of 9.9), a code injection bug in CRM and S/4HANA.",
+        "confidence": "high"
+      },
+      {
+        "type": "cve",
+        "value": "CVE-2026-1731",
+        "context": "Tracked as CVE-2026-1731, this pre-authentication remote code execution vulnerability stems from an OS command injection weakness discovered by Harsh Jaiswal and the Hacktron AI team.",
+        "confidence": "high"
+      },
+      {
+        "type": "url",
+        "value": "https://novee.security/blog/from-pdf-to-pwn-scalable-0day-discovery-in-pdf-engines-and-services-using-multi-agent-llms-2/",
+        "context": "CERTVU recommends all users and organizations to read this vulnerability and follow the mitigation steps. https://novee.security/blog/from-pdf-to-pwn-scalable-0day-discovery-in-pdf-engines-and-services-using-multi-agent-llms-2/",
+        "confidence": "medium"
+      },
+      {
+        "type": "url",
+        "value": "https://cloud.google.com/blog/topics/threat-intelligence/unc6201-exploiting-dell-recoverpoint-zero-day/",
+        "context": "CERTVU recommends all users and organizations to read this Vulnerability and follow the mitigation steps. https://cloud.google.com/blog/topics/threat-intelligence/unc6201-exploiting-dell-recoverpoint-zero-day/",
+        "confidence": "medium"
+      },
+      {
+        "type": "url",
+        "value": "https://www.wordfence.com/blog/2026/02/800000-wordpress-sites-affected-by-arbitrary-file-upload-vulnerability-in-wpvivid-backup-wordpress-plugin/",
+        "context": "CERTVU recommends all users and organizations to read this Vulnerability and follow the mitigation steps. https://www.wordfence.com/blog/2026/02/800000-wordpress-sites-affected-by-arbitrary-file-upload-vulnerability-in-wpvivid-backup-wordpress-plugin/",
+        "confidence": "medium"
+      },
+      {
+        "type": "url",
+        "value": "https://www.securityweek.com/sap-patches-critical-crm-s-4hana-netweaver-vulnerabilities/",
+        "context": "CERTVU recommends all users and organizations to read this Vulnerability and follow the mitigation steps. https://www.securityweek.com/sap-patches-critical-crm-s-4hana-netweaver-vulnerabilities/",
+        "confidence": "medium"
+      },
+      {
+        "type": "url",
+        "value": "https://www.bleepingcomputer.com/news/security/beyondtrust-warns-of-critical-rce-flaw-in-remote-support-software/",
+        "context": "CERTVU recommends all users and organizations to read this Vulnerability and follow the mitigation steps. https://www.bleepingcomputer.com/news/security/beyondtrust-warns-of-critical-rce-flaw-in-remote-support-software/",
+        "confidence": "medium"
+      },
+      {
+        "type": "cve",
+        "value": "CVE-2025-22225",
+        "context": "https://securityaffairs.com/187637/security/cve-2025-22225-in-vmware-esxi-now-used-in-active-ransomware-attacks.html",
+        "confidence": "high"
+      },
+      {
+        "type": "url",
+        "value": "https://sec.cloudapps.cisco.com/security/center/content/CiscoSecurityAdvisory/cisco-sa-sdwan-rpa-EHchtZk",
+        "context": "https://sec.cloudapps.cisco.com/security/center/content/CiscoSecurityAdvisory/cisco-sa-sdwan-rpa-EHchtZk",
+        "confidence": "medium"
+      },
+      {
+        "type": "url",
+        "value": "https://blog.talosintelligence.com/uat-8616-sd-wan/",
+        "context": "https://blog.talosintelligence.com/uat-8616-sd-wan/",
+        "confidence": "medium"
+      },
+      {
+        "type": "url",
+        "value": "https://hackread.com/google-ads-claude-ai-macsync-malware-clickfix/",
+        "context": "https://hackread.com/google-ads-claude-ai-macsync-malware-clickfix/",
+        "confidence": "medium"
+      }
+    ],
+    "processing_time_seconds": 26.135
+  }
+]

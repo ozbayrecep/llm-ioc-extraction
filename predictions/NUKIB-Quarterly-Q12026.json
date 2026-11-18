@@ -1,0 +1,19 @@
+{
+  "filename": "NUKIB-Quarterly-Q12026.pdf",
+  "total_chunks": 3,
+  "iocs": [
+    {
+      "type": "email",
+      "value": "komunikace@nukib.gov.cz",
+      "context": "Comments and suggestions for improving the report can be sent to komunikace@nukib.gov.cz.",
+      "confidence": "low"
+    },
+    {
+      "type": "cve",
+      "value": "CVE-2026-21509",
+      "context": "The campaign exploited the CVE 2026 21509 vulnerability in Microsoft Office, enabling attackers to bypass security mechanisms, distribute modified documents, and execute malicious commands.",
+      "confidence": "medium"
+    }
+  ],
+  "processing_time_seconds": 16.177
+}

@@ -1,0 +1,127 @@
+{
+  "filename": "2026-Cyber-Security-Report.pdf",
+  "total_chunks": 31,
+  "iocs": [
+    {
+      "type": "cve",
+      "value": "CVE-2025-61882",
+      "context": "multiple Oracle E‑Business Suite zero‑day vulnerabilities were exploited in the wild, including CVE‑2025‑61882 and CVE‑2025‑61884.",
+      "confidence": "high"
+    },
+    {
+      "type": "cve",
+      "value": "CVE-2025-61884",
+      "context": "multiple Oracle E‑Business Suite zero‑day vulnerabilities were exploited in the wild, including CVE‑2025‑61882 and CVE‑2025‑61884.",
+      "confidence": "high"
+    },
+    {
+      "type": "domain",
+      "value": "checkpoint.com",
+      "context": "Check Point Research (CPR) recorded more than a 1,200 percent surge in exploitation attempts",
+      "confidence": "low"
+    },
+    {
+      "type": "cve",
+      "value": "CVE-2025-0282",
+      "context": "These operations exploited Ivanti Secure VPN zero-day vulnerabilities, including CVE-2025-0282 and CVE-2025-22457, to deploy custom platform-specific SPAWN malware.",
+      "confidence": "high"
+    },
+    {
+      "type": "cve",
+      "value": "CVE-2025-22457",
+      "context": "These operations exploited Ivanti Secure VPN zero-day vulnerabilities, including CVE-2025-0282 and CVE-2025-22457, to deploy custom platform-specific SPAWN malware.",
+      "confidence": "high"
+    },
+    {
+      "type": "cve",
+      "value": "CVE-2025-59287",
+      "context": "One of the clearest examples of the rapid weaponization cycle is CVE‑2025‑59287, a remote code execution vulnerability in Windows Server Update Services (WSUS).",
+      "confidence": "high"
+    },
+    {
+      "type": "cve",
+      "value": "CVE-2025-21590",
+      "context": "Disclosure of UNC3886 exploiting CVE-2025-21590 in Juniper routers",
+      "confidence": "high"
+    },
+    {
+      "type": "cve",
+      "value": "CVE-2025-20333",
+      "context": "UAT4356 campaign disclosed exploiting CVE-2025-20333 and CVE-2025-20362 against Cisco ASA-5500-X firewalls",
+      "confidence": "high"
+    },
+    {
+      "type": "cve",
+      "value": "CVE-2025-20362",
+      "context": "UAT4356 campaign disclosed exploiting CVE-2025-20333 and CVE-2025-20362 against Cisco ASA-5500-X firewalls",
+      "confidence": "high"
+    },
+    {
+      "type": "cve",
+      "value": "CVE-2025-20393",
+      "context": "UAT-9686 campaign disclosure against Cisco appliances (CVE-2025-20393)",
+      "confidence": "high"
+    },
+    {
+      "type": "cve",
+      "value": "CVE-2024-40766",
+      "context": "This spike was largely tied to ongoing abuse of CVE-2024-40766. This year-old access control vulnerability allows local user passwords carried over during migrations to remain valid.",
+      "confidence": "high"
+    },
+    {
+      "type": "cve",
+      "value": "CVE-2024-21762",
+      "context": "The group was observed exploiting CVE-2024-21762 and CVE-2024-55591, which affected FortiOS and FortiProxy SSL VPN devices.",
+      "confidence": "high"
+    },
+    {
+      "type": "cve",
+      "value": "CVE-2024-55591",
+      "context": "The group was observed exploiting CVE-2024-21762 and CVE-2024-55591, which affected FortiOS and FortiProxy SSL VPN devices.",
+      "confidence": "high"
+    },
+    {
+      "type": "cve",
+      "value": "CVE-2025-24472",
+      "context": "The group exploited CVE-2024-55591 and CVE-2025-24472, both of which allow unauthenticated attackers to gain super-admin privileges on vulnerable FortiOS devices.",
+      "confidence": "high"
+    },
+    {
+      "type": "cve",
+      "value": "CVE-2025-49704",
+      "context": "ToolShell is a set of SharePoint on-premise vulnerabilities involving CVE-2025-49704 and CVE-2025-49706",
+      "confidence": "high"
+    },
+    {
+      "type": "cve",
+      "value": "CVE-2025-49706",
+      "context": "ToolShell is a set of SharePoint on-premise vulnerabilities involving CVE-2025-49704 and CVE-2025-49706",
+      "confidence": "high"
+    },
+    {
+      "type": "cve",
+      "value": "CVE-2025-53770",
+      "context": "with later variants designated as CVE-2025-53770 and CVE-2025-53771",
+      "confidence": "high"
+    },
+    {
+      "type": "cve",
+      "value": "CVE-2025-53771",
+      "context": "with later variants designated as CVE-2025-53770 and CVE-2025-53771",
+      "confidence": "high"
+    },
+    {
+      "type": "cve",
+      "value": "CVE-2025-3248",
+      "context": "a critical remote-code execution vulnerability (CVE-2025-3248) was disclosed in Langflow, a popular open-source visual framework for building and deploying AI workflows",
+      "confidence": "high"
+    },
+    {
+      "type": "cve",
+      "value": "CVE-2025-55182",
+      "context": "CVE-2025-55182, known as React2Shell, is a critical remote code execution vulnerability in React Server Components (RSC)",
+      "confidence": "high"
+    }
+  ],
+  "processing_time_seconds": 81.863
+}

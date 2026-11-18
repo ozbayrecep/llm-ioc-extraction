@@ -1,0 +1,21 @@
+# Gizli anahtarlar
+.env
+
+# Python gecici dosyalari
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# PyCharm ayarlari
+.idea/
+
+# Rapor PDF'leri (telifli; linkler reports.md'de)
+reports/
+*.pdf
+
+# Loglar
+*.log
+
+# Kodlama asistani ayarlari
+.claude/

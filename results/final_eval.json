@@ -1,0 +1,80 @@
+{
+  "per_type": {
+    "ipv4": {
+      "P": 0.8181818181818182,
+      "R": 1.0,
+      "F1": 0.9,
+      "TP": 9,
+      "FP": 2,
+      "FN": 0
+    },
+    "domain": {
+      "P": 1.0,
+      "R": 0.8518518518518519,
+      "F1": 0.92,
+      "TP": 23,
+      "FP": 0,
+      "FN": 4
+    },
+    "url": {
+      "P": 0.5517241379310345,
+      "R": 1.0,
+      "F1": 0.7111111111111111,
+      "TP": 16,
+      "FP": 13,
+      "FN": 0
+    },
+    "hash": {
+      "P": 1.0,
+      "R": 0.8390804597701149,
+      "F1": 0.9125,
+      "TP": 73,
+      "FP": 0,
+      "FN": 14
+    },
+    "cve": {
+      "P": 1.0,
+      "R": 0.978021978021978,
+      "F1": 0.9888888888888888,
+      "TP": 89,
+      "FP": 0,
+      "FN": 2
+    },
+    "registry": {
+      "P": 1.0,
+      "R": 1.0,
+      "F1": 1.0,
+      "TP": 1,
+      "FP": 0,
+      "FN": 0
+    }
+  },
+  "macro": {
+    "P": 0.8949843260188088,
+    "R": 0.9448257149406575,
+    "F1": 0.9054166666666666
+  },
+  "micro": {
+    "P": 0.9336283185840708,
+    "R": 0.9134199134199135,
+    "F1": 0.9234135667396062,
+    "TP": 211,
+    "FP": 15,
+    "FN": 20
+  },
+  "documents_evaluated": 5,
+  "unmatched": [
+    "2025_Threat_Analysis_2026_Predictions_en.pdf",
+    "2026-Cyber-Security-Report.pdf",
+    "avc_apts_2026.pdf",
+    "CYBER_ASP Cyber Threat Assessment Report_2025_2026_v4.pdf",
+    "Flashpoint_2026_Global_Threat_Intelligence_Report.pdf",
+    "GRIT-2026-Ransomware-and-Cyber-Threat-Report.pdf",
+    "Iranian_APT_TTP_Report_2026.pdf",
+    "NUKIB-Quarterly-Q12026.pdf",
+    "Reversec-Threat_reality_report-Q2-2026.pdf",
+    "Sophos-Threat-Report-2025.pdf",
+    "Threat Group Card - Volt Typhoon.pdf",
+    "threat-intelligence-advisory-17-mar-2026.pdf"
+  ]
+}

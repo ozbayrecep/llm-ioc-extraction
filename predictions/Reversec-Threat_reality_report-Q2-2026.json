@@ -1,0 +1,85 @@
+{
+  "filename": "Reversec-Threat_reality_report-Q2-2026.pdf",
+  "total_chunks": 13,
+  "iocs": [
+    {
+      "type": "cve",
+      "value": "CVE-2023-34362",
+      "context": "This model was established through the exploitation of MOVEit Transfer and has since expanded to additional enterprise technologies",
+      "confidence": "medium"
+    },
+    {
+      "type": "url",
+      "value": "https://www.okta.com/blog/threat-intelligence/phishing-kits-adapt-to-the-script-of-callers/",
+      "context": "Okta has warned that adversaries are leveraging custom voice-based phishing (vishing) kits to steal SSO credentials for data theft from Okta, Microsoft, and Google accounts.",
+      "confidence": "medium"
+    },
+    {
+      "type": "url",
+      "value": "https://cloud.google.com/blog/topics/threat-intelligence/voice-phishing-data-extortion",
+      "context": "Google Threat Intelligence (GTIG) reported a wave of recent cybercriminal activity relying on sophisticated vishing tactics in which threat actors place phone calls to victim organizations' employees.",
+      "confidence": "medium"
+    },
+    {
+      "type": "url",
+      "value": "https://reliaquest.com/blog/threat-spotlight-shinyhunters-fast-tracks-saas-access-subdomain-impersonation/",
+      "context": "Vishing is an increasingly popular tactic in social engineering campaigns abused by threat actors with varying capabilities, from malicious insiders to organized cybercriminal groups.",
+      "confidence": "medium"
+    },
+    {
+      "type": "cve",
+      "value": "CVE-2025-5182",
+      "context": "The maximum-severity vulnerability, tracked as CVE-2025-5182, dubbed 'React2Shell', is a critical unauthenticated remote code execution (RCE) flaw that stems from how React decodes payloads sent to Server Function endpoints.",
+      "confidence": "high"
+    },
+    {
+      "type": "cve",
+      "value": "CVE-2025-55182",
+      "context": "After the initial disclosure of CVE-2025-55182, three additional React vulnerabilities were identified. CVE-2025-66478 was marked as a duplicate of CVE-2025-55182.",
+      "confidence": "high"
+    },
+    {
+      "type": "cve",
+      "value": "CVE-2025-55183",
+      "context": "After the initial disclosure of CVE-2025-55182, three additional React vulnerabilities were identified: CVE-2025-55183, CVE-2025-55184, and CVE-2025-67779.",
+      "confidence": "high"
+    },
+    {
+      "type": "cve",
+      "value": "CVE-2025-55184",
+      "context": "After the initial disclosure of CVE-2025-55182, three additional React vulnerabilities were identified: CVE-2025-55183, CVE-2025-55184, and CVE-2025-67779.",
+      "confidence": "high"
+    },
+    {
+      "type": "cve",
+      "value": "CVE-2025-67779",
+      "context": "After the initial disclosure of CVE-2025-55182, three additional React vulnerabilities were identified: CVE-2025-55183, CVE-2025-55184, and CVE-2025-67779.",
+      "confidence": "high"
+    },
+    {
+      "type": "cve",
+      "value": "CVE-2025-66478",
+      "context": "CVE-2025-66478 was marked as a duplicate of CVE-2025-55182.",
+      "confidence": "medium"
+    },
+    {
+      "type": "url",
+      "value": "https://cloud.google.com/blog/topics/threat-intelligence/threat-actors-exploit-react2shell-cve-2025-55182",
+      "context": "https://cloud.google.com/blog/topics/threat-intelligence/threat-actors-exploit-react2shell-cve-2025-55182",
+      "confidence": "medium"
+    },
+    {
+      "type": "url",
+      "value": "https://thehackernews.com/2025/12/north-korea-linked-actors-exploit.html",
+      "context": "https://thehackernews.com/2025/12/north-korea-linked-actors-exploit.html",
+      "confidence": "medium"
+    },
+    {
+      "type": "url",
+      "value": "https://cybersecuritynews.com/new-pcpcat-exploiting-react2shell-vulnerability/",
+      "context": "https://cybersecuritynews.com/new-pcpcat-exploiting-react2shell-vulnerability/",
+      "confidence": "medium"
+    }
+  ],
+  "processing_time_seconds": 63.781
+}

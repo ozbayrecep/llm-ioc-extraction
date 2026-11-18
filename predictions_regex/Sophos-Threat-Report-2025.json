@@ -1,0 +1,122 @@
+{
+  "file_name": "Sophos-Threat-Report-2025.pdf",
+  "total_iocs": 13,
+  "iocs_by_type": {
+    "cve": 12,
+    "md5": 0,
+    "sha1": 0,
+    "sha256": 0,
+    "ipv4": 0,
+    "ipv6": 0,
+    "domain": 1,
+    "url": 0,
+    "email": 0
+  },
+  "iocs": [
+    {
+      "type": "cve",
+      "value": "CVE-2024-40711",
+      "page_number": 5,
+      "source": "pdf_text",
+      "context": "...en the backup software provider Veeam released a security bulletin on CVE-2024-40711 in September 2024—within a month, cybercriminals had developed an exp...",
+      "confidence": "high"
+    },
+    {
+      "type": "cve",
+      "value": "CVE-2024-1709",
+      "page_number": 6,
+      "source": "pdf_text",
+      "context": "CVE- 2024- 1709 ConnectWise ScreenConnect authentication bypass 4.70% 2024-02-21 CVE-...",
+      "confidence": "high"
+    },
+    {
+      "type": "cve",
+      "value": "CVE-2023-4966",
+      "page_number": 6,
+      "source": "pdf_text",
+      "context": "...1709 ConnectWise ScreenConnect authentication bypass 4.70% 2024-02-21 CVE- 2023- 4966 Citrix NetScaler ADC and NetScaler Gateway buffer overflow vulnerabil...",
+      "confidence": "high"
+    },
+    {
+      "type": "cve",
+      "value": "CVE-2023-27532",
+      "page_number": 6,
+      "source": "pdf_text",
+      "context": "...and NetScaler Gateway buffer overflow vulnerability 2.78% 2023-10-10 CVE- 2023- 27532 Veeam Backup & Replication Cloud Connect unauthenticated access to en...",
+      "confidence": "high"
+    },
+    {
+      "type": "cve",
+      "value": "CVE-2024-3400",
+      "page_number": 6,
+      "source": "pdf_text",
+      "context": "...ted credentials stored in the configuration database 2.35% 2023-03-10 CVE- 2024- 3400 Palo Alto Networks PAN-OS command injection vulnerability, allows an...",
+      "confidence": "high"
+    },
+    {
+      "type": "cve",
+      "value": "CVE-2024-37085",
+      "page_number": 6,
+      "source": "pdf_text",
+      "context": "...ecute commands with root privileges on the firewall 1.28% 2024-04- 12 CVE- 2024- 37085 VMware ESXi contains an authentication bypass vulnerability 0.85% 202...",
+      "confidence": "high"
+    },
+    {
+      "type": "cve",
+      "value": "CVE-2023-48788",
+      "page_number": 6,
+      "source": "pdf_text",
+      "context": "...of data vulnerability, allows remote code execution 0.85% 2024-09- 07 CVE- 2023- 48788 Fortinet FortiClient EMS SQL injection vulnerability, allows an unaut...",
+      "confidence": "high"
+    },
+    {
+      "type": "cve",
+      "value": "CVE-2024-27198",
+      "page_number": 7,
+      "source": "pdf_text",
+      "context": "CVE- 2024- 27198 JetBrains TeamCity contains an authentication bypass vulnerability th...",
+      "confidence": "high"
+    },
+    {
+      "type": "cve",
+      "value": "CVE-2024-21762",
+      "page_number": 7,
+      "source": "pdf_text",
+      "context": "...ty that allows an attacker to perform admin actions 0.43% 2024-03- 04 CVE- 2024- 21762 Fortinet FortiOS out-of-bound write vulnerability, allows a remote un...",
+      "confidence": "high"
+    },
+    {
+      "type": "cve",
+      "value": "CVE-2021-34473",
+      "page_number": 7,
+      "source": "pdf_text",
+      "context": "...acker to execute code or commands via HTTP requests 0.43% 2024-02- 09 CVE- 2021- 34473 Microsoft Exchange Server contains an unspecified vulnerability that...",
+      "confidence": "high"
+    },
+    {
+      "type": "domain",
+      "value": "cvedetails.com",
+      "page_number": 7,
+      "source": "pdf_text",
+      "context": "...cution 0.21% 2021-07-14 Total 14.53% * Vulnerability dates from cvedetails.com Figure 1: Top published vulnerabilities as observed in Sophos MDR / I...",
+      "confidence": "medium"
+    },
+    {
+      "type": "cve",
+      "value": "CVE-2024-4071",
+      "page_number": 11,
+      "source": "pdf_text",
+      "context": "...veraging Akira, Fog, and Frag ransomware attacks, exploiting VPNs and CVE-2024-4071 (described above)",
+      "confidence": "high"
+    },
+    {
+      "type": "cve",
+      "value": "CVE-2023-3519",
+      "page_number": 12,
+      "source": "pdf_text",
+      "context": "...ustom, obfuscated malware to perform intrusions. The group often uses CVE-2023-3519 to exploit Citrix NetScaler appliances for initial access, and uses t...",
+      "confidence": "high"
+    }
+  ],
+  "processing_time_seconds": 0.131
+}

@@ -1,0 +1,85 @@
+{
+  "filename": "GRIT-2026-Ransomware-and-Cyber-Threat-Report.pdf",
+  "total_chunks": 15,
+  "iocs": [
+    {
+      "type": "email",
+      "value": "gritblog@guidepointsecurity.com",
+      "context": "If you believe we have erred in our assessments, failed to consider key information, or just want to share your hot take from this year's report, we would love to hear from you. you can contact us at GRITBlog@guidepointsecurity.com",
+      "confidence": "medium"
+    },
+    {
+      "type": "cve",
+      "value": "CVE-2024-21762",
+      "context": "At least some subset of the group's affiliates has been observed exploiting Fortinet vulnerabilities (CVE-2024-21762, CVE-2024-55591) in automated attacks targeting FortiOS/FortiProxy SSL-VPN devices",
+      "confidence": "high"
+    },
+    {
+      "type": "cve",
+      "value": "CVE-2024-55591",
+      "context": "At least some subset of the group's affiliates has been observed exploiting Fortinet vulnerabilities (CVE-2024-21762, CVE-2024-55591) in automated attacks targeting FortiOS/FortiProxy SSL-VPN devices",
+      "confidence": "high"
+    },
+    {
+      "type": "cve",
+      "value": "CVE-2025-31324",
+      "context": "as well as pre-disclosure vulnerabilities in SAP NetWeaver Visual Composer (CVE-2025-31324)",
+      "confidence": "high"
+    },
+    {
+      "type": "cve",
+      "value": "CVE-2025-61882",
+      "context": "such as Clop's exploitation of Oracle E-Business Suite (EBS) flaws (CVE-2025-61882 and CVE-2025-61884)",
+      "confidence": "high"
+    },
+    {
+      "type": "cve",
+      "value": "CVE-2025-61884",
+      "context": "such as Clop's exploitation of Oracle E-Business Suite (EBS) flaws (CVE-2025-61882 and CVE-2025-61884)",
+      "confidence": "high"
+    },
+    {
+      "type": "cve",
+      "value": "CVE-2024-40766",
+      "context": "the consistent high-volume monetization of critical, unpatched Known Exploited Vulnerabilities (KEVs) in VPN infrastructure, such as through Akira's ongoing targeting of SonicWall systems (CVE-2024-40766)",
+      "confidence": "high"
+    },
+    {
+      "type": "cve",
+      "value": "CVE-2025-29824",
+      "context": "Windows-based exploitations observed in groups like PLAY (CVE-2025-29824)",
+      "confidence": "high"
+    },
+    {
+      "type": "cve",
+      "value": "CVE-2025-32756",
+      "context": "Qilin was observed exploiting CVE-2025-32756, a stack-based buffer overflow flaw (CVSS 9.8) in multiple Fortinet products (including FortiVoice, FortiMail, and FortiNDR) that allows a remote unauthenticated attacker to execute arbitrary code.",
+      "confidence": "high"
+    },
+    {
+      "type": "cve",
+      "value": "CVE-2024-57727",
+      "context": "The group was also observed exploiting a vulnerability tracked as CVE-2024-57727 (CVSS 7.5) in the remote monitoring and management (RMM) tool SimpleHelp following the vulnerability's disclosure on 16 January 2025.",
+      "confidence": "high"
+    },
+    {
+      "type": "cve",
+      "value": "CVE-2024-1709",
+      "context": "The ongoing CVE exploitations that added to the KEV catalog in late 2024 (e.g., CVE-2024-40766) and early 2024 (e.g., CVE-2024-1709) continued throughout 2025.",
+      "confidence": "high"
+    },
+    {
+      "type": "cve",
+      "value": "CVE-2024-1853",
+      "context": "By mid-2024, multiple major groups such as Qilin (CVE-2024-1853) and RansomHub had integrated similar capabilities.",
+      "confidence": "high"
+    },
+    {
+      "type": "domain",
+      "value": "lummac2",
+      "context": "The US Department of Justice and the FBI seized multiple domains used as command-and-control panels for the malware, enabling them to issue commands essentially wiping out all active infections.",
+      "confidence": "medium"
+    }
+  ],
+  "processing_time_seconds": 52.492
+}

@@ -1,0 +1,418 @@
+{
+  "file_name": "tracking-iran-apt-screening-serpens.pdf",
+  "total_iocs": 50,
+  "iocs_by_type": {
+    "cve": 0,
+    "md5": 1,
+    "sha1": 0,
+    "sha256": 12,
+    "ipv4": 2,
+    "ipv6": 0,
+    "domain": 27,
+    "url": 8,
+    "email": 0
+  },
+  "iocs": [
+    {
+      "type": "url",
+      "value": "https://[redacted",
+      "page_number": 9,
+      "source": "pdf_text",
+      "context": "...ker delivered a lookalike domain to attempt to compromise the target: hxxps[:]//[redacted][.]live/meeting/edcdba624ddb43c2a1dcf334aa493068 Payload delivery: Th...",
+      "confidence": "high"
+    },
+    {
+      "type": "md5",
+      "value": "edcdba624ddb43c2a1dcf334aa493068",
+      "page_number": 9,
+      "source": "pdf_text",
+      "context": "...attempt to compromise the target: hxxps[:]//[redacted][.]live/meeting/edcdba624ddb43c2a1dcf334aa493068 Payload delivery: The targeted lure tricked the victim into downloadi...",
+      "confidence": "high"
+    },
+    {
+      "type": "url",
+      "value": "https://2117.filemail.com/api/file/get?filekey=T0EnWQ6NugHkW_",
+      "page_number": 9,
+      "source": "pdf_text",
+      "context": "...ggered from a third-party file-sharing service via the following URL: hxxps[:]//2117.filemail[.]com/api/file/get?filekey=T0EnWQ6NugHkW_ kLfDxPBEw_um6NSkg9ZwNRQ_5lrKrLLUo35pV8m3TKv1LqF3zZzdUm Figure 6 shows...",
+      "confidence": "high"
+    },
+    {
+      "type": "domain",
+      "value": "premierhealthadvisory.com",
+      "page_number": 10,
+      "source": "pdf_text",
+      "context": "...ts of the zip archive. MiniUpdate: Mid-April Middle Eastern Campaigns PremierHealthAdvisory[.]com PremierHealthAdvisory.azurewebsites[.]net Premier-HealthAdvisory.azur...",
+      "confidence": "medium"
+    },
+    {
+      "type": "domain",
+      "value": "premierhealthadvisory.azurewebsites.net",
+      "page_number": 10,
+      "source": "pdf_text",
+      "context": "...pdate: Mid-April Middle Eastern Campaigns PremierHealthAdvisory[.]com PremierHealthAdvisory.azurewebsites[.]net Premier-HealthAdvisory.azurewebsites[.]net Ramiltonsfinance[.]com Ram...",
+      "confidence": "medium"
+    },
+    {
+      "type": "domain",
+      "value": "premier-healthadvisory.azurewebsites.net",
+      "page_number": 10,
+      "source": "pdf_text",
+      "context": "...PremierHealthAdvisory[.]com PremierHealthAdvisory.azurewebsites[.]net Premier-HealthAdvisory.azurewebsites[.]net Ramiltonsfinance[.]com Ramiltonsfinance.azurewebsites[.]net Ramiltons...",
+      "confidence": "medium"
+    },
+    {
+      "type": "domain",
+      "value": "ramiltonsfinance.com",
+      "page_number": 10,
+      "source": "pdf_text",
+      "context": "...visory.azurewebsites[.]net Premier-HealthAdvisory.azurewebsites[.]net Ramiltonsfinance[.]com Ramiltonsfinance.azurewebsites[.]net Ramiltons-finance.azurewebsites[...",
+      "confidence": "medium"
+    },
+    {
+      "type": "domain",
+      "value": "ramiltonsfinance.azurewebsites.net",
+      "page_number": 10,
+      "source": "pdf_text",
+      "context": "...net Premier-HealthAdvisory.azurewebsites[.]net Ramiltonsfinance[.]com Ramiltonsfinance.azurewebsites[.]net Ramiltons-finance.azurewebsites[.]net In the attacks that may have ta...",
+      "confidence": "medium"
+    },
+    {
+      "type": "domain",
+      "value": "ramiltons-finance.azurewebsites.net",
+      "page_number": 10,
+      "source": "pdf_text",
+      "context": "...tes[.]net Ramiltonsfinance[.]com Ramiltonsfinance.azurewebsites[.]net Ramiltons-finance.azurewebsites[.]net In the attacks that may have targeted entities in the UAE and potenti...",
+      "confidence": "medium"
+    },
+    {
+      "type": "domain",
+      "value": "setup.exe.config",
+      "page_number": 12,
+      "source": "pdf_text",
+      "context": "...the user or defenders that something is wrong. Figure 7. Contents of setup.exe.config. Stage 1: Installation and Creating Persistence Figure 7 shows the fu...",
+      "confidence": "medium"
+    },
+    {
+      "type": "domain",
+      "value": "update.exe.config",
+      "page_number": 14,
+      "source": "pdf_text",
+      "context": "setup.exe is renamed to update.exe UpdateConfig.xml is renamed to update.exe.config Updater.dll is copied as is UpdateChecker.dll (the MiniUpdate payload...",
+      "confidence": "medium"
+    },
+    {
+      "type": "domain",
+      "value": "buisness-centeral.azurewebsites.net",
+      "page_number": 17,
+      "source": "pdf_text",
+      "context": "C2 Architecture and Network Execution buisness-centeral.azurewebsites[.]net buisness-centeral-transportation.azurewebsites[.]net Buisness-centera...",
+      "confidence": "medium"
+    },
+    {
+      "type": "domain",
+      "value": "buisness-centeral-transportation.azurewebsites.net",
+      "page_number": 17,
+      "source": "pdf_text",
+      "context": "...hitecture and Network Execution buisness-centeral.azurewebsites[.]net buisness-centeral-transportation.azurewebsites[.]net Buisness-centeral-transportation[.]com Digital signature misuse: This...",
+      "confidence": "medium"
+    },
+    {
+      "type": "domain",
+      "value": "buisness-centeral-transportation.com",
+      "page_number": 17,
+      "source": "pdf_text",
+      "context": "...rewebsites[.]net buisness-centeral-transportation.azurewebsites[.]net Buisness-centeral-transportation[.]com Digital signature misuse: This payload is digitally signed under the...",
+      "confidence": "medium"
+    },
+    {
+      "type": "ipv4",
+      "value": "146.0.0.0",
+      "page_number": 17,
+      "source": "pdf_text",
+      "context": "...ws NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/146.0.0.0 Safari/537.36 The analyzed payload functions as a highly versatile ba...",
+      "confidence": "medium"
+    },
+    {
+      "type": "domain",
+      "value": "licencemanagers.azurewebsites.net",
+      "page_number": 23,
+      "source": "pdf_text",
+      "context": "Figure 13. MiniJunk V2 malware flow. C2 Loop and Network Execution licencemanagers.azurewebsites[.]net LicenceSupporting.azurewebsites[.]net PeerDistSvcManagers.azurewebsit...",
+      "confidence": "medium"
+    },
+    {
+      "type": "domain",
+      "value": "licencesupporting.azurewebsites.net",
+      "page_number": 23,
+      "source": "pdf_text",
+      "context": "...ow. C2 Loop and Network Execution licencemanagers.azurewebsites[.]net LicenceSupporting.azurewebsites[.]net PeerDistSvcManagers.azurewebsites[.]net ThemesManagers.azurewebsites[...",
+      "confidence": "medium"
+    },
+    {
+      "type": "domain",
+      "value": "peerdistsvcmanagers.azurewebsites.net",
+      "page_number": 23,
+      "source": "pdf_text",
+      "context": "...ncemanagers.azurewebsites[.]net LicenceSupporting.azurewebsites[.]net PeerDistSvcManagers.azurewebsites[.]net ThemesManagers.azurewebsites[.]net ThemesProviderManagers.azurewebsit...",
+      "confidence": "medium"
+    },
+    {
+      "type": "domain",
+      "value": "themesmanagers.azurewebsites.net",
+      "page_number": 23,
+      "source": "pdf_text",
+      "context": "...upporting.azurewebsites[.]net PeerDistSvcManagers.azurewebsites[.]net ThemesManagers.azurewebsites[.]net ThemesProviderManagers.azurewebsites[.]net /api/app/check: The initia...",
+      "confidence": "medium"
+    },
+    {
+      "type": "domain",
+      "value": "themesprovidermanagers.azurewebsites.net",
+      "page_number": 23,
+      "source": "pdf_text",
+      "context": "...istSvcManagers.azurewebsites[.]net ThemesManagers.azurewebsites[.]net ThemesProviderManagers.azurewebsites[.]net /api/app/check: The initial beacon, handling victim registration and...",
+      "confidence": "medium"
+    },
+    {
+      "type": "ipv4",
+      "value": "144.0.0.0",
+      "page_number": 23,
+      "source": "pdf_text",
+      "context": "...ws NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/144.0.0.0 Safari/537.36 Edg/144.0.0.0 Behavioral analysis confirms that the mal...",
+      "confidence": "medium"
+    },
+    {
+      "type": "url",
+      "value": "https://docspace-",
+      "page_number": 25,
+      "source": "pdf_text",
+      "context": "...le platform.zip lure archive, hosted on a unique ONLYOFFICE DocSpace: hxxps[:]//docspace- y4cumb.onlyoffice[.]com/storage/files/root/folder_3602000/file_36015...",
+      "confidence": "high"
+    },
+    {
+      "type": "domain",
+      "value": "y4cumb.onlyoffice",
+      "page_number": 25,
+      "source": "pdf_text",
+      "context": "...archive, hosted on a unique ONLYOFFICE DocSpace: hxxps[:]//docspace- y4cumb.onlyoffice[.]com/storage/files/root/folder_3602000/file_36015 77/v1/content.zip[...",
+      "confidence": "medium"
+    },
+    {
+      "type": "url",
+      "value": "https://NanoMatrix.azurewebsites.net",
+      "page_number": 27,
+      "source": "pdf_text",
+      "context": "...to ensure it is only running once. Technical Analysis of the Payload hxxps[:]//NanoMatrix.azurewebsites[.]net When the Connection.dll RAT runs, it follows a strict execution seque...",
+      "confidence": "high"
+    },
+    {
+      "type": "url",
+      "value": "https://QuantumWeave.azurewebsites.net",
+      "page_number": 28,
+      "source": "pdf_text",
+      "context": "hxxps[:]//QuantumWeave.azurewebsites[.]net hxxps[:]//ElementShift.azurewebsites[.]net Conclusion The malware bea...",
+      "confidence": "high"
+    },
+    {
+      "type": "url",
+      "value": "https://ElementShift.azurewebsites.net",
+      "page_number": 28,
+      "source": "pdf_text",
+      "context": "hxxps[:]//QuantumWeave.azurewebsites[.]net hxxps[:]//ElementShift.azurewebsites[.]net Conclusion The malware beacons to the primary C2 base URL via an HTTP...",
+      "confidence": "high"
+    },
+    {
+      "type": "domain",
+      "value": "docspace-y4cumb.onlyoffice.com",
+      "page_number": 31,
+      "source": "pdf_text",
+      "context": "...nagers.azurewebsites[.]net ThemesProviderManagers.azurewebsites[.]net docspace-y4cumb.onlyoffice[.]com NanoMatrix.azurewebsites[.]net QuantumWeave.azurewebsites[.]net Eleme...",
+      "confidence": "medium"
+    },
+    {
+      "type": "domain",
+      "value": "nanomatrix.azurewebsites.net",
+      "page_number": 31,
+      "source": "pdf_text",
+      "context": "...ProviderManagers.azurewebsites[.]net docspace-y4cumb.onlyoffice[.]com NanoMatrix.azurewebsites[.]net QuantumWeave.azurewebsites[.]net ElementShift.azurewebsites[.]net bus...",
+      "confidence": "medium"
+    },
+    {
+      "type": "domain",
+      "value": "quantumweave.azurewebsites.net",
+      "page_number": 31,
+      "source": "pdf_text",
+      "context": "....]net docspace-y4cumb.onlyoffice[.]com NanoMatrix.azurewebsites[.]net QuantumWeave.azurewebsites[.]net ElementShift.azurewebsites[.]net business-startup[.]org If you think...",
+      "confidence": "medium"
+    },
+    {
+      "type": "domain",
+      "value": "elementshift.azurewebsites.net",
+      "page_number": 31,
+      "source": "pdf_text",
+      "context": "....]com NanoMatrix.azurewebsites[.]net QuantumWeave.azurewebsites[.]net ElementShift.azurewebsites[.]net business-startup[.]org If you think you may have been compromised or...",
+      "confidence": "medium"
+    },
+    {
+      "type": "domain",
+      "value": "business-startup.org",
+      "page_number": 31,
+      "source": "pdf_text",
+      "context": "...net QuantumWeave.azurewebsites[.]net ElementShift.azurewebsites[.]net business-startup[.]org If you think you may have been compromised or have an urgent matter,...",
+      "confidence": "medium"
+    },
+    {
+      "type": "domain",
+      "value": "business-startup.azurewebsites.net",
+      "page_number": 32,
+      "source": "pdf_text",
+      "context": "business-startup.azurewebsites[.]net Businessstartup.azurewebsites[.]net app[redacted][.]live buisness-cen...",
+      "confidence": "medium"
+    },
+    {
+      "type": "domain",
+      "value": "businessstartup.azurewebsites.net",
+      "page_number": 32,
+      "source": "pdf_text",
+      "context": "business-startup.azurewebsites[.]net Businessstartup.azurewebsites[.]net app[redacted][.]live buisness-centeral.azurewebsites[.]net buisness-c...",
+      "confidence": "medium"
+    },
+    {
+      "type": "domain",
+      "value": "docspace-twpf0e.onlyoffice.com",
+      "page_number": 32,
+      "source": "pdf_text",
+      "context": "...sportation.azurewebsites[.]net Buisness-centeral-transportation[.]com docspace-twpf0e.onlyoffice[.]com PremierHealthAdvisory[.]com PremierHealthAdvisory.azurewebsites[.]net...",
+      "confidence": "medium"
+    },
+    {
+      "type": "domain",
+      "value": "ramiltonsfinance.azurewebsites.neti",
+      "page_number": 32,
+      "source": "pdf_text",
+      "context": "...net Premier-HealthAdvisory.azurewebsites[.]net Ramiltonsfinance[.]com Ramiltonsfinance.azurewebsites[.]neti Ramiltons-finance.azurewebsites[.]net hxxps[:]//docspace- y4cumb.only...",
+      "confidence": "medium"
+    },
+    {
+      "type": "url",
+      "value": "https://app[redacted",
+      "page_number": 32,
+      "source": "pdf_text",
+      "context": "...m/storage/files/root/folder_3602000/file_3601577/v1 /content.zip[...] hxxps[:]//app[redacted][.]live/meeting/edcdba624ddb43c2a1dcf334aa493068 hxxps[:]//docspace-...",
+      "confidence": "high"
+    },
+    {
+      "type": "domain",
+      "value": "twpf0e.onlyoffice",
+      "page_number": 32,
+      "source": "pdf_text",
+      "context": "...][.]live/meeting/edcdba624ddb43c2a1dcf334aa493068 hxxps[:]//docspace- twpf0e.onlyoffice[.]com/storage/files/root/folder_3765000/file_3764519/v1 /content.zip?...",
+      "confidence": "medium"
+    },
+    {
+      "type": "url",
+      "value": "https://2117.filemail.com/api/file/get?filekey=T0EnWQ6NugHkW_kLfDxPBE",
+      "page_number": 32,
+      "source": "pdf_text",
+      "context": "...r_3765000/file_3764519/v1 /content.zip?filename=remote.[REDACTED].zip hxxps[:]//2117.filemail[.]com/api/file/get?filekey=T0EnWQ6NugHkW_kLfDxPBE w_um6NSkg9ZwNRQ_5lrKrLLUo35pV8m3TKv1LqF3zZzdUm 44f4f7aca7f1d9bfdaf7b3...",
+      "confidence": "high"
+    },
+    {
+      "type": "sha256",
+      "value": "44f4f7aca7f1d9bfdaf7b3736934cbe19f851a707662f8f0b0c49b383e054250",
+      "page_number": 32,
+      "source": "pdf_text",
+      "context": "...T0EnWQ6NugHkW_kLfDxPBE w_um6NSkg9ZwNRQ_5lrKrLLUo35pV8m3TKv1LqF3zZzdUm 44f4f7aca7f1d9bfdaf7b3736934cbe19f851a707662f8f0b0c49b383e054250 - Initial archive file 332ba2f0297dfb1599adecc3e9067893e7cf243aa23aed...",
+      "confidence": "high"
+    },
+    {
+      "type": "sha256",
+      "value": "332ba2f0297dfb1599adecc3e9067893e7cf243aa23aedce4906a4c480574c17",
+      "page_number": 32,
+      "source": "pdf_text",
+      "context": "...f7b3736934cbe19f851a707662f8f0b0c49b383e054250 - Initial archive file 332ba2f0297dfb1599adecc3e9067893e7cf243aa23aedce4906a4c480574c17 - Hiring Portal.zip 0db36a04d304ad96f9e6f97b531934594cd95a5cea9ff2c9a...",
+      "confidence": "high"
+    },
+    {
+      "type": "sha256",
+      "value": "0db36a04d304ad96f9e6f97b531934594cd95a5cea9ff2c9af249201089dc864",
+      "page_number": 32,
+      "source": "pdf_text",
+      "context": "...599adecc3e9067893e7cf243aa23aedce4906a4c480574c17 - Hiring Portal.zip 0db36a04d304ad96f9e6f97b531934594cd95a5cea9ff2c9af249201089dc864 - UpdateChecker.dll URLs: SHA256 Hashes: MiniUpdate: US Campaign Copy...",
+      "confidence": "high"
+    },
+    {
+      "type": "sha256",
+      "value": "38bd137c672bd58d08c4f0502f993a6561e2c3411773d1ae57ee0151a0a9d11d",
+      "page_number": 33,
+      "source": "pdf_text",
+      "context": "38bd137c672bd58d08c4f0502f993a6561e2c3411773d1ae57ee0151a0a9d11d - Initial archive file d4a7e9f107fe40c1a5d0139c6c6e25bf6bf57f61feff09...",
+      "confidence": "high"
+    },
+    {
+      "type": "sha256",
+      "value": "d4a7e9f107fe40c1a5d0139c6c6e25bf6bf57f61feff090bee28f476bb3cc3c2",
+      "page_number": 33,
+      "source": "pdf_text",
+      "context": "...c4f0502f993a6561e2c3411773d1ae57ee0151a0a9d11d - Initial archive file d4a7e9f107fe40c1a5d0139c6c6e25bf6bf57f61feff090bee28f476bb3cc3c2 - UpdateChecker.dll bc3b44154518c5794ce639108e7b9c5fecb0c189607a26de1...",
+      "confidence": "high"
+    },
+    {
+      "type": "sha256",
+      "value": "bc3b44154518c5794ce639108e7b9c5fecb0c189607a26de1aaed518d890c7ad",
+      "page_number": 33,
+      "source": "pdf_text",
+      "context": "...1a5d0139c6c6e25bf6bf57f61feff090bee28f476bb3cc3c2 - UpdateChecker.dll bc3b44154518c5794ce639108e7b9c5fecb0c189607a26de1aaed518d890c7ad - UpdateChecker.dll 74882085db2088356ed7f72f01e0404a0a98cda88ef56fb15...",
+      "confidence": "high"
+    },
+    {
+      "type": "sha256",
+      "value": "74882085db2088356ed7f72f01e0404a0a98cda88ef56fb15ce74c1f36b26d27",
+      "page_number": 33,
+      "source": "pdf_text",
+      "context": "...94ce639108e7b9c5fecb0c189607a26de1aaed518d890c7ad - UpdateChecker.dll 74882085db2088356ed7f72f01e0404a0a98cda88ef56fb15ce74c1f36b26d27 bc3b44154518c5794ce639108e7b9c5fecb0c189607a26de1aaed518d890c7ad - Up...",
+      "confidence": "high"
+    },
+    {
+      "type": "sha256",
+      "value": "9cf029daca89523d917dafed0568d11d00e45ec96b5b90b4a1f7fd4018c7da84",
+      "page_number": 33,
+      "source": "pdf_text",
+      "context": "...94ce639108e7b9c5fecb0c189607a26de1aaed518d890c7ad - UpdateChecker.dll 9cf029daca89523d917dafed0568d11d00e45ec96b5b90b4a1f7fd4018c7da84 - uevmonitor.dll B19e06da580cf91691eda066ac9ee4b09c6e5dc26c367af12660...",
+      "confidence": "high"
+    },
+    {
+      "type": "sha256",
+      "value": "b19e06da580cf91691eda066ac9ee4b09c6e5dc26c367af12660fe1f9306eec4",
+      "page_number": 33,
+      "source": "pdf_text",
+      "context": "...523d917dafed0568d11d00e45ec96b5b90b4a1f7fd4018c7da84 - uevmonitor.dll B19e06da580cf91691eda066ac9ee4b09c6e5dc26c367af12660fe1f9306eec4 - unbcl.dll 8808c794c24367438f183e4be941876f1d3ecd0c8d2eb43b10d238084...",
+      "confidence": "high"
+    },
+    {
+      "type": "sha256",
+      "value": "8808c794c24367438f183e4be941876f1d3ecd0c8d2eb43b10d2380841d2283b",
+      "page_number": 33,
+      "source": "pdf_text",
+      "context": "...a580cf91691eda066ac9ee4b09c6e5dc26c367af12660fe1f9306eec4 - unbcl.dll 8808c794c24367438f183e4be941876f1d3ecd0c8d2eb43b10d2380841d2283b - Portable Platform.zip 43dc62cef52ebdd69e79f10015b3e13890f26c058325c...",
+      "confidence": "high"
+    },
+    {
+      "type": "sha256",
+      "value": "43dc62cef52ebdd69e79f10015b3e13890f26c058325c0ff139c70f8d8eadcfa",
+      "page_number": 33,
+      "source": "pdf_text",
+      "context": "...83e4be941876f1d3ecd0c8d2eb43b10d2380841d2283b - Portable Platform.zip 43dc62cef52ebdd69e79f10015b3e13890f26c058325c0ff139c70f8d8eadcfa - Connection.dll 9e4a658e6d831c9e9bdfe11884a75b7c64812ed0a80e8495ddf6...",
+      "confidence": "high"
+    },
+    {
+      "type": "sha256",
+      "value": "9e4a658e6d831c9e9bdfe11884a75b7c64812ed0a80e8495ddf6b316505acac1",
+      "page_number": 33,
+      "source": "pdf_text",
+      "context": "...bdd69e79f10015b3e13890f26c058325c0ff139c70f8d8eadcfa - Connection.dll 9e4a658e6d831c9e9bdfe11884a75b7c64812ed0a80e8495ddf6b316505acac1 - unbcl.dll Additional References Nimbus Manticore Deploys New Malwar...",
+      "confidence": "high"
+    }
+  ],
+  "processing_time_seconds": 0.145
+}

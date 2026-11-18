@@ -1,0 +1,146 @@
+{
+  "file_name": "Flashpoint_2026_Global_Threat_Intelligence_Report.pdf",
+  "total_iocs": 16,
+  "iocs_by_type": {
+    "cve": 12,
+    "md5": 0,
+    "sha1": 0,
+    "sha256": 0,
+    "ipv4": 0,
+    "ipv6": 0,
+    "domain": 3,
+    "url": 1,
+    "email": 0
+  },
+  "iocs": [
+    {
+      "type": "domain",
+      "value": "automation.breaches",
+      "page_number": 8,
+      "source": "pdf_text",
+      "context": "...ontextual intelligence, and human-led analysis, that is supported by automation.breaches are not isolated incidents but contribute to a larger, interconnecte...",
+      "confidence": "medium"
+    },
+    {
+      "type": "cve",
+      "value": "CVE-2025-5777",
+      "page_number": 16,
+      "source": "pdf_text",
+      "context": "...3, v4) Exploit Status Ransomware Likelihood Score Social Risk Score CVE-2025- 5777 CitrixBleed2 10.0 9.8 9.3 Exploited in the Wild High Low CVE-2025- 53...",
+      "confidence": "high"
+    },
+    {
+      "type": "cve",
+      "value": "CVE-2025-53770",
+      "page_number": 16,
+      "source": "pdf_text",
+      "context": "...-2025- 5777 CitrixBleed2 10.0 9.8 9.3 Exploited in the Wild High Low CVE-2025- 53770 ToolShell 10.0 9.8 9.4 Exploited in the Wild Critical Low VulnDB ID:...",
+      "confidence": "high"
+    },
+    {
+      "type": "cve",
+      "value": "CVE-2025-14847",
+      "page_number": 16,
+      "source": "pdf_text",
+      "context": "...: 427979 Shai-Hulud 2.0 5.0 9.8 9.3 Exploited in the Wild Medium N/A CVE-2025- 14847 Mongobleed 5.0 7.5 8.7 Exploited in the Wild High Medium CVE-2025- 55...",
+      "confidence": "high"
+    },
+    {
+      "type": "cve",
+      "value": "CVE-2025-55182",
+      "page_number": 16,
+      "source": "pdf_text",
+      "context": "...-2025- 14847 Mongobleed 5.0 7.5 8.7 Exploited in the Wild High Medium CVE-2025- 55182 React2Shell 10.0 10.0 10.0 Exploited in the Wild Critical High CVE-20...",
+      "confidence": "high"
+    },
+    {
+      "type": "cve",
+      "value": "CVE-2025-66478",
+      "page_number": 16,
+      "source": "pdf_text",
+      "context": "...55182 React2Shell 10.0 10.0 10.0 Exploited in the Wild Critical High CVE-2025- 66478 Langflow 10.0 9.8 9.3 Exploited in the Wild High Medium",
+      "confidence": "high"
+    },
+    {
+      "type": "cve",
+      "value": "CVE-2025-31564",
+      "page_number": 17,
+      "source": "pdf_text",
+      "context": "...ons Extension for Chrome Malicious Code Remote Information Disclosure CVE-2025-31564 AI Auto Tool Content Writing Assistant Plugin for WordPress Unspecifi...",
+      "confidence": "high"
+    },
+    {
+      "type": "cve",
+      "value": "CVE-2025-54795",
+      "page_number": 17,
+      "source": "pdf_text",
+      "context": "...CP Log Explorer HTTP Request Log Handling Arbitrary Prompt Injection CVE-2025-54795 Claude Code Echo Command Handling Confirmation Prompt Bypass Unspecif...",
+      "confidence": "high"
+    },
+    {
+      "type": "cve",
+      "value": "CVE-2025-59828",
+      "page_number": 17,
+      "source": "pdf_text",
+      "context": "...onfirmation Prompt Bypass Unspecified Arbitrary OS Command Execution CVE-2025-59828 Claude Code Yarn Plugin Autoloading Arbitrary Code Execution CVE-2025...",
+      "confidence": "high"
+    },
+    {
+      "type": "cve",
+      "value": "CVE-2025-62222",
+      "page_number": 17,
+      "source": "pdf_text",
+      "context": "...25-59828 Claude Code Yarn Plugin Autoloading Arbitrary Code Execution CVE-2025-62222: Microsoft Visual Studio Copilot Chat Extension Agentic AI Unspecifie...",
+      "confidence": "high"
+    },
+    {
+      "type": "cve",
+      "value": "CVE-2025-11445",
+      "page_number": 17,
+      "source": "pdf_text",
+      "context": "...sion Agentic AI Unspecified GitHub Issue Arbitrary Command Execution CVE-2025-11445 Kilo Code AI Agent Extension for VS Code webview/ClineProvider[.]ts C...",
+      "confidence": "high"
+    },
+    {
+      "type": "cve",
+      "value": "CVE-2025-11749",
+      "page_number": 17,
+      "source": "pdf_text",
+      "context": "...]ts ClineProvider Function Prompt Injection Arbitrary Code Execution CVE-2025-11749 AI Engine Plugin for WordPress labs/mcp.php Meow_MWAI_Labs_MCP::rest_...",
+      "confidence": "high"
+    },
+    {
+      "type": "cve",
+      "value": "CVE-2025-61882",
+      "page_number": 21,
+      "source": "pdf_text",
+      "context": "...Clop have been particularly effective in leveraging zero-days such as CVE-2025-61882, which have allowed them to victimize multiple organizations, especi...",
+      "confidence": "high"
+    },
+    {
+      "type": "domain",
+      "value": "intelligence.identify",
+      "page_number": 26,
+      "source": "pdf_text",
+      "context": "...sentiment, transforming overwhelming volumes of data into actionable intelligence.identify mission-critical risk and take rapid, decisive action. Flashpoint Phy...",
+      "confidence": "medium"
+    },
+    {
+      "type": "domain",
+      "value": "flashpoint.io",
+      "page_number": 29,
+      "source": "pdf_text",
+      "context": "...al assets, avoid financial loss, and protect lives. Discover more at flashpoint.io. LinkedIn | X | Threat Intel Blog https://flashpoint.io/demo/...",
+      "confidence": "medium"
+    },
+    {
+      "type": "url",
+      "value": "https://flashpoint.io/demo/",
+      "page_number": 29,
+      "source": "pdf_text",
+      "context": "...cover more at flashpoint.io. LinkedIn | X | Threat Intel Blog https://flashpoint.io/demo/ Join the Conversation See Flashpoint Ignite in Action 29 Copyright ©2...",
+      "confidence": "high"
+    }
+  ],
+  "processing_time_seconds": 0.313
+}

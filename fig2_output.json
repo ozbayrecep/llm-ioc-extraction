@@ -1,0 +1,123 @@
+[
+  {
+    "filename": "cisa_blackcat.pdf",
+    "total_chunks": 4,
+    "iocs": [
+      {
+        "type": "hash",
+        "value": "d6d442e8b3b0aef856ac86391e4a57bcb93c19ad",
+        "context": "Windows Encryptor d6d442e8b3b0aef856ac86391e4a57bcb93c19ad",
+        "confidence": "high"
+      },
+      {
+        "type": "hash",
+        "value": "6b52543e4097f7c39cc913d55c0044fcf673f6fc",
+        "context": "Anti Virus Tools Killer 6b52543e4097f7c39cc913d55c0044fcf673f6fc",
+        "confidence": "high"
+      },
+      {
+        "type": "hash",
+        "value": "004ba0454feb2c4033ff0bdb2ff67388af0c41b6",
+        "context": "CobaltStrike BEACON 004ba0454feb2c4033ff0bdb2ff67388af0c41b6",
+        "confidence": "high"
+      },
+      {
+        "type": "hash",
+        "value": "430bd437162d4c60227288fa6a82cde8a5f87100",
+        "context": "CobaltStrike BEACON 430bd437162d4c60227288fa6a82cde8a5f87100",
+        "confidence": "high"
+      },
+      {
+        "type": "hash",
+        "value": "1376ac8b5a126bb163423948bd1c7f861b4bfe32",
+        "context": "SimpleHelp Remote Management tool 1376ac8b5a126bb163423948bd1c7f861b4bfe32",
+        "confidence": "high"
+      },
+      {
+        "type": "hash",
+        "value": "380f941f8047904607210add4c6da2da8f8cd398",
+        "context": "Tunneler Tool 380f941f8047904607210add4c6da2da8f8cd398",
+        "confidence": "high"
+      },
+      {
+        "type": "domain",
+        "value": "resources.docusong.com",
+        "context": "Domain resources.docusong[.]com Command and Control Server",
+        "confidence": "high"
+      },
+      {
+        "type": "domain",
+        "value": "fisa99.screenconnect.com",
+        "context": "Domain Fisa99.screenconnect[.]com ScreenConnect Remote Access",
+        "confidence": "high"
+      },
+      {
+        "type": "ipv4",
+        "value": "5.199.168.24",
+        "context": "IP Address 5.199.168.24 Command and Control Server",
+        "confidence": "high"
+      },
+      {
+        "type": "ipv4",
+        "value": "91.92.254.193",
+        "context": "IP Address 91.92.254.193 SimpleHelp Remote Access",
+        "confidence": "high"
+      },
+      {
+        "type": "domain",
+        "value": "pcrendal.com",
+        "context": "Domain pcrendal[.]com Command and Control Server",
+        "confidence": "high"
+      },
+      {
+        "type": "domain",
+        "value": "instance-qqemas-relay.screenconnect.com",
+        "context": "Domain instance-qqemas-relay[.]screenconnect[.]com ScreenConnect Remote Access",
+        "confidence": "high"
+      },
+      {
+        "type": "domain",
+        "value": "instance-rbjvws-relay.screenconnect.com",
+        "context": "Domain instance-rbjvws-relay.screenconnect[.]com ScreenConnect Remote Access",
+        "confidence": "high"
+      },
+      {
+        "type": "ipv4",
+        "value": "5.199.168.233",
+        "context": "IP Address 5.199.168[.]233 IP Address used by Threat Actor",
+        "confidence": "high"
+      },
+      {
+        "type": "ipv4",
+        "value": "92.223.89.55",
+        "context": "IP Address 92.223.89[.]55 IP Address used by Threat Actor",
+        "confidence": "high"
+      },
+      {
+        "type": "ipv4",
+        "value": "185.195.59.218",
+        "context": "IP Address 185.195.59[.]218 IP Address used by Threat Actor",
+        "confidence": "high"
+      },
+      {
+        "type": "ipv4",
+        "value": "51.159.103.112",
+        "context": "IP Address 51.159.103[.]112 IP Address used by Threat Actor",
+        "confidence": "high"
+      },
+      {
+        "type": "ipv4",
+        "value": "45.32.141.168",
+        "context": "IP Address 45.32.141[.]168 Command and Control Server",
+        "confidence": "high"
+      },
+      {
+        "type": "ipv4",
+        "value": "45.77.0.92",
+        "context": "IP Address 45.77.0[.]92 Command and Control Server",
+        "confidence": "high"
+      }
+    ],
+    "processing_time_seconds": 94.955
+  }
+]

@@ -1,0 +1,211 @@
+{
+  "file_name": "2026-Cyber-Security-Report.pdf",
+  "total_iocs": 24,
+  "iocs_by_type": {
+    "cve": 18,
+    "md5": 0,
+    "sha1": 0,
+    "sha256": 0,
+    "ipv4": 0,
+    "ipv6": 0,
+    "domain": 2,
+    "url": 0,
+    "email": 2,
+    "file_path": 2
+  },
+  "iocs": [
+    {
+      "type": "file_path",
+      "value": "C:\\PerfLogs",
+      "page_number": 26,
+      "source": "pdf_text",
+      "context": "...onnection, the attackers wrote 1.exe, a copy of Mimikatz, into the C:\\PerfLogs directory of the primary domain controller. The directory was neithe...",
+      "confidence": "medium"
+    },
+    {
+      "type": "file_path",
+      "value": "C:\\PerfLogs\\1.exe,",
+      "page_number": 27,
+      "source": "pdf_text",
+      "context": "...via PerfLogs Near midnight on October 9, the attackers re- executed C:\\PerfLogs\\1.exe, this time deploying the Qilin ransomware payload rather than Mimika...",
+      "confidence": "medium"
+    },
+    {
+      "type": "cve",
+      "value": "CVE-2025-0282",
+      "page_number": 39,
+      "source": "pdf_text",
+      "context": "...ons exploited Ivanti Secure VPN zero-day vulnerabilities, including CVE-2025-0282 and CVE-2025-22457, to deploy custom platform-specific SPAWN malware...",
+      "confidence": "high"
+    },
+    {
+      "type": "cve",
+      "value": "CVE-2025-22457",
+      "page_number": 39,
+      "source": "pdf_text",
+      "context": "...ti Secure VPN zero-day vulnerabilities, including CVE-2025-0282 and CVE-2025-22457, to deploy custom platform-specific SPAWN malware. Together, these...",
+      "confidence": "high"
+    },
+    {
+      "type": "cve",
+      "value": "CVE-2025-21590",
+      "page_number": 42,
+      "source": "pdf_text",
+      "context": "...UNC5221 (CVE-2025-0282) JANUARY 8 Disclosure of UNC3886 exploiting CVE-2025-21590 in Juniper routers MARCH 12 Ivanti disclosed critical RCE in Connect...",
+      "confidence": "high"
+    },
+    {
+      "type": "cve",
+      "value": "CVE-2025-20333",
+      "page_number": 42,
+      "source": "pdf_text",
+      "context": "...prem SharePoint servers JULY 7 UAT4356 campaign disclosed exploiting CVE-2025-20333 and CVE-2025-20362 against Cisco ASA-5500-X firewalls SEPTEMBER 25 F...",
+      "confidence": "high"
+    },
+    {
+      "type": "cve",
+      "value": "CVE-2025-20362",
+      "page_number": 42,
+      "source": "pdf_text",
+      "context": "...vers JULY 7 UAT4356 campaign disclosed exploiting CVE-2025-20333 and CVE-2025-20362 against Cisco ASA-5500-X firewalls SEPTEMBER 25 F5 Networks discloses...",
+      "confidence": "high"
+    },
+    {
+      "type": "cve",
+      "value": "CVE-2025-59287",
+      "page_number": 42,
+      "source": "pdf_text",
+      "context": "...CTOBER 15 ShadowPad campaigns exploiting Microsoft WSUS servers with CVE-2025-59287 NOVEMBER 19 UAT-9686 campaign disclosure against Cisco appliances (CV...",
+      "confidence": "high"
+    },
+    {
+      "type": "cve",
+      "value": "CVE-2025-20393",
+      "page_number": 42,
+      "source": "pdf_text",
+      "context": "...87 NOVEMBER 19 UAT-9686 campaign disclosure against Cisco appliances (CVE- 2025-20393) DECEMBER 17 CHAPTER 02 CHECK POINT SOFTWARE | THE STATE OF CYBER SE...",
+      "confidence": "high"
+    },
+    {
+      "type": "cve",
+      "value": "CVE-2024-40766",
+      "page_number": 47,
+      "source": "pdf_text",
+      "context": "...initially suspected, this spike was largely tied to ongoing abuse of CVE-2024-40766. This year-old access control vulnerability allows local user passw...",
+      "confidence": "high"
+    },
+    {
+      "type": "cve",
+      "value": "CVE-2024-21762",
+      "page_number": 47,
+      "source": "pdf_text",
+      "context": "...ork appliances for initial access. The group was observed exploiting CVE-2024-21762 and CVE-2024-55591, which affected FortiOS and FortiProxy SSL VPN d...",
+      "confidence": "high"
+    },
+    {
+      "type": "cve",
+      "value": "CVE-2024-55591",
+      "page_number": 47,
+      "source": "pdf_text",
+      "context": "...nitial access. The group was observed exploiting CVE-2024-21762 and CVE-2024-55591, which affected FortiOS and FortiProxy SSL VPN devices. The first vu...",
+      "confidence": "high"
+    },
+    {
+      "type": "cve",
+      "value": "CVE-2025-24472",
+      "page_number": 48,
+      "source": "pdf_text",
+      "context": "...d actor tracked as Mora_001. The group exploited CVE-2024-55591 and CVE-2025-24472, both of which allow unauthenticated attackers to gain super-admin...",
+      "confidence": "high"
+    },
+    {
+      "type": "cve",
+      "value": "CVE-2025-49704",
+      "page_number": 76,
+      "source": "pdf_text",
+      "context": "...oolShell is a set of SharePoint on-premise vulnerabilities involving CVE-2025-49704 and CVE-2025-49706, with later variants designated as CVE-2025-5377...",
+      "confidence": "high"
+    },
+    {
+      "type": "cve",
+      "value": "CVE-2025-49706",
+      "page_number": 76,
+      "source": "pdf_text",
+      "context": "...SharePoint on-premise vulnerabilities involving CVE-2025-49704 and CVE-2025-49706, with later variants designated as CVE-2025-53770 and CVE-2025- 5377...",
+      "confidence": "high"
+    },
+    {
+      "type": "cve",
+      "value": "CVE-2025-53770",
+      "page_number": 76,
+      "source": "pdf_text",
+      "context": "...VE-2025-49704 and CVE-2025-49706, with later variants designated as CVE-2025-53770 and CVE-2025- 53771. Chaining these vulnerabilities enables unauthen...",
+      "confidence": "high"
+    },
+    {
+      "type": "cve",
+      "value": "CVE-2025-53771",
+      "page_number": 76,
+      "source": "pdf_text",
+      "context": "...CVE-2025-49706, with later variants designated as CVE-2025-53770 and CVE-2025- 53771. Chaining these vulnerabilities enables unauthenticated remote code...",
+      "confidence": "high"
+    },
+    {
+      "type": "cve",
+      "value": "CVE-2025-3248",
+      "page_number": 76,
+      "source": "pdf_text",
+      "context": "...affected 12% of organizations. 2. Langflow Remote Code Execution (CVE-2025-3248) In April 2025, a critical remote-code execution vulnerability (CVE...",
+      "confidence": "high"
+    },
+    {
+      "type": "cve",
+      "value": "CVE-2025-61884",
+      "page_number": 76,
+      "source": "pdf_text",
+      "context": "...ies, and potential data exfiltration. 3. Oracle E-Business Suite (CVE-2025-61884) CVE-2025-61884 is a critical server-side request forgery vulnerab...",
+      "confidence": "high"
+    },
+    {
+      "type": "cve",
+      "value": "CVE-2025-55182",
+      "page_number": 76,
+      "source": "pdf_text",
+      "context": "...84 to the Known Exploited Vulnerabilities catalog. 4. React2Shell (CVE-2025-55182) CVE-2025-55182, known as React2Shell, is a critical remote code ex...",
+      "confidence": "high"
+    },
+    {
+      "type": "domain",
+      "value": "www.checkpoint.com",
+      "page_number": 94,
+      "source": "pdf_text",
+      "context": "...T SOFTWARE TECHNOLOGIES LTD. Check Point Software Technologies Ltd. (www.checkpoint.com) is a leading AI-powered, cloud-delivered cyber security platform pr...",
+      "confidence": "medium"
+    },
+    {
+      "type": "email",
+      "value": "info@checkpoint.com",
+      "page_number": 94,
+      "source": "pdf_text",
+      "context": "...Kaplan Street, Tel Aviv 6789159, Israel Tel: 972-3-753-4599 Email: info@checkpoint.com U.S. HEADQUARTERS 100 Oracle Parkway, Suite 800, Redwood City, CA...",
+      "confidence": "medium"
+    },
+    {
+      "type": "email",
+      "value": "emergency-response@checkpoint.com",
+      "page_number": 94,
+      "source": "pdf_text",
+      "context": "...l: 800-429-4391 UNDER ATTACK? Contact our Incident Response Team: emergency-response@checkpoint.com CHECK POINT RESEARCH To get our latest research and other exclusi...",
+      "confidence": "medium"
+    },
+    {
+      "type": "domain",
+      "value": "www.research.checkpoint.com",
+      "page_number": 94,
+      "source": "pdf_text",
+      "context": "...To get our latest research and other exclusive content, Visit us at www.research.checkpoint.com www.checkpoint.com CHECK POINT SOFTWARE | THE STATE OF CYBER SECURI...",
+      "confidence": "medium"
+    }
+  ],
+  "processing_time_seconds": 1.174
+}

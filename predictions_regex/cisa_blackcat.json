@@ -1,0 +1,362 @@
+{
+  "file_name": "cisa_blackcat.pdf",
+  "total_iocs": 43,
+  "iocs_by_type": {
+    "cve": 0,
+    "md5": 11,
+    "sha1": 7,
+    "sha256": 8,
+    "ipv4": 8,
+    "ipv6": 0,
+    "domain": 6,
+    "url": 0,
+    "email": 3
+  },
+  "iocs": [
+    {
+      "type": "email",
+      "value": "report@cisa.dhs.gov",
+      "page_number": 1,
+      "source": "pdf_text",
+      "context": "...es or technical assistance related to these threats, contact CISA at report@cisa.dhs.gov. This document is marked TLP:CLEAR. Disclosure is not limited. Sourc...",
+      "confidence": "medium"
+    },
+    {
+      "type": "domain",
+      "value": "stopransomware.gov",
+      "page_number": 1,
+      "source": "pdf_text",
+      "context": "...omise (IOCs) to help organizations protect against ransomware. Visit stopransomware.gov to see all #StopRansomware advisories and to learn more about other...",
+      "confidence": "medium"
+    },
+    {
+      "type": "domain",
+      "value": "mega.nz",
+      "page_number": 2,
+      "source": "pdf_text",
+      "context": "...domain controller, the logs are cleared on the exchange server. Then Mega.nz or Dropbox are used to move, exfiltrate, and/or download victim data...",
+      "confidence": "medium"
+    },
+    {
+      "type": "md5",
+      "value": "944153fb9692634d6c70899b83676575",
+      "page_number": 3,
+      "source": "pdf_text",
+      "context": "...COMPROMISE (IOCs) Table 1: MD5 Hashes MD5 Description File Name 944153fb9692634d6c70899b83676575 ALPHV Windows Encryptor 341d43d4d5c2e526cadd88ae8da70c1c Anti...",
+      "confidence": "high"
+    },
+    {
+      "type": "md5",
+      "value": "341d43d4d5c2e526cadd88ae8da70c1c",
+      "page_number": 3,
+      "source": "pdf_text",
+      "context": "...Name 944153fb9692634d6c70899b83676575 ALPHV Windows Encryptor 341d43d4d5c2e526cadd88ae8da70c1c Anti Virus Tools Killer 363.sys",
+      "confidence": "high"
+    },
+    {
+      "type": "md5",
+      "value": "34aac5719824e5f13b80d6fe23cbfa07",
+      "page_number": 4,
+      "source": "pdf_text",
+      "context": "...duct ID: AA23-353A TLP:CLEAR TLP:CLEAR MD5 Description File Name 34aac5719824e5f13b80d6fe23cbfa07 CobaltStrike BEACON LMtool.exe eea9ab1f36394769d65909f6ae81834b...",
+      "confidence": "high"
+    },
+    {
+      "type": "md5",
+      "value": "eea9ab1f36394769d65909f6ae81834b",
+      "page_number": 4,
+      "source": "pdf_text",
+      "context": "...34aac5719824e5f13b80d6fe23cbfa07 CobaltStrike BEACON LMtool.exe eea9ab1f36394769d65909f6ae81834b CobaltStrike BEACON Info.exe 379bf8c60b091974f856f08475a03b04 AL...",
+      "confidence": "high"
+    },
+    {
+      "type": "md5",
+      "value": "379bf8c60b091974f856f08475a03b04",
+      "page_number": 4,
+      "source": "pdf_text",
+      "context": "...xe eea9ab1f36394769d65909f6ae81834b CobaltStrike BEACON Info.exe 379bf8c60b091974f856f08475a03b04 ALPHV Linux Encryptor him ebca4398e949286cb7f7f6c68c28e838 Simpl...",
+      "confidence": "high"
+    },
+    {
+      "type": "md5",
+      "value": "ebca4398e949286cb7f7f6c68c28e838",
+      "page_number": 4,
+      "source": "pdf_text",
+      "context": "...o.exe 379bf8c60b091974f856f08475a03b04 ALPHV Linux Encryptor him ebca4398e949286cb7f7f6c68c28e838 SimpleHelp Remote Management tool first.exe c04c386b945ccc04627...",
+      "confidence": "high"
+    },
+    {
+      "type": "md5",
+      "value": "c04c386b945ccc04627d1a885b500edf",
+      "page_number": 4,
+      "source": "pdf_text",
+      "context": "...86cb7f7f6c68c28e838 SimpleHelp Remote Management tool first.exe c04c386b945ccc04627d1a885b500edf Tunneler Tool conhost.exe 824d0e31fd08220a25c06baee1044818 Anti V...",
+      "confidence": "high"
+    },
+    {
+      "type": "md5",
+      "value": "824d0e31fd08220a25c06baee1044818",
+      "page_number": 4,
+      "source": "pdf_text",
+      "context": "...st.exe c04c386b945ccc04627d1a885b500edf Tunneler Tool conhost.exe 824d0e31fd08220a25c06baee1044818 Anti Virus Tools Killer ibmModule.dll eea9ab1f36394769d65909f6ae8...",
+      "confidence": "high"
+    },
+    {
+      "type": "md5",
+      "value": "61804a029e9b1753d58a6bf0274c25a6",
+      "page_number": 4,
+      "source": "pdf_text",
+      "context": "...634d6c70899b83676575 ALPHV Windows Encryptor 7O3cCX9YcHMV2.exe 61804a029e9b1753d58a6bf0274c25a6 MeshCentral Agent WPEHOSTSVC64.exe 83deea3b61b6a734e7e4a566dbb6...",
+      "confidence": "high"
+    },
+    {
+      "type": "md5",
+      "value": "83deea3b61b6a734e7e4a566dbb6bffa",
+      "page_number": 4,
+      "source": "pdf_text",
+      "context": "...4a029e9b1753d58a6bf0274c25a6 MeshCentral Agent WPEHOSTSVC64.exe 83deea3b61b6a734e7e4a566dbb6bffa ScreenConnect & attacker tools installer deployService.exe 873...",
+      "confidence": "high"
+    },
+    {
+      "type": "md5",
+      "value": "8738b8637a20fa65c6e64d84d1cfe570",
+      "page_number": 4,
+      "source": "pdf_text",
+      "context": "...ffa ScreenConnect & attacker tools installer deployService.exe 8738b8637a20fa65c6e64d84d1cfe570 Suspected Proxy Tool socks32.exe Table 2: SHA256 Hashes SHA256...",
+      "confidence": "high"
+    },
+    {
+      "type": "sha256",
+      "value": "c64300cf8bacc4e42e74715edf3f8c3287a780c9c0a38b0d9675d01e7e231f16",
+      "page_number": 4,
+      "source": "pdf_text",
+      "context": "...Proxy Tool socks32.exe Table 2: SHA256 Hashes SHA256 Description c64300cf8bacc4e42e74715edf3f8c3287a780c9c0a38b0d9675d01e7e231f16 ALPHV Windows Encryptor",
+      "confidence": "high"
+    },
+    {
+      "type": "sha256",
+      "value": "1f5e4e2c78451623cfbf32cf517a92253b7abfe0243297c5ddf7dd1448e460d5",
+      "page_number": 5,
+      "source": "pdf_text",
+      "context": "...| Product ID: AA23-353A TLP:CLEAR TLP:CLEAR SHA256 Description 1f5e4e2c78451623cfbf32cf517a92253b7abfe0243297c5ddf7dd1448e460d5 Anti Virus Tools Killer 3670dd4663adca40f168f3450fa9e7e84bc1a612d7...",
+      "confidence": "high"
+    },
+    {
+      "type": "sha256",
+      "value": "3670dd4663adca40f168f3450fa9e7e84bc1a612d78830004020b73bd40fcd71",
+      "page_number": 5,
+      "source": "pdf_text",
+      "context": "...cf517a92253b7abfe0243297c5ddf7dd1448e460d5 Anti Virus Tools Killer 3670dd4663adca40f168f3450fa9e7e84bc1a612d78830004020b73bd40fcd71 CobaltStrike BEACON af28b78c64a9effe3de0e5ccc778527428953837948d91...",
+      "confidence": "high"
+    },
+    {
+      "type": "sha256",
+      "value": "af28b78c64a9effe3de0e5ccc778527428953837948d913d64dbd0fa45942021",
+      "page_number": 5,
+      "source": "pdf_text",
+      "context": "...68f3450fa9e7e84bc1a612d78830004020b73bd40fcd71 CobaltStrike BEACON af28b78c64a9effe3de0e5ccc778527428953837948d913d64dbd0fa45942021 CobaltStrike BEACON bbfe7289de6ab1f374d0bcbeecf31cad2333b0928ea883...",
+      "confidence": "high"
+    },
+    {
+      "type": "sha256",
+      "value": "bbfe7289de6ab1f374d0bcbeecf31cad2333b0928ea883ca13b9e733b58e27b1",
+      "page_number": 5,
+      "source": "pdf_text",
+      "context": "...e0e5ccc778527428953837948d913d64dbd0fa45942021 CobaltStrike BEACON bbfe7289de6ab1f374d0bcbeecf31cad2333b0928ea883ca13b9e733b58e27b1 ALPHV Linux Encryptor 5d1df950b238825a36fa6204d1a2935a5fbcfe2a5991...",
+      "confidence": "high"
+    },
+    {
+      "type": "sha256",
+      "value": "5d1df950b238825a36fa6204d1a2935a5fbcfe2a5991a7fc69c74f476df67905",
+      "page_number": 5,
+      "source": "pdf_text",
+      "context": "...bcbeecf31cad2333b0928ea883ca13b9e733b58e27b1 ALPHV Linux Encryptor 5d1df950b238825a36fa6204d1a2935a5fbcfe2a5991a7fc69c74f476df67905 SimpleHelp Remote Management tool bd9edc3bf3d45e3cdf5236e8f8cd57a...",
+      "confidence": "high"
+    },
+    {
+      "type": "sha256",
+      "value": "bd9edc3bf3d45e3cdf5236e8f8cd57a95ca3b41f61e4cd5c6c0404a83519058e",
+      "page_number": 5,
+      "source": "pdf_text",
+      "context": "...fbcfe2a5991a7fc69c74f476df67905 SimpleHelp Remote Management tool bd9edc3bf3d45e3cdf5236e8f8cd57a95ca3b41f61e4cd5c6c0404a83519058e Tunneler Tool 732e24cb5d7ab558effc6dc88854f756016352c923ff5155dcb2e...",
+      "confidence": "high"
+    },
+    {
+      "type": "sha256",
+      "value": "732e24cb5d7ab558effc6dc88854f756016352c923ff5155dcb2eece35c19bc0",
+      "page_number": 5,
+      "source": "pdf_text",
+      "context": "...45e3cdf5236e8f8cd57a95ca3b41f61e4cd5c6c0404a83519058e Tunneler Tool 732e24cb5d7ab558effc6dc88854f756016352c923ff5155dcb2eece35c19bc0 Anti Virus Tools Killer Table 3: SHA1 Hashes SHA1 Description 3...",
+      "confidence": "high"
+    },
+    {
+      "type": "sha1",
+      "value": "3dd0f674526f30729bced4271e6b7eb0bb890c52",
+      "page_number": 5,
+      "source": "pdf_text",
+      "context": "...0 Anti Virus Tools Killer Table 3: SHA1 Hashes SHA1 Description 3dd0f674526f30729bced4271e6b7eb0bb890c52 ALPHV Windows Encryptor d6d442e8b3b0aef856ac86391e4a57bcb93c19ad...",
+      "confidence": "high"
+    },
+    {
+      "type": "sha1",
+      "value": "d6d442e8b3b0aef856ac86391e4a57bcb93c19ad",
+      "page_number": 5,
+      "source": "pdf_text",
+      "context": "...3dd0f674526f30729bced4271e6b7eb0bb890c52 ALPHV Windows Encryptor d6d442e8b3b0aef856ac86391e4a57bcb93c19ad Anti Virus Tools Killer 6b52543e4097f7c39cc913d55c0044fcf673f6fc C...",
+      "confidence": "high"
+    },
+    {
+      "type": "sha1",
+      "value": "6b52543e4097f7c39cc913d55c0044fcf673f6fc",
+      "page_number": 5,
+      "source": "pdf_text",
+      "context": "...r d6d442e8b3b0aef856ac86391e4a57bcb93c19ad Anti Virus Tools Killer 6b52543e4097f7c39cc913d55c0044fcf673f6fc CobaltStrike BEACON 004ba0454feb2c4033ff0bdb2ff67388af0c41b6 Cobal...",
+      "confidence": "high"
+    },
+    {
+      "type": "sha1",
+      "value": "004ba0454feb2c4033ff0bdb2ff67388af0c41b6",
+      "page_number": 5,
+      "source": "pdf_text",
+      "context": "...iller 6b52543e4097f7c39cc913d55c0044fcf673f6fc CobaltStrike BEACON 004ba0454feb2c4033ff0bdb2ff67388af0c41b6 CobaltStrike BEACON 430bd437162d4c60227288fa6a82cde8a5f87100 Simpl...",
+      "confidence": "high"
+    },
+    {
+      "type": "sha1",
+      "value": "430bd437162d4c60227288fa6a82cde8a5f87100",
+      "page_number": 5,
+      "source": "pdf_text",
+      "context": "...EACON 004ba0454feb2c4033ff0bdb2ff67388af0c41b6 CobaltStrike BEACON 430bd437162d4c60227288fa6a82cde8a5f87100 SimpleHelp Remote Management tool 1376ac8b5a126bb163423948bd1c7f86...",
+      "confidence": "high"
+    },
+    {
+      "type": "sha1",
+      "value": "1376ac8b5a126bb163423948bd1c7f861b4bfe32",
+      "page_number": 5,
+      "source": "pdf_text",
+      "context": "...162d4c60227288fa6a82cde8a5f87100 SimpleHelp Remote Management tool 1376ac8b5a126bb163423948bd1c7f861b4bfe32 Tunneler Tool 380f941f8047904607210add4c6da2da8f8cd398 Anti Virus...",
+      "confidence": "high"
+    },
+    {
+      "type": "sha1",
+      "value": "380f941f8047904607210add4c6da2da8f8cd398",
+      "page_number": 5,
+      "source": "pdf_text",
+      "context": "...gement tool 1376ac8b5a126bb163423948bd1c7f861b4bfe32 Tunneler Tool 380f941f8047904607210add4c6da2da8f8cd398 Anti Virus Tools Killer",
+      "confidence": "high"
+    },
+    {
+      "type": "domain",
+      "value": "resources.docusong.com",
+      "page_number": 6,
+      "source": "pdf_text",
+      "context": "...k Indicators Indicator Type Network Indicator Description Domain resources.docusong[.]com Command and Control Server Domain Fisa99.screenconnect[.]com Scre...",
+      "confidence": "medium"
+    },
+    {
+      "type": "domain",
+      "value": "fisa99.screenconnect.com",
+      "page_number": 6,
+      "source": "pdf_text",
+      "context": "...Domain resources.docusong[.]com Command and Control Server Domain Fisa99.screenconnect[.]com ScreenConnect Remote Access IP Address 5.199.168.24 Command and C...",
+      "confidence": "medium"
+    },
+    {
+      "type": "ipv4",
+      "value": "5.199.168.24",
+      "page_number": 6,
+      "source": "pdf_text",
+      "context": "...Fisa99.screenconnect[.]com ScreenConnect Remote Access IP Address 5.199.168.24 Command and Control Server IP Address 91.92.254.193 SimpleHelp Re...",
+      "confidence": "medium"
+    },
+    {
+      "type": "ipv4",
+      "value": "91.92.254.193",
+      "page_number": 6,
+      "source": "pdf_text",
+      "context": "...ss IP Address 5.199.168.24 Command and Control Server IP Address 91.92.254.193 SimpleHelp Remote Access Domain pcrendal[.]com Command and Contro...",
+      "confidence": "medium"
+    },
+    {
+      "type": "domain",
+      "value": "pcrendal.com",
+      "page_number": 6,
+      "source": "pdf_text",
+      "context": "...Server IP Address 91.92.254.193 SimpleHelp Remote Access Domain pcrendal[.]com Command and Control Server Domain instance-qqemas- relay[.]screenc...",
+      "confidence": "medium"
+    },
+    {
+      "type": "domain",
+      "value": "relay.screenconnect.com",
+      "page_number": 6,
+      "source": "pdf_text",
+      "context": "...pcrendal[.]com Command and Control Server Domain instance-qqemas- relay[.]screenconnect[.]com ScreenConnect Remote Access Domain instance-rbjvws- relay.screenco...",
+      "confidence": "medium"
+    },
+    {
+      "type": "ipv4",
+      "value": "5.199.168.233",
+      "page_number": 6,
+      "source": "pdf_text",
+      "context": "...- relay.screenconnect[.]com ScreenConnect Remote Access IP Address 5.199.168[.]233 IP Address used by Threat Actor IP Address 92.223.89[.]55 IP Addr...",
+      "confidence": "medium"
+    },
+    {
+      "type": "ipv4",
+      "value": "92.223.89.55",
+      "page_number": 6,
+      "source": "pdf_text",
+      "context": "...ddress 5.199.168[.]233 IP Address used by Threat Actor IP Address 92.223.89[.]55 IP Address used by Threat Actor IP Address 185.195.59[.]218 IP Ad...",
+      "confidence": "medium"
+    },
+    {
+      "type": "ipv4",
+      "value": "185.195.59.218",
+      "page_number": 6,
+      "source": "pdf_text",
+      "context": "...Address 92.223.89[.]55 IP Address used by Threat Actor IP Address 185.195.59[.]218 IP Address used by Threat Actor IP Address 51.159.103[.]112 IP Ad...",
+      "confidence": "medium"
+    },
+    {
+      "type": "ipv4",
+      "value": "51.159.103.112",
+      "page_number": 6,
+      "source": "pdf_text",
+      "context": "...dress 185.195.59[.]218 IP Address used by Threat Actor IP Address 51.159.103[.]112 IP Address used by Threat Actor IP Address 45.32.141[.]168 Comman...",
+      "confidence": "medium"
+    },
+    {
+      "type": "ipv4",
+      "value": "45.32.141.168",
+      "page_number": 6,
+      "source": "pdf_text",
+      "context": "...dress 51.159.103[.]112 IP Address used by Threat Actor IP Address 45.32.141[.]168 Command and Control Server IP Address 45.77.0[.]92 Command and Co...",
+      "confidence": "medium"
+    },
+    {
+      "type": "ipv4",
+      "value": "45.77.0.92",
+      "page_number": 6,
+      "source": "pdf_text",
+      "context": "...IP Address 45.32.141[.]168 Command and Control Server IP Address 45.77.0[.]92 Command and Control Server MITRE ATT&CK TACTICS AND TECHNIQUES See...",
+      "confidence": "medium"
+    },
+    {
+      "type": "email",
+      "value": "report@cisa.gov",
+      "page_number": 7,
+      "source": "pdf_text",
+      "context": "...mise or phishing incident to CISA via CISA’s 24/7 Operations Center (report@cisa.gov or 888-282-0870). State, local, tribal, or territorial government ent...",
+      "confidence": "medium"
+    },
+    {
+      "type": "email",
+      "value": "soc@cisecurity.org",
+      "page_number": 7,
+      "source": "pdf_text",
+      "context": "...ibal, or territorial government entities can also report to MS-ISAC (SOC@cisecurity.org or 866-787-4722). 6. To report spoofing or phishing attempts (or to...",
+      "confidence": "medium"
+    }
+  ],
+  "processing_time_seconds": 0.095
+}

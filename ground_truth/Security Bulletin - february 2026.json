@@ -1,0 +1,65 @@
+{
+  "filename": "Security Bulletin - february 2026.pdf",
+  "iocs": [
+    {
+      "type": "cve",
+      "value": "CVE-2026-21902",
+      "verified": true,
+      "source": "llm"
+    },
+    {
+      "type": "cve",
+      "value": "CVE-2026-20127",
+      "verified": true,
+      "source": "llm"
+    },
+    {
+      "type": "email",
+      "value": "info@cert.gov.vu",
+      "verified": false,
+      "source": "llm"
+    },
+    {
+      "type": "email",
+      "value": "incident@cert.gov.vu",
+      "verified": false,
+      "source": "llm"
+    },
+    {
+      "type": "cve",
+      "value": "CVE-2026-22769",
+      "verified": true,
+      "source": "llm"
+    },
+    {
+      "type": "cve",
+      "value": "CVE-2026-0488",
+      "verified": true,
+      "source": "llm"
+    },
+    {
+      "type": "cve",
+      "value": "CVE-2026-1731",
+      "verified": true,
+      "source": "llm"
+    },
+    {
+      "type": "cve",
+      "value": "CVE-2025-22225",
+      "verified": true,
+      "source": "llm"
+    },
+    {
+      "type": "cve",
+      "value": "CVE-2025-22226",
+      "verified": true,
+      "source": "llm"
+    },
+    {
+      "type": "cve",
+      "value": "CVE-2025-22224",
+      "verified": true,
+      "source": "llm"
+    }
+  ]
+}

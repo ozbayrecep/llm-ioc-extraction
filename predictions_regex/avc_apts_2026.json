@@ -1,0 +1,906 @@
+{
+  "file_name": "avc_apts_2026.pdf",
+  "total_iocs": 111,
+  "iocs_by_type": {
+    "cve": 0,
+    "md5": 0,
+    "sha1": 0,
+    "sha256": 60,
+    "ipv4": 0,
+    "ipv6": 0,
+    "domain": 2,
+    "url": 49,
+    "email": 0
+  },
+  "iocs": [
+    {
+      "type": "domain",
+      "value": "www.av-comparatives.org",
+      "page_number": 1,
+      "source": "pdf_text",
+      "context": "...ns APT Detection Coverage 2026 LAST REVISION: 16TH MARCH 2026 WWW.AV-COMPARATIVES.ORG",
+      "confidence": "medium"
+    },
+    {
+      "type": "url",
+      "value": "https://www.darkreading.com/vulnerabilities-threats/do-antivirus-companies-whitelist-nsa-malware-",
+      "page_number": 3,
+      "source": "pdf_text",
+      "context": "...erately suppress detections at the request of any authority. 1 https://www.darkreading.com/vulnerabilities-threats/do-antivirus-companies-whitelist-nsa-malware-, https://www.bankinfosecurity.com/blogs/anti-virus-conspiracy-theor...",
+      "confidence": "high"
+    },
+    {
+      "type": "url",
+      "value": "https://www.bankinfosecurity.com/blogs/anti-virus-conspiracy-theories-cut-both-ways-p-2509",
+      "page_number": 3,
+      "source": "pdf_text",
+      "context": "...erabilities-threats/do-antivirus-companies-whitelist-nsa-malware-, https://www.bankinfosecurity.com/blogs/anti-virus-conspiracy-theories-cut-both-ways-p-2509 2 https://www.bitsoffreedom.nl/2013/10/25/experts-call-upon-the-ven...",
+      "confidence": "high"
+    },
+    {
+      "type": "url",
+      "value": "https://www.bitsoffreedom.nl/2013/10/25/experts-call-upon-the-vendors-of-antivirus-software-for-",
+      "page_number": 3,
+      "source": "pdf_text",
+      "context": "...ity.com/blogs/anti-virus-conspiracy-theories-cut-both-ways-p-2509 2 https://www.bitsoffreedom.nl/2013/10/25/experts-call-upon-the-vendors-of-antivirus-software-for- transparency/, https://www.bitsoffreedom.nl/2013/11/15/av-vendors-we-...",
+      "confidence": "high"
+    },
+    {
+      "type": "url",
+      "value": "https://www.bitsoffreedom.nl/2013/11/15/av-vendors-we-will-act-upon-detecting-govt-",
+      "page_number": 3,
+      "source": "pdf_text",
+      "context": "...perts-call-upon-the-vendors-of-antivirus-software-for- transparency/, https://www.bitsoffreedom.nl/2013/11/15/av-vendors-we-will-act-upon-detecting-govt- malware/",
+      "confidence": "high"
+    },
+    {
+      "type": "url",
+      "value": "https://www.ccc.de/en/updates/2011/staatstrojaner",
+      "page_number": 4,
+      "source": "pdf_text",
+      "context": "...ormance against persistent, stealth - oriented adversaries. 3 https://www.ccc.de/en/updates/2011/staatstrojaner 4 https://www.tandfonline.com/doi/full/10.1080/13523260.2025.249871...",
+      "confidence": "high"
+    },
+    {
+      "type": "url",
+      "value": "https://www.tandfonline.com/doi/full/10.1080/13523260.2025.2498711",
+      "page_number": 4,
+      "source": "pdf_text",
+      "context": "...ries. 3 https://www.ccc.de/en/updates/2011/staatstrojaner 4 https://www.tandfonline.com/doi/full/10.1080/13523260.2025.2498711 5 https://www.av-comparatives.org/origin-evolution-an-in-depth-expl...",
+      "confidence": "high"
+    },
+    {
+      "type": "url",
+      "value": "https://www.av-comparatives.org/origin-evolution-an-in-depth-exploration-of-advanced-persistent-threat-",
+      "page_number": 4,
+      "source": "pdf_text",
+      "context": "...ttps://www.tandfonline.com/doi/full/10.1080/13523260.2025.2498711 5 https://www.av-comparatives.org/origin-evolution-an-in-depth-exploration-of-advanced-persistent-threat- apt-groups/, https://www.av-comparatives.org/spotlight-on-security-po...",
+      "confidence": "high"
+    },
+    {
+      "type": "url",
+      "value": "https://www.av-comparatives.org/spotlight-on-security-politics-and-cyber-security-a-troubled-",
+      "page_number": 4,
+      "source": "pdf_text",
+      "context": "...n-an-in-depth-exploration-of-advanced-persistent-threat- apt-groups/, https://www.av-comparatives.org/spotlight-on-security-politics-and-cyber-security-a-troubled- relationship/",
+      "confidence": "high"
+    },
+    {
+      "type": "url",
+      "value": "https://www.linkedin.com/in/andreasclementi/",
+      "page_number": 5,
+      "source": "pdf_text",
+      "context": "...reas Clementi6 Founder and CEO - AV-Comparatives7 6 https://www.linkedin.com/in/andreasclementi/ 7 https://www.av-comparatives.org/",
+      "confidence": "high"
+    },
+    {
+      "type": "url",
+      "value": "https://www.av-comparatives.org/",
+      "page_number": 5,
+      "source": "pdf_text",
+      "context": "...7 6 https://www.linkedin.com/in/andreasclementi/ 7 https://www.av-comparatives.org/",
+      "confidence": "high"
+    },
+    {
+      "type": "url",
+      "value": "https://www.linkedin.com/in/craiu/",
+      "page_number": 6,
+      "source": "pdf_text",
+      "context": "...our collective defences. Costin Raiu8 Co-founder - TLPBLACK9 8 https://www.linkedin.com/in/craiu/ 9 https://www.tlpblack.net",
+      "confidence": "high"
+    },
+    {
+      "type": "url",
+      "value": "https://www.tlpblack.net",
+      "page_number": 6,
+      "source": "pdf_text",
+      "context": "...8 Co-founder - TLPBLACK9 8 https://www.linkedin.com/in/craiu/ 9 https://www.tlpblack.net",
+      "confidence": "high"
+    },
+    {
+      "type": "url",
+      "value": "https://www.linkedin.com/in/hackerxbella/",
+      "page_number": 7,
+      "source": "pdf_text",
+      "context": "...aded. Allie Mellen10 Principal Analyst - Forrester11 10 https://www.linkedin.com/in/hackerxbella/ , https://www.hackerxbella.xyz/ , https://bit.ly/m/codewar 11 https...",
+      "confidence": "high"
+    },
+    {
+      "type": "url",
+      "value": "https://www.hackerxbella.xyz/",
+      "page_number": 7,
+      "source": "pdf_text",
+      "context": "...- Forrester11 10 https://www.linkedin.com/in/hackerxbella/ , https://www.hackerxbella.xyz/ , https://bit.ly/m/codewar 11 https://www.forrester.com",
+      "confidence": "high"
+    },
+    {
+      "type": "url",
+      "value": "https://bit.ly/m/codewar",
+      "page_number": 7,
+      "source": "pdf_text",
+      "context": "...//www.linkedin.com/in/hackerxbella/ , https://www.hackerxbella.xyz/ , https://bit.ly/m/codewar 11 https://www.forrester.com",
+      "confidence": "high"
+    },
+    {
+      "type": "url",
+      "value": "https://www.forrester.com",
+      "page_number": 7,
+      "source": "pdf_text",
+      "context": "...ella/ , https://www.hackerxbella.xyz/ , https://bit.ly/m/codewar 11 https://www.forrester.com",
+      "confidence": "high"
+    },
+    {
+      "type": "url",
+      "value": "https://www.hacklore.org/",
+      "page_number": 8,
+      "source": "pdf_text",
+      "context": "...ecurity – EFF15 Co-Founder – Coalition against Stalkerware16 12 https://www.hacklore.org/ 13 https://www.eff.org/cases/alhathloul-v-darkmatter-group 14 htt...",
+      "confidence": "high"
+    },
+    {
+      "type": "url",
+      "value": "https://www.eff.org/cases/alhathloul-v-darkmatter-group",
+      "page_number": 8,
+      "source": "pdf_text",
+      "context": "...oalition against Stalkerware16 12 https://www.hacklore.org/ 13 https://www.eff.org/cases/alhathloul-v-darkmatter-group 14 https://www.linkedin.com/in/eva-galperin-4825a92ba/ 15 https:/...",
+      "confidence": "high"
+    },
+    {
+      "type": "url",
+      "value": "https://www.linkedin.com/in/eva-galperin-4825a92ba/",
+      "page_number": 8,
+      "source": "pdf_text",
+      "context": "...rg/ 13 https://www.eff.org/cases/alhathloul-v-darkmatter-group 14 https://www.linkedin.com/in/eva-galperin-4825a92ba/ 15 https://www.eff.org/ - Electronic Frontier Foundation 16 https:...",
+      "confidence": "high"
+    },
+    {
+      "type": "url",
+      "value": "https://www.eff.org/",
+      "page_number": 8,
+      "source": "pdf_text",
+      "context": "...r-group 14 https://www.linkedin.com/in/eva-galperin-4825a92ba/ 15 https://www.eff.org/ - Electronic Frontier Foundation 16 https://stopstalkerware.org/",
+      "confidence": "high"
+    },
+    {
+      "type": "url",
+      "value": "https://stopstalkerware.org/",
+      "page_number": 8,
+      "source": "pdf_text",
+      "context": "...a92ba/ 15 https://www.eff.org/ - Electronic Frontier Foundation 16 https://stopstalkerware.org/",
+      "confidence": "high"
+    },
+    {
+      "type": "url",
+      "value": "https://www.amazon.com/Virus-English-Eddy-Willems-ebook/dp/B0F16NZHXV",
+      "page_number": 9,
+      "source": "pdf_text",
+      "context": "...Willems19 Founder and Security Evangelist - WAVCi20 17 https://www.amazon.com/Virus-English-Eddy-Willems-ebook/dp/B0F16NZHXV 18 https://www.amazon.com/-/en/dp/B07RL5RC87 19 https://be.linked...",
+      "confidence": "high"
+    },
+    {
+      "type": "url",
+      "value": "https://www.amazon.com/-/en/dp/B07RL5RC87",
+      "page_number": 9,
+      "source": "pdf_text",
+      "context": "...://www.amazon.com/Virus-English-Eddy-Willems-ebook/dp/B0F16NZHXV 18 https://www.amazon.com/-/en/dp/B07RL5RC87 19 https://be.linkedin.com/in/eddywillems 20 https://www.wavci.co...",
+      "confidence": "high"
+    },
+    {
+      "type": "url",
+      "value": "https://be.linkedin.com/in/eddywillems",
+      "page_number": 9,
+      "source": "pdf_text",
+      "context": "...ook/dp/B0F16NZHXV 18 https://www.amazon.com/-/en/dp/B07RL5RC87 19 https://be.linkedin.com/in/eddywillems 20 https://www.wavci.com - Willems Awareness, Vulnerabilities and C...",
+      "confidence": "high"
+    },
+    {
+      "type": "url",
+      "value": "https://www.wavci.com",
+      "page_number": 9,
+      "source": "pdf_text",
+      "context": "...m/-/en/dp/B07RL5RC87 19 https://be.linkedin.com/in/eddywillems 20 https://www.wavci.com - Willems Awareness, Vulnerabilities and Cybersecurity Insights (WAVC...",
+      "confidence": "high"
+    },
+    {
+      "type": "url",
+      "value": "https://attack.mitre.org/groups/",
+      "page_number": 12,
+      "source": "pdf_text",
+      "context": "...ulnerability remains operational at the time of testing. 21 https://attack.mitre.org/groups/ 22 https://apt.etda.or.th/cgi -bin/listgroups.cgi 23 https://ma...",
+      "confidence": "high"
+    },
+    {
+      "type": "url",
+      "value": "https://apt.etda.or.th/cgi",
+      "page_number": 12,
+      "source": "pdf_text",
+      "context": "...time of testing. 21 https://attack.mitre.org/groups/ 22 https://apt.etda.or.th/cgi -bin/listgroups.cgi 23 https://malpedia.caad.fkie.fraunhofer.de/...",
+      "confidence": "high"
+    },
+    {
+      "type": "url",
+      "value": "https://malpedia.caad.fkie.fraunhofer.de/",
+      "page_number": 12,
+      "source": "pdf_text",
+      "context": "...rg/groups/ 22 https://apt.etda.or.th/cgi -bin/listgroups.cgi 23 https://malpedia.caad.fkie.fraunhofer.de/",
+      "confidence": "high"
+    },
+    {
+      "type": "domain",
+      "value": "dr.web",
+      "page_number": 14,
+      "source": "pdf_text",
+      "context": "...States / Czech Republic Avira United States Bitdefender Romania Dr.Web Russian Federation ESET Slovakia K7 India Kaspersky Russian Fe...",
+      "confidence": "medium"
+    },
+    {
+      "type": "url",
+      "value": "https://www.av-comparatives.org/wp-content/uploads/2025/10/avc_mpt_202509.pdf",
+      "page_number": 24,
+      "source": "pdf_text",
+      "context": "...targeted threats and to complement the findings of this study. 24 https://www.av-comparatives.org/wp-content/uploads/2025/10/avc_mpt_202509.pdf 25 https://www.av-comparatives.org/wp-content/uploads/2025/11/avc_r...",
+      "confidence": "high"
+    },
+    {
+      "type": "url",
+      "value": "https://www.av-comparatives.org/wp-content/uploads/2025/11/avc_real-world_protection_2025b.pdf",
+      "page_number": 24,
+      "source": "pdf_text",
+      "context": "...v-comparatives.org/wp-content/uploads/2025/10/avc_mpt_202509.pdf 25 https://www.av-comparatives.org/wp-content/uploads/2025/11/avc_real-world_protection_2025b.pdf",
+      "confidence": "high"
+    },
+    {
+      "type": "sha256",
+      "value": "8e000f181d612e7b565d72094dbff27f55e711272fa9433da757448b7ea7efef",
+      "page_number": 27,
+      "source": "pdf_text",
+      "context": "...warebytes McAfee Microsoft Panda Quick Heal Sophos Trend Micro 8e000f181d612e7b565d72094dbff27f55e711272fa9433da757448b7ea7efef Andariel c71b1a31bdf3a08fa99ed1f6a1c5de...",
+      "confidence": "high"
+    },
+    {
+      "type": "sha256",
+      "value": "c71b1a31bdf3a08fa99ed1f6a1c5ded61e66f3d41e4ed88a12430d1c14ed10ca",
+      "page_number": 27,
+      "source": "pdf_text",
+      "context": "...e711272fa9433da757448b7ea7efef Andariel c71b1a31bdf3a08fa99ed1f6a1c5ded61e66f3d41e4ed88a12430d1c14ed10ca Animal Farm a90aa4a2fcd2992442bedd1fb09...",
+      "confidence": "high"
+    },
+    {
+      "type": "sha256",
+      "value": "a90aa4a2fcd2992442bedd1fb093241b5cb841a903fcee5dddbd6e5f85923bd3",
+      "page_number": 27,
+      "source": "pdf_text",
+      "context": "...3d41e4ed88a12430d1c14ed10ca Animal Farm a90aa4a2fcd2992442bedd1fb093241b5cb841a903fcee5dddbd6e5f85923bd3 APT10 12fac7d55f960749c8ffb423193b1a8bc...",
+      "confidence": "high"
+    },
+    {
+      "type": "sha256",
+      "value": "12fac7d55f960749c8ffb423193b1a8bcf5a9875bd7f81b80a26de4d50529c90",
+      "page_number": 27,
+      "source": "pdf_text",
+      "context": "...b5cb841a903fcee5dddbd6e5f85923bd3 APT10 12fac7d55f960749c8ffb423193b1a8bcf5a9875bd7f81b80a26de4d50529c90 APT35 5d211992004b170b75ec937f1a792adf6...",
+      "confidence": "high"
+    },
+    {
+      "type": "sha256",
+      "value": "5d211992004b170b75ec937f1a792adf68f40bd242bf7098c34a2b4095147d2d",
+      "page_number": 27,
+      "source": "pdf_text",
+      "context": "...bcf5a9875bd7f81b80a26de4d50529c90 APT35 5d211992004b170b75ec937f1a792adf68f40bd242bf7098c34a2b4095147d2d APT35 312e4e9a74c3e55e4c30cf0bb507ad067...",
+      "confidence": "high"
+    },
+    {
+      "type": "sha256",
+      "value": "312e4e9a74c3e55e4c30cf0bb507ad0678ad0a8495e80bc0d418e67e5d681a52",
+      "page_number": 27,
+      "source": "pdf_text",
+      "context": "...f68f40bd242bf7098c34a2b4095147d2d APT35 312e4e9a74c3e55e4c30cf0bb507ad0678ad0a8495e80bc0d418e67e5d681a52 APT-C-01 40904ec096c1e2b4f40f66f9bcaaa7...",
+      "confidence": "high"
+    },
+    {
+      "type": "sha256",
+      "value": "40904ec096c1e2b4f40f66f9bcaaa7a13dd6b62131b6189f06d6bdc7d36dbf39",
+      "page_number": 27,
+      "source": "pdf_text",
+      "context": "...ad0a8495e80bc0d418e67e5d681a52 APT-C-01 40904ec096c1e2b4f40f66f9bcaaa7a13dd6b62131b6189f06d6bdc7d36dbf39 APT-C-01 1aad95bfaa3cf62e199fb2a0bfd701...",
+      "confidence": "high"
+    },
+    {
+      "type": "sha256",
+      "value": "1aad95bfaa3cf62e199fb2a0bfd701a79cd1484f145ec7e8b7971662f806491d",
+      "page_number": 27,
+      "source": "pdf_text",
+      "context": "...d6b62131b6189f06d6bdc7d36dbf39 APT-C-01 1aad95bfaa3cf62e199fb2a0bfd701a79cd1484f145ec7e8b7971662f806491d Bitter 97aca43fe8683c220ad42fd3c5956662...",
+      "confidence": "high"
+    },
+    {
+      "type": "sha256",
+      "value": "97aca43fe8683c220ad42fd3c595666207bab28052acfdc7ebfe00e2b2b2b013",
+      "page_number": 27,
+      "source": "pdf_text",
+      "context": "...9cd1484f145ec7e8b7971662f806491d Bitter 97aca43fe8683c220ad42fd3c595666207bab28052acfdc7ebfe00e2b2b2b013 Bitter 9c9bdd3f41a80d86bcf729632e924464...",
+      "confidence": "high"
+    },
+    {
+      "type": "sha256",
+      "value": "9c9bdd3f41a80d86bcf729632e924464f27f4a8ae179a9b510d60a99ce2d6a6f",
+      "page_number": 27,
+      "source": "pdf_text",
+      "context": "...07bab28052acfdc7ebfe00e2b2b2b013 Bitter 9c9bdd3f41a80d86bcf729632e924464f27f4a8ae179a9b510d60a99ce2d6a6f BlackShadow 972414ffa0f0cf302a6702a8338...",
+      "confidence": "high"
+    },
+    {
+      "type": "sha256",
+      "value": "972414ffa0f0cf302a6702a83382393a2feb509f2abf4c592021bd3161947270",
+      "page_number": 27,
+      "source": "pdf_text",
+      "context": "...a8ae179a9b510d60a99ce2d6a6f BlackShadow 972414ffa0f0cf302a6702a83382393a2feb509f2abf4c592021bd3161947270 Careto 38489de0d8cdc5b208ead2ba87eb221e...",
+      "confidence": "high"
+    },
+    {
+      "type": "sha256",
+      "value": "38489de0d8cdc5b208ead2ba87eb221e010e8b78099c8704281d2a7755815349",
+      "page_number": 27,
+      "source": "pdf_text",
+      "context": "...2feb509f2abf4c592021bd3161947270 Careto 38489de0d8cdc5b208ead2ba87eb221e010e8b78099c8704281d2a7755815349 Confucius a652f35cb877145e83ab813733083...",
+      "confidence": "high"
+    },
+    {
+      "type": "sha256",
+      "value": "a652f35cb877145e83ab813733083bb25c7fc717522abf10377de1f7a8fc4b43",
+      "page_number": 27,
+      "source": "pdf_text",
+      "context": "...e8b78099c8704281d2a7755815349 Confucius a652f35cb877145e83ab813733083bb25c7fc717522abf10377de1f7a8fc4b43 Confucius f16befd79b7f8ffdaf934ef337a91...",
+      "confidence": "high"
+    },
+    {
+      "type": "sha256",
+      "value": "f16befd79b7f8ffdaf934ef337a91a5f1dc6da54c4b2bee5fe7a0eb38e8af39e",
+      "page_number": 27,
+      "source": "pdf_text",
+      "context": "...fc717522abf10377de1f7a8fc4b43 Confucius f16befd79b7f8ffdaf934ef337a91a5f1dc6da54c4b2bee5fe7a0eb38e8af39e CopperTurtle c7d8568afe0c9a9d4222ba0aaf...",
+      "confidence": "high"
+    },
+    {
+      "type": "sha256",
+      "value": "c7d8568afe0c9a9d4222ba0aaf23dc4afde45e689ff9c3be79118b2e05ffcb2e",
+      "page_number": 27,
+      "source": "pdf_text",
+      "context": "...54c4b2bee5fe7a0eb38e8af39e CopperTurtle c7d8568afe0c9a9d4222ba0aaf23dc4afde45e689ff9c3be79118b2e05ffcb2e Cycldek 4ce63dd6e0aff652ab940a82f1eb7a1...",
+      "confidence": "high"
+    },
+    {
+      "type": "sha256",
+      "value": "4ce63dd6e0aff652ab940a82f1eb7a12cd4f991af8fca8758bcfd2cc66051d9f",
+      "page_number": 27,
+      "source": "pdf_text",
+      "context": "...de45e689ff9c3be79118b2e05ffcb2e Cycldek 4ce63dd6e0aff652ab940a82f1eb7a12cd4f991af8fca8758bcfd2cc66051d9f Dark Hotel cb08828c867e72b25fbe97535541...",
+      "confidence": "high"
+    },
+    {
+      "type": "sha256",
+      "value": "cb08828c867e72b25fbe97535541af95088db7ead1120ee0a4bff7bc7dfd1bed",
+      "page_number": 27,
+      "source": "pdf_text",
+      "context": "...991af8fca8758bcfd2cc66051d9f Dark Hotel cb08828c867e72b25fbe97535541af95088db7ead1120ee0a4bff7bc7dfd1bed Dark Hotel cc70845c99bd8b2c0ad1923d9a31...",
+      "confidence": "high"
+    },
+    {
+      "type": "sha256",
+      "value": "cc70845c99bd8b2c0ad1923d9a3125d8825e7b8dcc47537c48c22b97b7bb5379",
+      "page_number": 27,
+      "source": "pdf_text",
+      "context": "...b7ead1120ee0a4bff7bc7dfd1bed Dark Hotel cc70845c99bd8b2c0ad1923d9a3125d8825e7b8dcc47537c48c22b97b7bb5379 Deimos WarFace 0c7b11e00416d0b6501305b2...",
+      "confidence": "high"
+    },
+    {
+      "type": "sha256",
+      "value": "0c7b11e00416d0b6501305b2dd9ac771320ed777d018f706548cc0a9d95cda97",
+      "page_number": 27,
+      "source": "pdf_text",
+      "context": "...cc47537c48c22b97b7bb5379 Deimos WarFace 0c7b11e00416d0b6501305b2dd9ac771320ed777d018f706548cc0a9d95cda97 Desert Falcons 5e6d4ffc2522f887dcf07653...",
+      "confidence": "high"
+    },
+    {
+      "type": "sha256",
+      "value": "5e6d4ffc2522f887dcf07653bcab1956766503ab8d2fc858d0eafbccc40735bc",
+      "page_number": 27,
+      "source": "pdf_text",
+      "context": "...d018f706548cc0a9d95cda97 Desert Falcons 5e6d4ffc2522f887dcf07653bcab1956766503ab8d2fc858d0eafbccc40735bc Desert Falcons 0b55cd286bf1199252f223a8...",
+      "confidence": "high"
+    },
+    {
+      "type": "sha256",
+      "value": "0b55cd286bf1199252f223a85039373872915317b2cac234a6b98ca819e8c85b",
+      "page_number": 27,
+      "source": "pdf_text",
+      "context": "...8d2fc858d0eafbccc40735bc Desert Falcons 0b55cd286bf1199252f223a85039373872915317b2cac234a6b98ca819e8c85b DroppingElephant a0c9b6a77dd3e6738a9f5c...",
+      "confidence": "high"
+    },
+    {
+      "type": "sha256",
+      "value": "a0c9b6a77dd3e6738a9f5c1a6704adeef904831d29392cf2c24a5628afecf563",
+      "page_number": 27,
+      "source": "pdf_text",
+      "context": "...cac234a6b98ca819e8c85b DroppingElephant a0c9b6a77dd3e6738a9f5c1a6704adeef904831d29392cf2c24a5628afecf563 DroppingElephant 7cbdef7187798036202112...",
+      "confidence": "high"
+    },
+    {
+      "type": "sha256",
+      "value": "7cbdef7187798036202112776f787621bd6e1870a4b4766db6bab413e2b354a2",
+      "page_number": 27,
+      "source": "pdf_text",
+      "context": "...392cf2c24a5628afecf563 DroppingElephant 7cbdef7187798036202112776f787621bd6e1870a4b4766db6bab413e2b354a2 Equation 567cef59d7ae5035763254f410dd33...",
+      "confidence": "high"
+    },
+    {
+      "type": "sha256",
+      "value": "567cef59d7ae5035763254f410dd339765bda1d03c733310f9374bd9a05b3274",
+      "page_number": 27,
+      "source": "pdf_text",
+      "context": "...6e1870a4b4766db6bab413e2b354a2 Equation 567cef59d7ae5035763254f410dd339765bda1d03c733310f9374bd9a05b3274 Gamaredon af8a94cf2d1e6c0031f8ceb4a7dc5...",
+      "confidence": "high"
+    },
+    {
+      "type": "sha256",
+      "value": "af8a94cf2d1e6c0031f8ceb4a7dc5d059f7572e2904d1dd1db293c1b0ab45d2e",
+      "page_number": 27,
+      "source": "pdf_text",
+      "context": "...da1d03c733310f9374bd9a05b3274 Gamaredon af8a94cf2d1e6c0031f8ceb4a7dc5d059f7572e2904d1dd1db293c1b0ab45d2e Gamaredon a6a71a00b1f1e2b37332b46161161...",
+      "confidence": "high"
+    },
+    {
+      "type": "sha256",
+      "value": "a6a71a00b1f1e2b37332b461611615f98f3aefc57c0274cf1ab217b66149912a",
+      "page_number": 27,
+      "source": "pdf_text",
+      "context": "...572e2904d1dd1db293c1b0ab45d2e Gamaredon a6a71a00b1f1e2b37332b461611615f98f3aefc57c0274cf1ab217b66149912a GazaTeam 93c402df2e10014d963c164f3e865c...",
+      "confidence": "high"
+    },
+    {
+      "type": "sha256",
+      "value": "93c402df2e10014d963c164f3e865c918918904b4a3fdfcf8580bcc646293844",
+      "page_number": 27,
+      "source": "pdf_text",
+      "context": "...3aefc57c0274cf1ab217b66149912a GazaTeam 93c402df2e10014d963c164f3e865c918918904b4a3fdfcf8580bcc646293844 HoneyMyte 5d520852001feaec8b3c73cbd44f5...",
+      "confidence": "high"
+    },
+    {
+      "type": "sha256",
+      "value": "5d520852001feaec8b3c73cbd44f5cbdc0da27d2ae481db9bd7e4db87736dfdc",
+      "page_number": 27,
+      "source": "pdf_text",
+      "context": "...8904b4a3fdfcf8580bcc646293844 HoneyMyte 5d520852001feaec8b3c73cbd44f5cbdc0da27d2ae481db9bd7e4db87736dfdc IamTheKing ab729f03aad4747540ed7976baca...",
+      "confidence": "high"
+    },
+    {
+      "type": "sha256",
+      "value": "ab729f03aad4747540ed7976baca301dce60af0166e47db5a4cdb767cf98c244",
+      "page_number": 27,
+      "source": "pdf_text",
+      "context": "...27d2ae481db9bd7e4db87736dfdc IamTheKing ab729f03aad4747540ed7976baca301dce60af0166e47db5a4cdb767cf98c244 IamTheKing 8a3a2a66d92a89f4641f4fcb756a...",
+      "confidence": "high"
+    },
+    {
+      "type": "sha256",
+      "value": "8a3a2a66d92a89f4641f4fcb756a2bd55396de9184bc5b6812663f5018a9540c",
+      "page_number": 27,
+      "source": "pdf_text",
+      "context": "...af0166e47db5a4cdb767cf98c244 IamTheKing 8a3a2a66d92a89f4641f4fcb756a2bd55396de9184bc5b6812663f5018a9540c Icefog 91455af29b9642be775b5eee39a78aac...",
+      "confidence": "high"
+    },
+    {
+      "type": "sha256",
+      "value": "91455af29b9642be775b5eee39a78aac1cef16d5164534fee6f6b9363445bf0a",
+      "page_number": 27,
+      "source": "pdf_text",
+      "context": "...5396de9184bc5b6812663f5018a9540c Icefog 91455af29b9642be775b5eee39a78aac1cef16d5164534fee6f6b9363445bf0a IronHusky a5d923969f33af36fae92e986d920...",
+      "confidence": "high"
+    },
+    {
+      "type": "sha256",
+      "value": "a5d923969f33af36fae92e986d920eb79b9e3b3ac57d754cd4241942b09eb6ed",
+      "page_number": 27,
+      "source": "pdf_text",
+      "context": "...f16d5164534fee6f6b9363445bf0a IronHusky a5d923969f33af36fae92e986d920eb79b9e3b3ac57d754cd4241942b09eb6ed Kimsuky 72977f68b612a55d29a3619c0751448...",
+      "confidence": "high"
+    },
+    {
+      "type": "sha256",
+      "value": "72977f68b612a55d29a3619c07514481517dea855d4839f03d159a2114ff6d94",
+      "page_number": 27,
+      "source": "pdf_text",
+      "context": "...b9e3b3ac57d754cd4241942b09eb6ed Kimsuky 72977f68b612a55d29a3619c07514481517dea855d4839f03d159a2114ff6d94 Konni fa8205ae88a2e7a03d72d7dafcb2a8502...",
+      "confidence": "high"
+    },
+    {
+      "type": "sha256",
+      "value": "fa8205ae88a2e7a03d72d7dafcb2a85027341b2564166d7b889cdf94d8806313",
+      "page_number": 27,
+      "source": "pdf_text",
+      "context": "...1517dea855d4839f03d159a2114ff6d94 Konni fa8205ae88a2e7a03d72d7dafcb2a85027341b2564166d7b889cdf94d8806313 Konni 2c84d4bdd3e892435ceca91a98ebbf212...",
+      "confidence": "high"
+    },
+    {
+      "type": "sha256",
+      "value": "2c84d4bdd3e892435ceca91a98ebbf21295f596155b2e52be3823b5f9ab2a123",
+      "page_number": 27,
+      "source": "pdf_text",
+      "context": "...027341b2564166d7b889cdf94d8806313 Konni 2c84d4bdd3e892435ceca91a98ebbf21295f596155b2e52be3823b5f9ab2a123 Lamberts 59db1413c8c48a7550be26b2eecdb4...",
+      "confidence": "high"
+    },
+    {
+      "type": "sha256",
+      "value": "59db1413c8c48a7550be26b2eecdb4d80c8a18222844e567a4d97b2c3ac810fd",
+      "page_number": 27,
+      "source": "pdf_text",
+      "context": "...5f596155b2e52be3823b5f9ab2a123 Lamberts 59db1413c8c48a7550be26b2eecdb4d80c8a18222844e567a4d97b2c3ac810fd Lamberts 970d43683504bb20fd0b3ee9c79d1f...",
+      "confidence": "high"
+    },
+    {
+      "type": "sha256",
+      "value": "970d43683504bb20fd0b3ee9c79d1f0ef6eeb3e459ac8e42a41725ad015afb15",
+      "page_number": 27,
+      "source": "pdf_text",
+      "context": "...8a18222844e567a4d97b2c3ac810fd Lamberts 970d43683504bb20fd0b3ee9c79d1f0ef6eeb3e459ac8e42a41725ad015afb15 Lazarus ca784c1f7663e286265731eebf8d3e0...",
+      "confidence": "high"
+    },
+    {
+      "type": "sha256",
+      "value": "ca784c1f7663e286265731eebf8d3e0829e575ce86d5a8d89d57b53c0a9bef84",
+      "page_number": 27,
+      "source": "pdf_text",
+      "context": "...6eeb3e459ac8e42a41725ad015afb15 Lazarus ca784c1f7663e286265731eebf8d3e0829e575ce86d5a8d89d57b53c0a9bef84 LuckyMouse",
+      "confidence": "high"
+    },
+    {
+      "type": "sha256",
+      "value": "57a40d6a7db3f5ca56458d73b74051f57f2f9fb32d9d8e792647ba65f22866f6",
+      "page_number": 28,
+      "source": "pdf_text",
+      "context": "APT Detection Coverage 2026 www.av-comparatives.org 28 57a40d6a7db3f5ca56458d73b74051f57f2f9fb32d9d8e792647ba65f22866f6 Machete 7d7e175d5d8cd2ba50c005bdcb7691b...",
+      "confidence": "high"
+    },
+    {
+      "type": "sha256",
+      "value": "7d7e175d5d8cd2ba50c005bdcb7691b8abbd9cbf23b3823484bbf447a8f8df05",
+      "page_number": 28,
+      "source": "pdf_text",
+      "context": "...f2f9fb32d9d8e792647ba65f22866f6 Machete 7d7e175d5d8cd2ba50c005bdcb7691b8abbd9cbf23b3823484bbf447a8f8df05 Machete 13c4055efd92dab5788c8bf8a437366...",
+      "confidence": "high"
+    },
+    {
+      "type": "sha256",
+      "value": "13c4055efd92dab5788c8bf8a437366b1bbb9a8324fdebb8480fed157125294f",
+      "page_number": 28,
+      "source": "pdf_text",
+      "context": "...bbd9cbf23b3823484bbf447a8f8df05 Machete 13c4055efd92dab5788c8bf8a437366b1bbb9a8324fdebb8480fed157125294f MuddyWater 3d0e3136ed28397eaf4414aaa072...",
+      "confidence": "high"
+    },
+    {
+      "type": "sha256",
+      "value": "3d0e3136ed28397eaf4414aaa072ab11a1787ae0973666745add52d2f471b57b",
+      "page_number": 28,
+      "source": "pdf_text",
+      "context": "...9a8324fdebb8480fed157125294f MuddyWater 3d0e3136ed28397eaf4414aaa072ab11a1787ae0973666745add52d2f471b57b Naikon a45f46782fecd68ae80b7eb322ff4d54...",
+      "confidence": "high"
+    },
+    {
+      "type": "sha256",
+      "value": "a45f46782fecd68ae80b7eb322ff4d546435104fcf7aa353741195b58047233b",
+      "page_number": 28,
+      "source": "pdf_text",
+      "context": "...a1787ae0973666745add52d2f471b57b Naikon a45f46782fecd68ae80b7eb322ff4d546435104fcf7aa353741195b58047233b Naikon a9f0df941172cc4a9c8b242fd4109403...",
+      "confidence": "high"
+    },
+    {
+      "type": "sha256",
+      "value": "a9f0df941172cc4a9c8b242fd41094033e15fa9c5e3781656df3888a4d47f834",
+      "page_number": 28,
+      "source": "pdf_text",
+      "context": "...6435104fcf7aa353741195b58047233b Naikon a9f0df941172cc4a9c8b242fd41094033e15fa9c5e3781656df3888a4d47f834 Naikon 08e7ff36d9bb8cd20594915bede78c7a...",
+      "confidence": "high"
+    },
+    {
+      "type": "sha256",
+      "value": "08e7ff36d9bb8cd20594915bede78c7a090a391e4454fdd323d2bbbee04a7820",
+      "page_number": 28,
+      "source": "pdf_text",
+      "context": "...3e15fa9c5e3781656df3888a4d47f834 Naikon 08e7ff36d9bb8cd20594915bede78c7a090a391e4454fdd323d2bbbee04a7820 Origami Elephant 3e1fa107415ab5aa9b1d5e...",
+      "confidence": "high"
+    },
+    {
+      "type": "sha256",
+      "value": "3e1fa107415ab5aa9b1d5e55585226e0fde73d4b87a589bea073fda8d7a45b18",
+      "page_number": 28,
+      "source": "pdf_text",
+      "context": "...54fdd323d2bbbee04a7820 Origami Elephant 3e1fa107415ab5aa9b1d5e55585226e0fde73d4b87a589bea073fda8d7a45b18 Origami Elephant 810f7c6853aa6a93210080...",
+      "confidence": "high"
+    },
+    {
+      "type": "sha256",
+      "value": "810f7c6853aa6a932100801239a06e0e3a7d33f138d96c2f7b596e073b90e247",
+      "page_number": 28,
+      "source": "pdf_text",
+      "context": "...a589bea073fda8d7a45b18 Origami Elephant 810f7c6853aa6a932100801239a06e0e3a7d33f138d96c2f7b596e073b90e247 Platinum 027ff8faf7952d791e39c9dda392df...",
+      "confidence": "high"
+    },
+    {
+      "type": "sha256",
+      "value": "027ff8faf7952d791e39c9dda392dfce1094a4ceece46dbd2f53cf2ad5f8bc21",
+      "page_number": 28,
+      "source": "pdf_text",
+      "context": "...7d33f138d96c2f7b596e073b90e247 Platinum 027ff8faf7952d791e39c9dda392dfce1094a4ceece46dbd2f53cf2ad5f8bc21 Poisoned Flight f6cb59b697cd27359f12228...",
+      "confidence": "high"
+    },
+    {
+      "type": "sha256",
+      "value": "f6cb59b697cd27359f12228cf11ae5aa21b17e1845ae8007c668319672cdfb33",
+      "page_number": 28,
+      "source": "pdf_text",
+      "context": "...ce46dbd2f53cf2ad5f8bc21 Poisoned Flight f6cb59b697cd27359f12228cf11ae5aa21b17e1845ae8007c668319672cdfb33 Poisoned Flight 70e4b5d32abfa9134122ae3...",
+      "confidence": "high"
+    },
+    {
+      "type": "sha256",
+      "value": "70e4b5d32abfa9134122ae36ba64d060bc6c1d33fbabcf7869d3df5e337698a4",
+      "page_number": 28,
+      "source": "pdf_text",
+      "context": "...5ae8007c668319672cdfb33 Poisoned Flight 70e4b5d32abfa9134122ae36ba64d060bc6c1d33fbabcf7869d3df5e337698a4 POLONIUM 523ad50b498bfb5ab688d9b1958c80...",
+      "confidence": "high"
+    },
+    {
+      "type": "sha256",
+      "value": "523ad50b498bfb5ab688d9b1958c8058f905b634befc65e96f9f947e40893e5b",
+      "page_number": 28,
+      "source": "pdf_text",
+      "context": "...6c1d33fbabcf7869d3df5e337698a4 POLONIUM 523ad50b498bfb5ab688d9b1958c8058f905b634befc65e96f9f947e40893e5b Putter Panda a569f3b02a4be99e0b4a9f1cff...",
+      "confidence": "high"
+    },
+    {
+      "type": "sha256",
+      "value": "a569f3b02a4be99e0b4a9f1cff43115da803f0660dd4df114b624316f3f63dc6",
+      "page_number": 28,
+      "source": "pdf_text",
+      "context": "...34befc65e96f9f947e40893e5b Putter Panda a569f3b02a4be99e0b4a9f1cff43115da803f0660dd4df114b624316f3f63dc6 Putter Panda 271c763c06b46601e6936a462a...",
+      "confidence": "high"
+    },
+    {
+      "type": "sha256",
+      "value": "271c763c06b46601e6936a462a8ad614a02c0b1581aed014192497571f904329",
+      "page_number": 28,
+      "source": "pdf_text",
+      "context": "...660dd4df114b624316f3f63dc6 Putter Panda 271c763c06b46601e6936a462a8ad614a02c0b1581aed014192497571f904329 Sidewinder 57e96a1136510ac67ff8a3f3e067...",
+      "confidence": "high"
+    },
+    {
+      "type": "sha256",
+      "value": "57e96a1136510ac67ff8a3f3e06787f6e6c09da64c318e01b6653fac19b7894f",
+      "page_number": 28,
+      "source": "pdf_text",
+      "context": "...0b1581aed014192497571f904329 Sidewinder 57e96a1136510ac67ff8a3f3e06787f6e6c09da64c318e01b6653fac19b7894f Sofacy 776780cab8371fea0d2103a8c284d3ef...",
+      "confidence": "high"
+    },
+    {
+      "type": "sha256",
+      "value": "776780cab8371fea0d2103a8c284d3eff9271f4e16042c0734369f1c9e9d939d",
+      "page_number": 28,
+      "source": "pdf_text",
+      "context": "...e6c09da64c318e01b6653fac19b7894f Sofacy 776780cab8371fea0d2103a8c284d3eff9271f4e16042c0734369f1c9e9d939d Sofacy 515574aa8af8dbb3d290390c4b450e3f...",
+      "confidence": "high"
+    },
+    {
+      "type": "sha256",
+      "value": "515574aa8af8dbb3d290390c4b450e3f924cbb4b0c5afe91f9d104b90c460a3d",
+      "page_number": 28,
+      "source": "pdf_text",
+      "context": "...f9271f4e16042c0734369f1c9e9d939d Sofacy 515574aa8af8dbb3d290390c4b450e3f924cbb4b0c5afe91f9d104b90c460a3d Spring Dragon e2e160457ded4250df719a453...",
+      "confidence": "high"
+    },
+    {
+      "type": "sha256",
+      "value": "e2e160457ded4250df719a453dd9973ee289b54af32a9f38b037bfaceb8d551d",
+      "page_number": 28,
+      "source": "pdf_text",
+      "context": "...b0c5afe91f9d104b90c460a3d Spring Dragon e2e160457ded4250df719a453dd9973ee289b54af32a9f38b037bfaceb8d551d Spring Dragon b09efcca78c60f1d92c061a21...",
+      "confidence": "high"
+    },
+    {
+      "type": "sha256",
+      "value": "b09efcca78c60f1d92c061a21908a9c2806da6bc217ccfa261f9ae84a5d3be95",
+      "page_number": 28,
+      "source": "pdf_text",
+      "context": "...af32a9f38b037bfaceb8d551d Spring Dragon b09efcca78c60f1d92c061a21908a9c2806da6bc217ccfa261f9ae84a5d3be95 VVV 1a64c805739aa64b2e38f00c7887e80afda...",
+      "confidence": "high"
+    },
+    {
+      "type": "sha256",
+      "value": "1a64c805739aa64b2e38f00c7887e80afdaaf82e719d892d08aebf72e3a52760",
+      "page_number": 28,
+      "source": "pdf_text",
+      "context": "...9c2806da6bc217ccfa261f9ae84a5d3be95 VVV 1a64c805739aa64b2e38f00c7887e80afdaaf82e719d892d08aebf72e3a52760 Zebrocy 409c212ec3571e917b112dbb00f5123...",
+      "confidence": "high"
+    },
+    {
+      "type": "sha256",
+      "value": "409c212ec3571e917b112dbb00f51238da0570c0ca29592fd752cbe52381cb47",
+      "page_number": 28,
+      "source": "pdf_text",
+      "context": "...daaf82e719d892d08aebf72e3a52760 Zebrocy 409c212ec3571e917b112dbb00f51238da0570c0ca29592fd752cbe52381cb47 Zebrocy The following are a...",
+      "confidence": "high"
+    },
+    {
+      "type": "url",
+      "value": "https://assets.kpmg.com/content/dam/kpmgsites/in/pdf/2022/04/apt28-18-apr-2022.pdf.coredownload.inline.pdf",
+      "page_number": 28,
+      "source": "pdf_text",
+      "context": "...cly accessible sources providing indicators of compromise (IoCs): • https://assets.kpmg.com/content/dam/kpmgsites/in/pdf/2022/04/apt28-18-apr-2022.pdf.coredownload.inline.pdf • https://blog.talosintelligence.com/mustang-panda-targets-europe/...",
+      "confidence": "high"
+    },
+    {
+      "type": "url",
+      "value": "https://blog.talosintelligence.com/mustang-panda-targets-europe/",
+      "page_number": 28,
+      "source": "pdf_text",
+      "context": "...tes/in/pdf/2022/04/apt28-18-apr-2022.pdf.coredownload.inline.pdf • https://blog.talosintelligence.com/mustang-panda-targets-europe/ • https://documents.trendmicro.com/assets/appendix-untangling-the-...",
+      "confidence": "high"
+    },
+    {
+      "type": "url",
+      "value": "https://documents.trendmicro.com/assets/appendix-untangling-the-patchwork-cyberespionage-group.pdf",
+      "page_number": 28,
+      "source": "pdf_text",
+      "context": "...https://blog.talosintelligence.com/mustang-panda-targets-europe/ • https://documents.trendmicro.com/assets/appendix-untangling-the-patchwork-cyberespionage-group.pdf • https://media.kasperskycontenthub.com/wp-content/uploads/sites/4...",
+      "confidence": "high"
+    },
+    {
+      "type": "url",
+      "value": "https://media.kasperskycontenthub.com/wp-content/uploads/sites/43/2018/03/08080840/Kaspersky_Lab_crouching_yeti_appendixes_eng_final.pdf",
+      "page_number": 28,
+      "source": "pdf_text",
+      "context": "...ssets/appendix-untangling-the-patchwork-cyberespionage-group.pdf • https://media.kasperskycontenthub.com/wp-content/uploads/sites/43/2018/03/08080840/Kaspersky_Lab_crouching_yeti_appendixes_eng_final.pdf • https://research.checkpoint.com/2020/naikon-apt-cyber-espionage...",
+      "confidence": "high"
+    },
+    {
+      "type": "url",
+      "value": "https://research.checkpoint.com/2020/naikon-apt-cyber-espionage-reloaded/",
+      "page_number": 28,
+      "source": "pdf_text",
+      "context": ".../08080840/Kaspersky_Lab_crouching_yeti_appendixes_eng_final.pdf • https://research.checkpoint.com/2020/naikon-apt-cyber-espionage-reloaded/ • https://sebdraven.medium.com/apt-sidewinder-changes-theirs-ttps-...",
+      "confidence": "high"
+    },
+    {
+      "type": "url",
+      "value": "https://sebdraven.medium.com/apt-sidewinder-changes-theirs-ttps-to-install-their-backdoor-f92604a2739",
+      "page_number": 28,
+      "source": "pdf_text",
+      "context": "...esearch.checkpoint.com/2020/naikon-apt-cyber-espionage-reloaded/ • https://sebdraven.medium.com/apt-sidewinder-changes-theirs-ttps-to-install-their-backdoor-f92604a2739 • https://securelist.com/el-machete/66108/ • https://securelist...",
+      "confidence": "high"
+    },
+    {
+      "type": "url",
+      "value": "https://securelist.com/el-machete/66108/",
+      "page_number": 28,
+      "source": "pdf_text",
+      "context": "...winder-changes-theirs-ttps-to-install-their-backdoor-f92604a2739 • https://securelist.com/el-machete/66108/ • https://securelist.com/iamtheking-and-the-slothfulmedia-malware-...",
+      "confidence": "high"
+    },
+    {
+      "type": "url",
+      "value": "https://securelist.com/iamtheking-and-the-slothfulmedia-malware-family/99000/",
+      "page_number": 28,
+      "source": "pdf_text",
+      "context": "...ckdoor-f92604a2739 • https://securelist.com/el-machete/66108/ • https://securelist.com/iamtheking-and-the-slothfulmedia-malware-family/99000/ • https://socradar.io/labs/campaigns/1062/details • https://uni...",
+      "confidence": "high"
+    },
+    {
+      "type": "url",
+      "value": "https://socradar.io/labs/campaigns/1062/details",
+      "page_number": 28,
+      "source": "pdf_text",
+      "context": "...elist.com/iamtheking-and-the-slothfulmedia-malware-family/99000/ • https://socradar.io/labs/campaigns/1062/details • https://unit42.paloaltonetworks.com/mile-tea-cyber-espionage-cam...",
+      "confidence": "high"
+    },
+    {
+      "type": "url",
+      "value": "https://unit42.paloaltonetworks.com/mile-tea-cyber-espionage-campaign-targets-asia-pacific-businesses-and-government-agencies/",
+      "page_number": 28,
+      "source": "pdf_text",
+      "context": "...mily/99000/ • https://socradar.io/labs/campaigns/1062/details • https://unit42.paloaltonetworks.com/mile-tea-cyber-espionage-campaign-targets-asia-pacific-businesses-and-government-agencies/ • https://unit42.paloaltonetworks.com/scarlet-mimic-years-long-esp...",
+      "confidence": "high"
+    },
+    {
+      "type": "url",
+      "value": "https://unit42.paloaltonetworks.com/scarlet-mimic-years-long-espionage-targets-minority-activists/",
+      "page_number": 28,
+      "source": "pdf_text",
+      "context": "...ampaign-targets-asia-pacific-businesses-and-government-agencies/ • https://unit42.paloaltonetworks.com/scarlet-mimic-years-long-espionage-targets-minority-activists/ • https://unit42.paloaltonetworks.com/unit42-analysing-10-year-old...",
+      "confidence": "high"
+    },
+    {
+      "type": "url",
+      "value": "https://unit42.paloaltonetworks.com/unit42-analysing-10-year-old-snowball/",
+      "page_number": 28,
+      "source": "pdf_text",
+      "context": "...m/scarlet-mimic-years-long-espionage-targets-minority-activists/ • https://unit42.paloaltonetworks.com/unit42-analysing-10-year-old-snowball/ • https://www.bsidesdub.ie/past/media/2021/cyber_espionage_reloade...",
+      "confidence": "high"
+    },
+    {
+      "type": "url",
+      "value": "https://www.bsidesdub.ie/past/media/2021/cyber_espionage_reloaded.pdf",
+      "page_number": 28,
+      "source": "pdf_text",
+      "context": "...it42.paloaltonetworks.com/unit42-analysing-10-year-old-snowball/ • https://www.bsidesdub.ie/past/media/2021/cyber_espionage_reloaded.pdf • https://www.trendmicro.com/en_us/research/18/b/deciphering -con...",
+      "confidence": "high"
+    },
+    {
+      "type": "url",
+      "value": "https://www.trendmicro.com/en_us/research/18/b/deciphering",
+      "page_number": 28,
+      "source": "pdf_text",
+      "context": "...//www.bsidesdub.ie/past/media/2021/cyber_espionage_reloaded.pdf • https://www.trendmicro.com/en_us/research/18/b/deciphering -confucius-cyberespionage-operations.html",
+      "confidence": "high"
+    },
+    {
+      "type": "url",
+      "value": "https://securelist.com/the-desert-falcons-targeted-attacks/68817/",
+      "page_number": 29,
+      "source": "pdf_text",
+      "context": "...ocial-engineering techniques rather than complex malware. 26 https://securelist.com/the-desert-falcons-targeted-attacks/68817/ https://web.archive.org/web/20240208234008/www.sentinelone.com/l...",
+      "confidence": "high"
+    },
+    {
+      "type": "url",
+      "value": "https://web.archive.org/web/20240208234008/www.sentinelone.com/labs/the-israel-hamas-war-cyber-",
+      "page_number": 29,
+      "source": "pdf_text",
+      "context": "...ttps://securelist.com/the-desert-falcons-targeted-attacks/68817/ https://web.archive.org/web/20240208234008/www.sentinelone.com/labs/the-israel-hamas-war-cyber- domain-state-sponsored-activity-of-interest/ 27 https://www.welives...",
+      "confidence": "high"
+    },
+    {
+      "type": "url",
+      "value": "https://www.welivesecurity.com/2022/01/18/donot-go-do-not-respawn/",
+      "page_number": 29,
+      "source": "pdf_text",
+      "context": "...el-hamas-war-cyber- domain-state-sponsored-activity-of-interest/ 27 https://www.welivesecurity.com/2022/01/18/donot-go-do-not-respawn/ 28 https://www.cisa.gov/news-events/cybersecurity-advisories/aa23-3...",
+      "confidence": "high"
+    },
+    {
+      "type": "url",
+      "value": "https://www.cisa.gov/news-events/cybersecurity-advisories/aa23-341a",
+      "page_number": 29,
+      "source": "pdf_text",
+      "context": "...tps://www.welivesecurity.com/2022/01/18/donot-go-do-not-respawn/ 28 https://www.cisa.gov/news-events/cybersecurity-advisories/aa23-341a, https://www.microsoft.com/en-us/security/blog/2025/01/16/new -sta...",
+      "confidence": "high"
+    },
+    {
+      "type": "url",
+      "value": "https://www.microsoft.com/en-us/security/blog/2025/01/16/new",
+      "page_number": 29,
+      "source": "pdf_text",
+      "context": "...ps://www.cisa.gov/news-events/cybersecurity-advisories/aa23-341a, https://www.microsoft.com/en-us/security/blog/2025/01/16/new -star-blizzard-spear-phishing-campaign- targets-whatsapp-accounts/",
+      "confidence": "high"
+    }
+  ],
+  "processing_time_seconds": 0.938
+}

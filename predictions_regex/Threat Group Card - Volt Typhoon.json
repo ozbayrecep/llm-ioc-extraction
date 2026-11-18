@@ -1,0 +1,242 @@
+{
+  "file_name": "Threat Group Card - Volt Typhoon.pdf",
+  "total_iocs": 28,
+  "iocs_by_type": {
+    "cve": 1,
+    "md5": 0,
+    "sha1": 0,
+    "sha256": 0,
+    "ipv4": 0,
+    "ipv6": 0,
+    "domain": 0,
+    "url": 26,
+    "email": 1
+  },
+  "iocs": [
+    {
+      "type": "url",
+      "value": "https://www.secureworks.com/blog/chinese-cyberespionage-group-bronze-silhouette-",
+      "page_number": 1,
+      "source": "pdf_text",
+      "context": "...BRONZE SILHOUETTE Targets U.S. Government and Defense Organizations <https://www.secureworks.com/blog/chinese-cyberespionage-group-bronze-silhouette- targets-us-government-and-defense-organizations> Feb 2022 Routers Roa...",
+      "confidence": "high"
+    },
+    {
+      "type": "url",
+      "value": "https://blog.lumen.com/routers-roasting-on-an-open-firewall-the-kv-botnet-investigation/",
+      "page_number": 1,
+      "source": "pdf_text",
+      "context": "...22 Routers Roasting on an Open Firewall: the KV-botnet Investigation <https://blog.lumen.com/routers-roasting-on-an-open-firewall-the-kv-botnet-investigation/> 2023 Hunting Active Threats in Littleton’s Grid with the Dragos Plat...",
+      "confidence": "high"
+    },
+    {
+      "type": "url",
+      "value": "https://www.dragos.com/wp-",
+      "page_number": 1,
+      "source": "pdf_text",
+      "context": "...ve Threats in Littleton’s Grid with the Dragos Platform and OT Watch <https://www.dragos.com/wp- content/uploads/2025/03/Dragos_Littleton_Electric_Water_CaseStudy.pdf...",
+      "confidence": "high"
+    },
+    {
+      "type": "url",
+      "value": "https://blog.talosintelligence.com/uat-5918-targets-critical-infra-in-taiwan/",
+      "page_number": 1,
+      "source": "pdf_text",
+      "context": "...df> 2023 UAT-5918 targets critical infrastructure entities in Taiwan <https://blog.talosintelligence.com/uat-5918-targets-critical-infra-in-taiwan/> Feb 2023 Redfly: Espionage Actors Continue to Target Critical Infras...",
+      "confidence": "high"
+    },
+    {
+      "type": "url",
+      "value": "https://symantec-enterprise-blogs.security.com/blogs/threat-intelligence/critical-",
+      "page_number": 1,
+      "source": "pdf_text",
+      "context": "...Redfly: Espionage Actors Continue to Target Critical Infrastructure <https://symantec-enterprise-blogs.security.com/blogs/threat-intelligence/critical- infrastructure-attacks> Jun 2023 Analysis of CVE-2023-27997 and Clari...",
+      "confidence": "high"
+    },
+    {
+      "type": "cve",
+      "value": "CVE-2023-27997",
+      "page_number": 1,
+      "source": "pdf_text",
+      "context": "...t-intelligence/critical- infrastructure-attacks> Jun 2023 Analysis of CVE-2023-27997 and Clarifications on Volt Typhoon Campaign <https://www.fortinet.com...",
+      "confidence": "high"
+    },
+    {
+      "type": "url",
+      "value": "https://www.fortinet.com/blog/psirt-blogs/analysis-of-",
+      "page_number": 1,
+      "source": "pdf_text",
+      "context": "...alysis of CVE-2023-27997 and Clarifications on Volt Typhoon Campaign <https://www.fortinet.com/blog/psirt-blogs/analysis-of-cve-2023-27997-and-clarifications-on- volt-typhoon-campaign> Jun 2023...",
+      "confidence": "high"
+    },
+    {
+      "type": "url",
+      "value": "https://www.crowdstrike.com/blog/falcon-complete-thwarts-vanguard-panda-tradecraft/",
+      "page_number": 1,
+      "source": "pdf_text",
+      "context": "...Complete MDR Thwarts Novel VANGUARD PANDA (Volt Typhoon) Tradecraft <https://www.crowdstrike.com/blog/falcon-complete-thwarts-vanguard-panda-tradecraft/> Jul 2023 China's Volt Typhoon APT Burrows Deeper Into US Critical In...",
+      "confidence": "high"
+    },
+    {
+      "type": "url",
+      "value": "https://www.darkreading.com/vulnerabilities-threats/china-s-volt-typhoon-apt-burrows-us-",
+      "page_number": 1,
+      "source": "pdf_text",
+      "context": "...na's Volt Typhoon APT Burrows Deeper Into US Critical Infrastructure <https://www.darkreading.com/vulnerabilities-threats/china-s-volt-typhoon-apt-burrows-us- critical-infrastructure> Dec 2023 Volt Typhoon Compromises 30% of Cis...",
+      "confidence": "high"
+    },
+    {
+      "type": "url",
+      "value": "https://resources.securityscorecard.com/research/volt-typhoon",
+      "page_number": 1,
+      "source": "pdf_text",
+      "context": "...3 Volt Typhoon Compromises 30% of Cisco RV320/325 Devices in 37 Days <https://resources.securityscorecard.com/research/volt-typhoon> 1/2",
+      "confidence": "high"
+    },
+    {
+      "type": "url",
+      "value": "https://blog.lumen.com/kv-botnet-dont-call-it-a-comeback/",
+      "page_number": 2,
+      "source": "pdf_text",
+      "context": "Dec 2023 KV-Botnet: Don’t call it a Comeback <https://blog.lumen.com/kv-botnet-dont-call-it-a-comeback/> Jun 2024 Taking the Crossroads: The Versa Director Zero-Day Exploita...",
+      "confidence": "high"
+    },
+    {
+      "type": "url",
+      "value": "https://blog.lumen.com/taking-the-crossroads-the-versa-director-zero-day-exploitation/",
+      "page_number": 2,
+      "source": "pdf_text",
+      "context": "...2024 Taking the Crossroads: The Versa Director Zero-Day Exploitation <https://blog.lumen.com/taking-the-crossroads-the-versa-director-zero-day-exploitation/> Jun 2024 Chinese group accused of hacking Singtel in telecom attacks...",
+      "confidence": "high"
+    },
+    {
+      "type": "url",
+      "value": "https://www.straitstimes.com/business/chinese-group-accused-of-hacking-singtel-in-",
+      "page_number": 2,
+      "source": "pdf_text",
+      "context": "...Jun 2024 Chinese group accused of hacking Singtel in telecom attacks <https://www.straitstimes.com/business/chinese-group-accused-of-hacking-singtel-in- telecom-attacks> Aug 2025 UAT-7237 targets Taiwanese web hosting infr...",
+      "confidence": "high"
+    },
+    {
+      "type": "url",
+      "value": "https://blog.talosintelligence.com/uat-7237-targets-web-hosting-infra/",
+      "page_number": 2,
+      "source": "pdf_text",
+      "context": "...acks> Aug 2025 UAT-7237 targets Taiwanese web hosting infrastructure <https://blog.talosintelligence.com/uat-7237-targets-web-hosting-infra/> Counter operations Dec 2023 U.S. Government Disrupts Botnet People’s...",
+      "confidence": "high"
+    },
+    {
+      "type": "url",
+      "value": "https://www.justice.gov/opa/pr/us-government-disrupts-botnet-peoples-republic-china-used-",
+      "page_number": 2,
+      "source": "pdf_text",
+      "context": "...Republic of China Used to Conceal Hacking of Critical Infrastructure <https://www.justice.gov/opa/pr/us-government-disrupts-botnet-peoples-republic-china-used- conceal-hacking-critical> Information <https://www.microsoft.com/en-u...",
+      "confidence": "high"
+    },
+    {
+      "type": "url",
+      "value": "https://www.microsoft.com/en-us/security/blog/2023/05/24/volt-typhoon-targets-us-critical-",
+      "page_number": 2,
+      "source": "pdf_text",
+      "context": "...t-peoples-republic-china-used- conceal-hacking-critical> Information <https://www.microsoft.com/en-us/security/blog/2023/05/24/volt-typhoon-targets-us-critical- infrastructure-with-living-off-the-land-techniques/> <https://www.sec...",
+      "confidence": "high"
+    },
+    {
+      "type": "url",
+      "value": "https://www.securityweek.com/mandiant-intelligence-chief-raises-alarm-over-chinas-volt-typhoon-",
+      "page_number": 2,
+      "source": "pdf_text",
+      "context": "...ts-us-critical- infrastructure-with-living-off-the-land-techniques/> <https://www.securityweek.com/mandiant-intelligence-chief-raises-alarm-over-chinas-volt-typhoon- hackers-in-us-critical-infrastructure/> <https://www.cisa.gov/news-ev...",
+      "confidence": "high"
+    },
+    {
+      "type": "url",
+      "value": "https://www.cisa.gov/news-events/cybersecurity-advisories/aa24-038a",
+      "page_number": 2,
+      "source": "pdf_text",
+      "context": "...rm-over-chinas-volt-typhoon- hackers-in-us-critical-infrastructure/> <https://www.cisa.gov/news-events/cybersecurity-advisories/aa24-038a> <https://hub.dragos.com/hubfs/116-Datasheets/Dragos_IntelBrief_VOLTZ...",
+      "confidence": "high"
+    },
+    {
+      "type": "url",
+      "value": "https://hub.dragos.com/hubfs/116-Datasheets/Dragos_IntelBrief_VOLTZITE_FINAL.pdf",
+      "page_number": 2,
+      "source": "pdf_text",
+      "context": "...https://www.cisa.gov/news-events/cybersecurity-advisories/aa24-038a> <https://hub.dragos.com/hubfs/116-Datasheets/Dragos_IntelBrief_VOLTZITE_FINAL.pdf> <https://blog.barracuda.com/2024/03/14/volt-typhoon-future-war> <htt...",
+      "confidence": "high"
+    },
+    {
+      "type": "url",
+      "value": "https://blog.barracuda.com/2024/03/14/volt-typhoon-future-war",
+      "page_number": 2,
+      "source": "pdf_text",
+      "context": "...ragos.com/hubfs/116-Datasheets/Dragos_IntelBrief_VOLTZITE_FINAL.pdf> <https://blog.barracuda.com/2024/03/14/volt-typhoon-future-war> <https://www.cisa.gov/sites/default/files/2024-03/Fact-Sheet-PRC-Sta...",
+      "confidence": "high"
+    },
+    {
+      "type": "url",
+      "value": "https://www.cisa.gov/sites/default/files/2024-03/Fact-Sheet-PRC-State-Sponsored-Cyber-Activity-",
+      "page_number": 2,
+      "source": "pdf_text",
+      "context": "...pdf> <https://blog.barracuda.com/2024/03/14/volt-typhoon-future-war> <https://www.cisa.gov/sites/default/files/2024-03/Fact-Sheet-PRC-State-Sponsored-Cyber-Activity- Actions-for-Critical-Infrastructure-Leaders-508c.pdf> <https://www.re...",
+      "confidence": "high"
+    },
+    {
+      "type": "url",
+      "value": "https://www.reuters.com/technology/cybersecurity/fbi-says-chinese-hackers-preparing-attack-us-",
+      "page_number": 2,
+      "source": "pdf_text",
+      "context": "...yber-Activity- Actions-for-Critical-Infrastructure-Leaders-508c.pdf> <https://www.reuters.com/technology/cybersecurity/fbi-says-chinese-hackers-preparing-attack-us- infrastructure-2024-04-18/> <https://therecord.media/china-accused-mi...",
+      "confidence": "high"
+    },
+    {
+      "type": "url",
+      "value": "https://therecord.media/china-accused-misusing-western-cybersecurity-research-volt-typhoon",
+      "page_number": 2,
+      "source": "pdf_text",
+      "context": "...ays-chinese-hackers-preparing-attack-us- infrastructure-2024-04-18/> <https://therecord.media/china-accused-misusing-western-cybersecurity-research-volt-typhoon> <https://therecord.media/china-cyber-agency-claims-us-interference-v...",
+      "confidence": "high"
+    },
+    {
+      "type": "url",
+      "value": "https://therecord.media/china-cyber-agency-claims-us-interference-volt-typhoon-research",
+      "page_number": 2,
+      "source": "pdf_text",
+      "context": ".../china-accused-misusing-western-cybersecurity-research-volt-typhoon> <https://therecord.media/china-cyber-agency-claims-us-interference-volt-typhoon-research> <https://thehackernews.com/2024/10/china-accuses-us-of-fabricating-v...",
+      "confidence": "high"
+    },
+    {
+      "type": "url",
+      "value": "https://thehackernews.com/2024/10/china-accuses-us-of-fabricating-volt.html",
+      "page_number": 2,
+      "source": "pdf_text",
+      "context": "...dia/china-cyber-agency-claims-us-interference-volt-typhoon-research> <https://thehackernews.com/2024/10/china-accuses-us-of-fabricating-volt.html> <https://www.securityweek.com/china-admitted-to-us-that-it-conducted...",
+      "confidence": "high"
+    },
+    {
+      "type": "url",
+      "value": "https://www.securityweek.com/china-admitted-to-us-that-it-conducted-volt-typhoon-attacks-report/",
+      "page_number": 2,
+      "source": "pdf_text",
+      "context": "...thehackernews.com/2024/10/china-accuses-us-of-fabricating-volt.html> <https://www.securityweek.com/china-admitted-to-us-that-it-conducted-volt-typhoon-attacks-report/> <https://therecord.media/china-typhoon-hackers-nsa-fbi-response> Car...",
+      "confidence": "high"
+    },
+    {
+      "type": "url",
+      "value": "https://therecord.media/china-typhoon-hackers-nsa-fbi-response",
+      "page_number": 2,
+      "source": "pdf_text",
+      "context": "...china-admitted-to-us-that-it-conducted-volt-typhoon-attacks-report/> <https://therecord.media/china-typhoon-hackers-nsa-fbi-response> Card date: 16 August 2025 TLP: WHITE This document has been created...",
+      "confidence": "high"
+    },
+    {
+      "type": "email",
+      "value": "helpdesk@etda.or.th",
+      "page_number": 2,
+      "source": "pdf_text",
+      "context": "...Development Agency Follow us on Report incidents +66 (0)2-123-1227 helpdesk@etda.or.th 2/2",
+      "confidence": "medium"
+    }
+  ],
+  "processing_time_seconds": 0.025
+}

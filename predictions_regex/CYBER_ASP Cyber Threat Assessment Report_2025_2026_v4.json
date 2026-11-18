@@ -1,0 +1,274 @@
+{
+  "file_name": "CYBER_ASP Cyber Threat Assessment Report_2025_2026_v4.pdf",
+  "total_iocs": 32,
+  "iocs_by_type": {
+    "cve": 0,
+    "md5": 0,
+    "sha1": 0,
+    "sha256": 0,
+    "ipv4": 0,
+    "ipv6": 0,
+    "domain": 1,
+    "url": 29,
+    "email": 2
+  },
+  "iocs": [
+    {
+      "type": "email",
+      "value": "aspdesk@interpol.int",
+      "page_number": 6,
+      "source": "pdf_text",
+      "context": "...opment Office (FCDO). For questions about the report, please contact Aspdesk@interpol.int. This report represents the outcome of an in-depth analysis of infor...",
+      "confidence": "medium"
+    },
+    {
+      "type": "url",
+      "value": "https://www.acice-",
+      "page_number": 7,
+      "source": "pdf_text",
+      "context": "...ce, The Cyber Domain (Cybersecurity Centre Report, 1 September 2024), https://www.acice- asean.org/files/cybersecurity%20centre%20reports/sep_24_cyber.pdf...",
+      "confidence": "high"
+    },
+    {
+      "type": "url",
+      "value": "https://www.interpol",
+      "page_number": 8,
+      "source": "pdf_text",
+      "context": "...int Operations on Cybercrime (INTERPOL, 1 June 2024 – 31 March 2025), https://www.interpol. int/en/Crimes/Cybercrime/Projects/ASPJOC-INTERPOL-Asia-and-South-...",
+      "confidence": "high"
+    },
+    {
+      "type": "url",
+      "value": "https://www",
+      "page_number": 8,
+      "source": "pdf_text",
+      "context": "...and what can be done about it?” (World Economic Forum, 12 June 2023), https://www. weforum.org/stories/2023/06/asia-pacific-region-the-new-ground-ze...",
+      "confidence": "high"
+    },
+    {
+      "type": "url",
+      "value": "https://fulcrum.sg/indonesias-national-data-centre-ransomware-attack-a-digital-governance-failure/",
+      "page_number": 9,
+      "source": "pdf_text",
+      "context": "...? (Fulcrum by the ISEAS – Yusof Ishak Institute, 8 August 2024), https://fulcrum.sg/indonesias-national-data-centre-ransomware-attack-a-digital-governance-failure/ (accessed 4 January 2026). 6. Staff Reporter, Over 135,000 ransomware...",
+      "confidence": "high"
+    },
+    {
+      "type": "url",
+      "value": "https://sbr.com.sg/",
+      "page_number": 9,
+      "source": "pdf_text",
+      "context": "...in Southeast Asia in 2024 (Singapore Business Review, 4 April 2025), https://sbr.com.sg/ information-technology/news/over-135000-ransomware-attacks-detect...",
+      "confidence": "high"
+    },
+    {
+      "type": "url",
+      "value": "https://www.unodc.org/roseap/uploads/documents/Publications/2024/TOC_Convergence_Report_2024.pdf",
+      "page_number": 9,
+      "source": "pdf_text",
+      "context": "...ng and Technological Innovation in Southeast Asia (UNODC, 2024), https://www.unodc.org/roseap/uploads/documents/Publications/2024/TOC_Convergence_Report_2024.pdf (accessed 28 August 2025). 9 StormWall, DDoS Trends and Statistics in...",
+      "confidence": "high"
+    },
+    {
+      "type": "url",
+      "value": "https://stormwall.network/resources/blog/ddos-trends-",
+      "page_number": 9,
+      "source": "pdf_text",
+      "context": "...nds and Statistics in APAC – 2024 Report (StormWall, 6 February 2025, https://stormwall.network/resources/blog/ddos-trends- apac-2024) (accessed 28 August 2025). 10 Verizon Business, 2025 Data...",
+      "confidence": "high"
+    },
+    {
+      "type": "domain",
+      "value": "www.verizon",
+      "page_number": 9,
+      "source": "pdf_text",
+      "context": "...e 80% of Asia-Pacific Data Breaches (Verizon, 23 April 2025, https:// www.verizon.com/about/news/2025-data-breach-investigations-report-apac) (accessed...",
+      "confidence": "medium"
+    },
+    {
+      "type": "url",
+      "value": "https://www.weforum.org/stories/2024/10/southeast-asia-tackling-cyberattacks-underbanked",
+      "page_number": 14,
+      "source": "pdf_text",
+      "context": "...erattacks on the underbanked, World Economic Forum, 15 October 2024, https://www.weforum.org/stories/2024/10/southeast-asia-tackling-cyberattacks-underbanked (accessed 28 August 2025). 14 INTERPOL Asia and South Pacific Cyber...",
+      "confidence": "high"
+    },
+    {
+      "type": "url",
+      "value": "https://www.reuters.com/world/asia-pacific/criminal-networks-southeast-asia-flourish-telegrams-underground-",
+      "page_number": 15,
+      "source": "pdf_text",
+      "context": "...Telegram’s ‘underground markets’, UN says, Reuters, 7 October 2024, https://www.reuters.com/world/asia-pacific/criminal-networks-southeast-asia-flourish-telegrams-underground- markets-un-says-2024-10-07 (accessed 28 August 2025). 17 AntivirusAZ,...",
+      "confidence": "high"
+    },
+    {
+      "type": "url",
+      "value": "https://www.antivirusaz.com/security-center/virus-information/redline-",
+      "page_number": 15,
+      "source": "pdf_text",
+      "context": "...st 2025). 17 AntivirusAZ, RedLine Stealer Malware, AntivirusAZ, 2025, https://www.antivirusaz.com/security-center/virus-information/redline- stealer (accessed 28 August 2025). 18 INTERPOL ASPJOC Operation Secur...",
+      "confidence": "high"
+    },
+    {
+      "type": "url",
+      "value": "https://www.cisa.gov/news-events/cybersecurity-advisories/aa25-141b",
+      "page_number": 16,
+      "source": "pdf_text",
+      "context": "...to Exfiltrate Sensitive Data from Organizations, CISA, 21 May 2025, https://www.cisa.gov/news-events/cybersecurity-advisories/aa25-141b (accessed 28 August 2025). 20 Europol, Europol and Microsoft disrupt...",
+      "confidence": "high"
+    },
+    {
+      "type": "url",
+      "value": "https://www.europol.europa.eu/",
+      "page_number": 16,
+      "source": "pdf_text",
+      "context": "...osoft disrupt world’s largest infostealer Lumma, Europol, 21 May 2025 https://www.europol.europa.eu/ media-press/newsroom/news/europol-and-microsoft-disrupt-world%E2%80%9...",
+      "confidence": "high"
+    },
+    {
+      "type": "url",
+      "value": "https://www.checkpoint.com/cyber-hub/",
+      "page_number": 16,
+      "source": "pdf_text",
+      "context": "...ware Technologies, Lokibot Malware, Check Point Software Technologies https://www.checkpoint.com/cyber-hub/ threat-prevention/what-is-malware/lokibot-malware (accessed 28 August...",
+      "confidence": "high"
+    },
+    {
+      "type": "url",
+      "value": "https://cybersecurityventures.com/report/",
+      "page_number": 16,
+      "source": "pdf_text",
+      "context": "...es, Asia Pacific Threat Landscape 2025, Cybersecurity Ventures, 2025, https://cybersecurityventures.com/report/ asia-pacific-threat-landscape-2025 (accessed 28 August 2025). 16 INTE...",
+      "confidence": "high"
+    },
+    {
+      "type": "url",
+      "value": "https://www.trendmicro.com/vinfo/us/threat-encyclopedia/malware/",
+      "page_number": 17,
+      "source": "pdf_text",
+      "context": "...mmerce. 23 Trend Micro, Negasteal Malware, Trend Micro, 16 July 2020, https://www.trendmicro.com/vinfo/us/threat-encyclopedia/malware/ negasteal (accessed 28 August 2025). 24 Infoblox, Agent Tesla Malspam...",
+      "confidence": "high"
+    },
+    {
+      "type": "url",
+      "value": "https://blogs.infoblox.com/threat-",
+      "page_number": 17,
+      "source": "pdf_text",
+      "context": "...Malspam Campaign Spoofs Bank Correspondence, Infoblox, 13 April 2021, https://blogs.infoblox.com/threat- intelligence/cyber-campaign-briefs/agent-tesla-malspam-campaign-spoof...",
+      "confidence": "high"
+    },
+    {
+      "type": "url",
+      "value": "https://eviden.com/publications/",
+      "page_number": 17,
+      "source": "pdf_text",
+      "context": "...ds and How to Detect Them Before It’s Too Late, Eviden, 17 July 2023, https://eviden.com/publications/ digital-security-magazine/detect-early-respond-swiftly/infostealer-tr...",
+      "confidence": "high"
+    },
+    {
+      "type": "url",
+      "value": "https://www.unodc.org/roseap/en/2024/10/cyberfraud-industry-expands-southeast-asia/story.html",
+      "page_number": 18,
+      "source": "pdf_text",
+      "context": "...transnational organized crime groups evolve (UNODC, 7 October 2024), https://www.unodc.org/roseap/en/2024/10/cyberfraud-industry-expands-southeast-asia/story.html (accessed 28 August 2025). 18 INTERPOL Asia and South Pacific Cyber...",
+      "confidence": "high"
+    },
+    {
+      "type": "url",
+      "value": "https://www.unodc.org/roseap/uploads/documents/Publications/2024/TOC_",
+      "page_number": 19,
+      "source": "pdf_text",
+      "context": "...d Technological Innovation in Southeast Asia” (UNODC, October 2024), https://www.unodc.org/roseap/uploads/documents/Publications/2024/TOC_ Convergence_Report_2024.pdf (accessed 9 October 2025). 28 Straits Tim...",
+      "confidence": "high"
+    },
+    {
+      "type": "url",
+      "value": "https://www.straitstimes.com/singapore/finance-director-nearly-loses-670k-to-scammers-using-deepfakes-to-pose-as-",
+      "page_number": 19,
+      "source": "pdf_text",
+      "context": "...akes to pose as company senior execs” (Straits Times, 7 April 2025), https://www.straitstimes.com/singapore/finance-director-nearly-loses-670k-to-scammers-using-deepfakes-to-pose-as- company-senior-execs (accessed 9 October 2025). Figure 3: Timeline of...",
+      "confidence": "high"
+    },
+    {
+      "type": "url",
+      "value": "https://www.paloaltonetworks",
+      "page_number": 20,
+      "source": "pdf_text",
+      "context": "...ctions of Artificial Intelligence (AI) in Cybersecurity?, Cyberpedia, https://www.paloaltonetworks. com.au/cyberpedia/predictions-of-artificial-intelligence-ai-in-cybers...",
+      "confidence": "high"
+    },
+    {
+      "type": "url",
+      "value": "https://cardinalops.com/",
+      "page_number": 20,
+      "source": "pdf_text",
+      "context": "...A Real-World POC and Detection Walkthrough, CardinalOps, 20 May 2025, https://cardinalops.com/ blog/polymorphic-ai-malware-detection/ (accessed 28 August 2025). 32...",
+      "confidence": "high"
+    },
+    {
+      "type": "url",
+      "value": "https://www.techradar.com/pro/security/hackers-are-now-mimicking-government-websites-using-ai-everything-you-need-to-",
+      "page_number": 20,
+      "source": "pdf_text",
+      "context": "...everything you need to know to stay safe, TechRadar, 11 August 2025, https://www.techradar.com/pro/security/hackers-are-now-mimicking-government-websites-using-ai-everything-you-need-to- know-to-stay-safe (accessed 28 August 2025). 33 Sam Sabin, Microsoft...",
+      "confidence": "high"
+    },
+    {
+      "type": "url",
+      "value": "https://www.axios",
+      "page_number": 20,
+      "source": "pdf_text",
+      "context": "...AI agent that can autonomously detect malware, Axios, 5 August 2025, https://www.axios. com/2025/08/05/microsoft-ai-agent-malware-detection (accessed 28 Augu...",
+      "confidence": "high"
+    },
+    {
+      "type": "url",
+      "value": "https://www.interpol.int/How-we-work/Innovation/Artificial-Intelligence-Toolkit",
+      "page_number": 22,
+      "source": "pdf_text",
+      "context": "...esponsibly.35 35 INTERPOL, Artificial Intelligence Toolkit, INTERPOL, https://www.interpol.int/How-we-work/Innovation/Artificial-Intelligence-Toolkit (accessed 29 August 2025). 36 Trend Micro, AI-Powered Scams: What a...",
+      "confidence": "high"
+    },
+    {
+      "type": "url",
+      "value": "https://news.trendmicro",
+      "page_number": 22,
+      "source": "pdf_text",
+      "context": "...hat a Threat Researcher Wants You to Know, Trend Micro, 18 July 2025, https://news.trendmicro. com/2025/07/18/ai-scams-threat-researcher (accessed 28 August 2025)....",
+      "confidence": "high"
+    },
+    {
+      "type": "url",
+      "value": "https://www.interpol.int/",
+      "page_number": 22,
+      "source": "pdf_text",
+      "context": "...information on globalization of scam centres, INTERPOL, 30 June 2025, https://www.interpol.int/ en/News-and-Events/News/2025/INTERPOL-releases-new-information-on-glo...",
+      "confidence": "high"
+    },
+    {
+      "type": "url",
+      "value": "https://www.unodc.org/roseap/uploads/documents/",
+      "page_number": 22,
+      "source": "pdf_text",
+      "context": "...ions Office on Drugs and Crime, Inflection Point 2025 (Report, 2025), https://www.unodc.org/roseap/uploads/documents/ Publications/2025/Inflection_Point_2025.pdf (accessed 9 October 2025)...",
+      "confidence": "high"
+    },
+    {
+      "type": "url",
+      "value": "https://www.sentinelone.com/cybersecurity-101/",
+      "page_number": 23,
+      "source": "pdf_text",
+      "context": "...One, 17 Security Risks of Cloud Computing in 2025, SentinelOne, 2025, https://www.sentinelone.com/cybersecurity-101/ cloud-security/security-risks-of-cloud-computing (accessed 28 August...",
+      "confidence": "high"
+    },
+    {
+      "type": "email",
+      "value": "edps-cd@interpol.int",
+      "page_number": 28,
+      "source": "pdf_text",
+      "context": "...ormation on the INTERPOL Global Cybercrime Programme, please contact: EDPS-CD@interpol.int 6 INTERPOL CYBERCRIME STRATEGY FOR THE ASIA AND SOUTH PACIFIC REGION...",
+      "confidence": "medium"
+    }
+  ],
+  "processing_time_seconds": 1.201
+}

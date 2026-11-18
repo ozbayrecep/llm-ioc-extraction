@@ -1,0 +1,153 @@
+[
+  {
+    "filename": "tracking-iran-apt-screening-serpens.pdf",
+    "total_chunks": 7,
+    "iocs": [
+      {
+        "type": "url",
+        "value": "https://[redacted].live/meeting/edcdba624ddb43c2a1dcf334aa493068",
+        "context": "the attacker delivered a lookalike domain to attempt to compromise the target: hxxps[:]//[redacted][.]live/meeting/edcdba624ddb43c2a1dcf334aa493068",
+        "confidence": "high"
+      },
+      {
+        "type": "url",
+        "value": "https://2117.filemail.com/api/file/get?filekey=T0EnWQ6NugHkW_kLfDxPBEw_um6NSkg9ZwNRQ_5lrKrLLUo35pV8m3TKv1LqF3zZzdUm",
+        "context": "a payload delivery is triggered from a third-party file-sharing service via the following URL: hxxps[:]//2117.filemail[.]com/api/file/get?filekey=T0EnWQ6NugHkW_kLfDxPBEw_um6NSkg9ZwNRQ_5lrKrLLUo35pV8m3TKv1LqF3zZzdUm",
+        "confidence": "high"
+      },
+      {
+        "type": "domain",
+        "value": "premierhealthadvisory.com",
+        "context": "the threat actor rotated the C2 domains to impersonate a health sector entity, using: PremierHealthAdvisory[.]com",
+        "confidence": "high"
+      },
+      {
+        "type": "domain",
+        "value": "premierhealthadvisory.azurewebsites.net",
+        "context": "the threat actor rotated the C2 domains to impersonate a health sector entity, using: PremierHealthAdvisory.azurewebsites[.]net",
+        "confidence": "high"
+      },
+      {
+        "type": "domain",
+        "value": "premier-healthadvisory.azurewebsites.net",
+        "context": "the threat actor rotated the C2 domains to impersonate a health sector entity, using: Premier-HealthAdvisory.azurewebsites[.]net",
+        "confidence": "high"
+      },
+      {
+        "type": "domain",
+        "value": "ramiltonsfinance.com",
+        "context": "the threat actor rotated the C2 domains to impersonate a financial sector entity, using: Ramiltonsfinance[.]com",
+        "confidence": "high"
+      },
+      {
+        "type": "domain",
+        "value": "ramiltonsfinance.azurewebsites.net",
+        "context": "the threat actor rotated the C2 domains to impersonate a financial sector entity, using: Ramiltonsfinance.azurewebsites[.]net",
+        "confidence": "high"
+      },
+      {
+        "type": "domain",
+        "value": "ramiltons-finance.azurewebsites.net",
+        "context": "the threat actor rotated the C2 domains to impersonate a financial sector entity, using: Ramiltons-finance.azurewebsites[.]net",
+        "confidence": "high"
+      },
+      {
+        "type": "domain",
+        "value": "buisness-centeral.azurewebsites.net",
+        "context": "This variant is designed to cycle through three different command servers in a specific order, checking each one for instructions: buisness-centeral.azurewebsites[.]net",
+        "confidence": "high"
+      },
+      {
+        "type": "domain",
+        "value": "buisness-centeral-transportation.azurewebsites.net",
+        "context": "This variant is designed to cycle through three different command servers in a specific order, checking each one for instructions: buisness-centeral-transportation.azurewebsites[.]net",
+        "confidence": "high"
+      },
+      {
+        "type": "domain",
+        "value": "buisness-centeral-transportation.com",
+        "context": "This variant is designed to cycle through three different command servers in a specific order, checking each one for instructions: Buisness-centeral-transportation[.]com",
+        "confidence": "high"
+      },
+      {
+        "type": "domain",
+        "value": "licencemanagers.azurewebsites.net",
+        "context": "During execution, the malware dynamically decrypts data within its code to retrieve five C2 domains: licencemanagers.azurewebsites[.]net",
+        "confidence": "high"
+      },
+      {
+        "type": "domain",
+        "value": "licencesupporting.azurewebsites.net",
+        "context": "During execution, the malware dynamically decrypts data within its code to retrieve five C2 domains: LicenceSupporting.azurewebsites[.]net",
+        "confidence": "high"
+      },
+      {
+        "type": "domain",
+        "value": "peerdistsvcmanagers.azurewebsites.net",
+        "context": "During execution, the malware dynamically decrypts data within its code to retrieve five C2 domains: PeerDistSvcManagers.azurewebsites[.]net",
+        "confidence": "high"
+      },
+      {
+        "type": "domain",
+        "value": "themesmanagers.azurewebsites.net",
+        "context": "During execution, the malware dynamically decrypts data within its code to retrieve five C2 domains: ThemesManagers.azurewebsites[.]net",
+        "confidence": "high"
+      },
+      {
+        "type": "domain",
+        "value": "themesprovidermanagers.azurewebsites.net",
+        "context": "During execution, the malware dynamically decrypts data within its code to retrieve five C2 domains: ThemesProviderManagers.azurewebsites[.]net",
+        "confidence": "high"
+      },
+      {
+        "type": "url",
+        "value": "https://docspace-y4cumb.onlyoffice.com/storage/files/root/folder_3602000/file_3601577/v1/content.zip",
+        "context": "The infection begins with the Portable platform.zip lure archive, hosted on a unique ONLYOFFICE DocSpace: hxxps[:]//docspace-y4cumb.onlyoffice[.]com/storage/files/root/folder_3602000/file_3601577/v1/content.zip[...]",
+        "confidence": "high"
+      },
+      {
+        "type": "domain",
+        "value": "docspace-y4cumb.onlyoffice.com",
+        "context": "hosted on a unique ONLYOFFICE DocSpace: hxxps[:]//docspace-y4cumb.onlyoffice[.]com/storage/files/root/folder_3602000/file_3601577/v1/content.zip",
+        "confidence": "high"
+      },
+      {
+        "type": "url",
+        "value": "https://NanoMatrix.azurewebsites.net",
+        "context": "Once in the main loop, the malware XOR-decrypts data within its code to acquire a Chrome-based User-Agent string and three URLs using Azure-hosted C2 domains: hxxps[:]//NanoMatrix.azurewebsites[.]net",
+        "confidence": "high"
+      },
+      {
+        "type": "url",
+        "value": "https://QuantumWeave.azurewebsites.net",
+        "context": "These domains impersonate global companies operating within the technology, cybersecurity and artificial intelligence sectors: hxxps[:]//QuantumWeave.azurewebsites[.]net",
+        "confidence": "high"
+      },
+      {
+        "type": "url",
+        "value": "https://ElementShift.azurewebsites.net",
+        "context": "hxxps[:]//QuantumWeave.azurewebsites[.]net hxxps[:]//ElementShift.azurewebsites[.]net",
+        "confidence": "high"
+      },
+      {
+        "type": "domain",
+        "value": "nanomatrix.azurewebsites.net",
+        "context": "the malware XOR-decrypts data within its code to acquire a Chrome-based User-Agent string and three URLs using Azure-hosted C2 domains: hxxps[:]//NanoMatrix.azurewebsites[.]net",
+        "confidence": "high"
+      },
+      {
+        "type": "domain",
+        "value": "quantumweave.azurewebsites.net",
+        "context": "These domains impersonate global companies operating within the technology, cybersecurity and artificial intelligence sectors: hxxps[:]//QuantumWeave.azurewebsites[.]net",
+        "confidence": "high"
+      },
+      {
+        "type": "domain",
+        "value": "elementshift.azurewebsites.net",
+        "context": "hxxps[:]//QuantumWeave.azurewebsites[.]net hxxps[:]//ElementShift.azurewebsites[.]net",
+        "confidence": "high"
+      }
+    ],
+    "processing_time_seconds": 91.37
+  }
+]

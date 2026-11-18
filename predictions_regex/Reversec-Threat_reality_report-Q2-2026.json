@@ -1,0 +1,370 @@
+{
+  "file_name": "Reversec-Threat_reality_report-Q2-2026.pdf",
+  "total_iocs": 44,
+  "iocs_by_type": {
+    "cve": 6,
+    "md5": 0,
+    "sha1": 0,
+    "sha256": 0,
+    "ipv4": 0,
+    "ipv6": 0,
+    "domain": 3,
+    "url": 35,
+    "email": 0
+  },
+  "iocs": [
+    {
+      "type": "url",
+      "value": "https://www.okta.com/blog/threat-intelligence/phishing-kits-adapt-to-the-script-of-",
+      "page_number": 7,
+      "source": "pdf_text",
+      "context": "...isiting malicious credential harvesting sites and granting access. 1 https://www.okta.com/blog/threat-intelligence/phishing-kits-adapt-to-the-script-of- callers/ 2 https://cloud.google.com/blog/topics/threat-intelligence/...",
+      "confidence": "high"
+    },
+    {
+      "type": "url",
+      "value": "https://cloud.google.com/blog/topics/threat-intelligence/voice-phishing-data-extortion",
+      "page_number": 7,
+      "source": "pdf_text",
+      "context": "...threat-intelligence/phishing-kits-adapt-to-the-script-of- callers/ 2 https://cloud.google.com/blog/topics/threat-intelligence/voice-phishing-data-extortion",
+      "confidence": "high"
+    },
+    {
+      "type": "url",
+      "value": "https://reliaquest.com/blog/threat-spotlight-shinyhunters-fast-tracks-saas-access-",
+      "page_number": 8,
+      "source": "pdf_text",
+      "context": "...kely that this will be a persistent attack vector throughout 2026. 3 https://reliaquest.com/blog/threat-spotlight-shinyhunters-fast-tracks-saas-access- subdomain-impersonation/",
+      "confidence": "high"
+    },
+    {
+      "type": "cve",
+      "value": "CVE-2025-5182",
+      "page_number": 11,
+      "source": "pdf_text",
+      "context": "...d on 3 December 2025. The maximum-severity vulnerability, tracked as CVE-2025-5182, dubbed “React2Shell”, is a critical unauthenticated remote code ex...",
+      "confidence": "high"
+    },
+    {
+      "type": "url",
+      "value": "https://cloud.google.com/blog/topics/threat-intelligence/threat-actors-exploit-",
+      "page_number": 11,
+      "source": "pdf_text",
+      "context": "...y undocumented remote access trojan5 EtherRAT, exhibiting tooling 4 https://cloud.google.com/blog/topics/threat-intelligence/threat-actors-exploit- react2shell-cve-2025-55182 5 https://thehackernews.com/2025/12/north-...",
+      "confidence": "high"
+    },
+    {
+      "type": "cve",
+      "value": "CVE-2025-55182",
+      "page_number": 11,
+      "source": "pdf_text",
+      "context": "...om/blog/topics/threat-intelligence/threat-actors-exploit- react2shell-cve-2025-55182 5 https://thehackernews.com/2025/12/north-korea-linked-actors-exploit...",
+      "confidence": "high"
+    },
+    {
+      "type": "url",
+      "value": "https://thehackernews.com/2025/12/north-korea-linked-actors-exploit.html",
+      "page_number": 11,
+      "source": "pdf_text",
+      "context": "...reat-intelligence/threat-actors-exploit- react2shell-cve-2025-55182 5 https://thehackernews.com/2025/12/north-korea-linked-actors-exploit.html",
+      "confidence": "high"
+    },
+    {
+      "type": "cve",
+      "value": "CVE-2025-55183",
+      "page_number": 12,
+      "source": "pdf_text",
+      "context": "...-2025-55182, three additional React vulnerabilities were identified: CVE-2025-55183, CVE-2025- 55184, and CVE-2025-67779 (CVE-2025-66478 was marked as a...",
+      "confidence": "high"
+    },
+    {
+      "type": "cve",
+      "value": "CVE-2025-55184",
+      "page_number": 12,
+      "source": "pdf_text",
+      "context": "...ee additional React vulnerabilities were identified: CVE-2025-55183, CVE-2025- 55184, and CVE-2025-67779 (CVE-2025-66478 was marked as a duplicate of CVE...",
+      "confidence": "high"
+    },
+    {
+      "type": "cve",
+      "value": "CVE-2025-67779",
+      "page_number": 12,
+      "source": "pdf_text",
+      "context": "...vulnerabilities were identified: CVE-2025-55183, CVE-2025- 55184, and CVE-2025-67779 (CVE-2025-66478 was marked as a duplicate of CVE-2025-55182)6. On 15...",
+      "confidence": "high"
+    },
+    {
+      "type": "cve",
+      "value": "CVE-2025-66478",
+      "page_number": 12,
+      "source": "pdf_text",
+      "context": "...were identified: CVE-2025-55183, CVE-2025- 55184, and CVE-2025-67779 (CVE-2025-66478 was marked as a duplicate of CVE-2025-55182)6. On 15 December, the R...",
+      "confidence": "high"
+    },
+    {
+      "type": "url",
+      "value": "https://cybersecuritynews.com/new-pcpcat-exploiting-react2shell-vulnerability/",
+      "page_number": 12,
+      "source": "pdf_text",
+      "context": "...reat-intelligence/threat-actors-exploit- react2shell-cve-2025-55182 7 https://cybersecuritynews.com/new-pcpcat-exploiting-react2shell-vulnerability/",
+      "confidence": "high"
+    },
+    {
+      "type": "url",
+      "value": "https://aws.amazon.com/blogs/security/china-nexus-cyber-threat-groups-rapidly-",
+      "page_number": 13,
+      "source": "pdf_text",
+      "context": "...s that was likely generated using a large language model (LLM)10. 8 https://aws.amazon.com/blogs/security/china-nexus-cyber-threat-groups-rapidly- exploit-react2shell-vulnerability-cve-2025-55182/ 9 https://cert.pl/e...",
+      "confidence": "high"
+    },
+    {
+      "type": "url",
+      "value": "https://cert.pl/en/posts/2026/01/incident-report-energy-sector-2025/",
+      "page_number": 13,
+      "source": "pdf_text",
+      "context": "...t-groups-rapidly- exploit-react2shell-vulnerability-cve-2025-55182/ 9 https://cert.pl/en/posts/2026/01/incident-report-energy-sector-2025/ 10 https://cert.pl/uploads/docs/CERT_Polska_Energy_Sector_Incident_Re...",
+      "confidence": "high"
+    },
+    {
+      "type": "url",
+      "value": "https://cert.pl/uploads/docs/CERT_Polska_Energy_Sector_Incident_Report_2025.pdf",
+      "page_number": 13,
+      "source": "pdf_text",
+      "context": "...tps://cert.pl/en/posts/2026/01/incident-report-energy-sector-2025/ 10 https://cert.pl/uploads/docs/CERT_Polska_Energy_Sector_Incident_Report_2025.pdf",
+      "confidence": "high"
+    },
+    {
+      "type": "url",
+      "value": "https://services.google.com/fh/files/misc/advances-in-threat-actor-usage-of-ai-tools-",
+      "page_number": 14,
+      "source": "pdf_text",
+      "context": "...l/uploads/docs/CERT_Polska_Energy_Sector_Incident_Report_2025.pdf 12 https://services.google.com/fh/files/misc/advances-in-threat-actor-usage-of-ai-tools- en.pdf",
+      "confidence": "high"
+    },
+    {
+      "type": "url",
+      "value": "https://blog.cloudflare.com/ddos-threat-report-2025-q3/",
+      "page_number": 16,
+      "source": "pdf_text",
+      "context": "...lic sector services, with disruption primarily limited to public- 13 https://blog.cloudflare.com/ddos-threat-report-2025-q3/ Targeting is broad and opportunistic, with threat actors favoring or...",
+      "confidence": "high"
+    },
+    {
+      "type": "url",
+      "value": "https://www.lapostegroupe.com/fr/actualite/incident-informatique-du-22-decembre",
+      "page_number": 17,
+      "source": "pdf_text",
+      "context": "...isruption of transport hubs and online misinformation campaigns. 14 https://www.lapostegroupe.com/fr/actualite/incident-informatique-du-22-decembre 15 https://www.bbc.co.uk/sport/articles/cqj25wyjx1no",
+      "confidence": "high"
+    },
+    {
+      "type": "url",
+      "value": "https://www.bbc.co.uk/sport/articles/cqj25wyjx1no",
+      "page_number": 17,
+      "source": "pdf_text",
+      "context": "...apostegroupe.com/fr/actualite/incident-informatique-du-22-decembre 15 https://www.bbc.co.uk/sport/articles/cqj25wyjx1no",
+      "confidence": "high"
+    },
+    {
+      "type": "url",
+      "value": "https://research.checkpoint.com/2026/voidlink-the-cloud-native-malware-framework/",
+      "page_number": 19,
+      "source": "pdf_text",
+      "context": "...ernal environments and externally against internet-facing assets. 16 https://research.checkpoint.com/2026/voidlink-the-cloud-native-malware-framework/",
+      "confidence": "high"
+    },
+    {
+      "type": "url",
+      "value": "https://detect-respond.blogspot.com/2013/03/the-pyramid-of-pain.html",
+      "page_number": 22,
+      "source": "pdf_text",
+      "context": "...hnologies – against a specific threat actor campaign of interest. 17 https://detect-respond.blogspot.com/2013/03/the-pyramid-of-pain.html",
+      "confidence": "high"
+    },
+    {
+      "type": "url",
+      "value": "https://www.cisa.gov/news-events/cybersecurity-advisories/aa23-320a",
+      "page_number": 25,
+      "source": "pdf_text",
+      "context": "...anipulated19. This approach is 18 Orpheus Ransomware victim stats 19 https://www.cisa.gov/news-events/cybersecurity-advisories/aa23-320a",
+      "confidence": "high"
+    },
+    {
+      "type": "url",
+      "value": "https://www.cnbc.com/2026/02/23/cybersecurity-stocks-anthropic-ai-crowdstrike",
+      "page_number": 28,
+      "source": "pdf_text",
+      "context": "...ul AI capabilities are repurposed for offensive cyber operations. 20 https://www.cnbc.com/2026/02/23/cybersecurity-stocks-anthropic-ai-crowdstrike. html 21 https://www.anthropic.com/news/detecting-and-preventing-disti...",
+      "confidence": "high"
+    },
+    {
+      "type": "url",
+      "value": "https://www.anthropic.com/news/detecting-and-preventing-distillation-attacks",
+      "page_number": 28,
+      "source": "pdf_text",
+      "context": "...com/2026/02/23/cybersecurity-stocks-anthropic-ai-crowdstrike. html 21 https://www.anthropic.com/news/detecting-and-preventing-distillation-attacks",
+      "confidence": "high"
+    },
+    {
+      "type": "url",
+      "value": "https://www.varonis.com/blog/reprompt",
+      "page_number": 29,
+      "source": "pdf_text",
+      "context": "...parameters, such as the “q” field, to influence model outputs22. 22 https://www.varonis.com/blog/reprompt Threat actors increasingly target AI systems embedded in critical bu...",
+      "confidence": "high"
+    },
+    {
+      "type": "url",
+      "value": "https://www.blackfog.com/prompt-poaching-fake-chatgpt-extensions/",
+      "page_number": 30,
+      "source": "pdf_text",
+      "context": "...e transfer BEC attacks rose 27 per cent from Q1 to Q2 in 202526. 23 https://www.blackfog.com/prompt-poaching-fake-chatgpt-extensions/ 24 https://www.endorlabs.com/learn/supply-chain-attack-targeting-clin...",
+      "confidence": "high"
+    },
+    {
+      "type": "url",
+      "value": "https://www.endorlabs.com/learn/supply-chain-attack-targeting-cline-installs-",
+      "page_number": 30,
+      "source": "pdf_text",
+      "context": "...https://www.blackfog.com/prompt-poaching-fake-chatgpt-extensions/ 24 https://www.endorlabs.com/learn/supply-chain-attack-targeting-cline-installs- openclaw 25 https://docs.apwg.org/reports/apwg_trends_report_q4_2025....",
+      "confidence": "high"
+    },
+    {
+      "type": "url",
+      "value": "https://docs.apwg.org/reports/apwg_trends_report_q4_2025.pdf",
+      "page_number": 30,
+      "source": "pdf_text",
+      "context": "...s.com/learn/supply-chain-attack-targeting-cline-installs- openclaw 25 https://docs.apwg.org/reports/apwg_trends_report_q4_2025.pdf 26 https://docs.apwg.org/reports/apwg_trends_report_q2_2025.pdf",
+      "confidence": "high"
+    },
+    {
+      "type": "url",
+      "value": "https://docs.apwg.org/reports/apwg_trends_report_q2_2025.pdf",
+      "page_number": 30,
+      "source": "pdf_text",
+      "context": "...aw 25 https://docs.apwg.org/reports/apwg_trends_report_q4_2025.pdf 26 https://docs.apwg.org/reports/apwg_trends_report_q2_2025.pdf",
+      "confidence": "high"
+    },
+    {
+      "type": "url",
+      "value": "https://blog.barracuda.com/2026/01/07/threat-spotlight-phishing-kits-evolved-2025",
+      "page_number": 31,
+      "source": "pdf_text",
+      "context": "...fy attacker’ capabilities beyond physical or linguistic barriers. 27 https://blog.barracuda.com/2026/01/07/threat-spotlight-phishing-kits-evolved-2025 28 https://www.okta.com/blog/threat-intelligence/phishing-kits-adapt-...",
+      "confidence": "high"
+    },
+    {
+      "type": "url",
+      "value": "https://www.resemble.ai/deepfake-database/",
+      "page_number": 31,
+      "source": "pdf_text",
+      "context": "...threat-intelligence/phishing-kits-adapt-to-the-script-of- callers/ 29 https://www.resemble.ai/deepfake-database/",
+      "confidence": "high"
+    },
+    {
+      "type": "url",
+      "value": "https://www.huntress.com/blog/malicious-browser-extention-crashfix-kongtuke",
+      "page_number": 32,
+      "source": "pdf_text",
+      "context": "...and the distribution of malicious code downstream at scale. This 30 https://www.huntress.com/blog/malicious-browser-extention-crashfix-kongtuke 31 https://www.bleepingcomputer.com/news/security/new-clickfix-attack...",
+      "confidence": "high"
+    },
+    {
+      "type": "url",
+      "value": "https://www.bleepingcomputer.com/news/security/new-clickfix-attack-abuses-",
+      "page_number": 32,
+      "source": "pdf_text",
+      "context": "...ww.huntress.com/blog/malicious-browser-extention-crashfix-kongtuke 31 https://www.bleepingcomputer.com/news/security/new-clickfix-attack-abuses- nslookup-to-retrieve-powershell-payload-via-dns/",
+      "confidence": "high"
+    },
+    {
+      "type": "url",
+      "value": "https://www.microsoft.com/en-us/security/blog/2025/06/30/jasper-sleet-north-",
+      "page_number": 36,
+      "source": "pdf_text",
+      "context": "...on as well as to infiltrate tooling into the environment (T1105). 32 https://www.microsoft.com/en-us/security/blog/2025/06/30/jasper-sleet-north- korean-remote-it-workers-evolving-tactics-to-infiltrate-organizations...",
+      "confidence": "high"
+    },
+    {
+      "type": "url",
+      "value": "https://www.okta.com/blog/threat-intelligence/north-korea-s-it-workers-expand-",
+      "page_number": 36,
+      "source": "pdf_text",
+      "context": "...an-remote-it-workers-evolving-tactics-to-infiltrate-organizations/ 33 https://www.okta.com/blog/threat-intelligence/north-korea-s-it-workers-expand- beyond-us-big-tech/",
+      "confidence": "high"
+    },
+    {
+      "type": "url",
+      "value": "https://www.crowdstrike.com/en-us/blog/crowdstrike-services-observes-scattered-",
+      "page_number": 38,
+      "source": "pdf_text",
+      "context": "...f disks performed, in what is known as a double-extortion attack. 34 https://www.crowdstrike.com/en-us/blog/crowdstrike-services-observes-scattered- spider-escalate-attacks/ 35 https://cloud.google.com/blog/topics/thre...",
+      "confidence": "high"
+    },
+    {
+      "type": "url",
+      "value": "https://cloud.google.com/blog/topics/threat-intelligence/defending-vsphere-from-",
+      "page_number": 38,
+      "source": "pdf_text",
+      "context": ".../crowdstrike-services-observes-scattered- spider-escalate-attacks/ 35 https://cloud.google.com/blog/topics/threat-intelligence/defending-vsphere-from- unc3944",
+      "confidence": "high"
+    },
+    {
+      "type": "domain",
+      "value": "rc.local",
+      "page_number": 41,
+      "source": "pdf_text",
+      "context": "...of standard process to operate unmonitored (T1562). • Backdooring “rc.local” scripts to execute on boot, achieving persistence (T1037.004). Susp...",
+      "confidence": "medium"
+    },
+    {
+      "type": "domain",
+      "value": "ntds.dit",
+      "page_number": 41,
+      "source": "pdf_text",
+      "context": "...h the ESXi shell. • Exfiltration of Active Directory database data (NTDS.dit) from domain controller VMs (T1003.003, T1041). • Exfiltration of V...",
+      "confidence": "medium"
+    },
+    {
+      "type": "url",
+      "value": "https://cloud.google.com/blog/topics/threat-intelligence/brickstorm-espionage-",
+      "page_number": 41,
+      "source": "pdf_text",
+      "context": "...VMDK files to render hosted virtual machines unavailable (T1486). 36 https://cloud.google.com/blog/topics/threat-intelligence/brickstorm-espionage- campaign 37 https://cloud.google.com/blog/topics/threat-intelligence/...",
+      "confidence": "high"
+    },
+    {
+      "type": "url",
+      "value": "https://cloud.google.com/blog/topics/threat-intelligence/uncovering-unc3886-",
+      "page_number": 41,
+      "source": "pdf_text",
+      "context": "...com/blog/topics/threat-intelligence/brickstorm-espionage- campaign 37 https://cloud.google.com/blog/topics/threat-intelligence/uncovering-unc3886- espionage-operations 38 https://www.trendmicro.com/en_us/research/22/...",
+      "confidence": "high"
+    },
+    {
+      "type": "url",
+      "value": "https://www.trendmicro.com/en_us/research/22/a/analysis-and-Impact-of-lockbit-",
+      "page_number": 41,
+      "source": "pdf_text",
+      "context": "...opics/threat-intelligence/uncovering-unc3886- espionage-operations 38 https://www.trendmicro.com/en_us/research/22/a/analysis-and-Impact-of-lockbit- ransomwares-first-linux-and-vmware-esxi-variant.html 39 https://www.s...",
+      "confidence": "high"
+    },
+    {
+      "type": "url",
+      "value": "https://www.sygnia.co/blog/fire-ant-a-deep-dive-into-hypervisor-level-espionage/",
+      "page_number": 41,
+      "source": "pdf_text",
+      "context": "...t-of-lockbit- ransomwares-first-linux-and-vmware-esxi-variant.html 39 https://www.sygnia.co/blog/fire-ant-a-deep-dive-into-hypervisor-level-espionage/ 41 Get in touch! Book a threat review session to turn these findings...",
+      "confidence": "high"
+    },
+    {
+      "type": "domain",
+      "value": "reversec.com",
+      "page_number": 42,
+      "source": "pdf_text",
+      "context": "..., F-Secure, WithSecure, Digital Assurance, nSense, and Inverse Path. Reversec.com",
+      "confidence": "medium"
+    }
+  ],
+  "processing_time_seconds": 0.524
+}

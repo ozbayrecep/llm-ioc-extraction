@@ -1,0 +1,79 @@
+{
+  "filename": "Sophos-Threat-Report-2025.pdf",
+  "total_chunks": 5,
+  "iocs": [
+    {
+      "type": "cve",
+      "value": "CVE-2024-40711",
+      "context": "This was the case when the backup software provider Veeam released a security bulletin on CVE-2024-40711 in September 2024—within a month, cybercriminals had developed an exploit for the vulnerability, and paired it with gaining initial access through VPNs.",
+      "confidence": "high"
+    },
+    {
+      "type": "cve",
+      "value": "CVE-2024-1709",
+      "context": "CVE-2024-1709 ConnectWise ScreenConnect authentication bypass 4.70% 2024-02-21",
+      "confidence": "high"
+    },
+    {
+      "type": "cve",
+      "value": "CVE-2023-4966",
+      "context": "CVE-2023-4966 Citrix NetScaler ADC and NetScaler Gateway buffer overflow vulnerability 2.78% 2023-10-10",
+      "confidence": "high"
+    },
+    {
+      "type": "cve",
+      "value": "CVE-2023-27532",
+      "context": "CVE-2023-27532 listed among top published vulnerabilities as observed in Sophos MDR / IR intrusion incidents",
+      "confidence": "high"
+    },
+    {
+      "type": "cve",
+      "value": "CVE-2024-3400",
+      "context": "Palo Alto Networks PAN-OS command injection vulnerability, allows an unauthenticated attacker to execute commands with root privileges on the firewall",
+      "confidence": "high"
+    },
+    {
+      "type": "cve",
+      "value": "CVE-2024-37085",
+      "context": "VMware ESXi contains an authentication bypass vulnerability",
+      "confidence": "high"
+    },
+    {
+      "type": "cve",
+      "value": "CVE-2023-48788",
+      "context": "Fortinet FortiClient EMS SQL injection vulnerability, allows an unauthenticated attacker to execute commands as SYSTEM",
+      "confidence": "high"
+    },
+    {
+      "type": "cve",
+      "value": "CVE-2024-27198",
+      "context": "JetBrains TeamCity contains an authentication bypass vulnerability that allows an attacker to perform admin actions",
+      "confidence": "high"
+    },
+    {
+      "type": "cve",
+      "value": "CVE-2024-21762",
+      "context": "Fortinet FortiOS out-of-bound write vulnerability, allows a remote unauthenticated attacker to execute code or commands via HTTP requests",
+      "confidence": "high"
+    },
+    {
+      "type": "cve",
+      "value": "CVE-2021-34473",
+      "context": "Microsoft Exchange Server contains an unspecified vulnerability that allows for remote code execution",
+      "confidence": "high"
+    },
+    {
+      "type": "cve",
+      "value": "CVE-2024-4071",
+      "context": "A cluster leveraging Akira, Fog, and Frag ransomware attacks, exploiting VPNs and CVE-2024-4071 (described above)",
+      "confidence": "high"
+    },
+    {
+      "type": "cve",
+      "value": "CVE-2023-3519",
+      "context": "The group often uses CVE-2023-3519 to exploit Citrix NetScaler appliances for initial access",
+      "confidence": "high"
+    }
+  ],
+  "processing_time_seconds": 28.687
+}

@@ -1,0 +1,114 @@
+{
+  "file_name": "threat-intelligence-advisory-17-mar-2026.pdf",
+  "total_iocs": 12,
+  "iocs_by_type": {
+    "cve": 2,
+    "md5": 0,
+    "sha1": 0,
+    "sha256": 0,
+    "ipv4": 0,
+    "ipv6": 0,
+    "domain": 0,
+    "url": 10,
+    "email": 0
+  },
+  "iocs": [
+    {
+      "type": "url",
+      "value": "https://falconfeeds.io/blogs/handala-redwanted-platform-the-convergence-of-doxxing-psychological-warfare-and-kinetic-threat-facilitation",
+      "page_number": 3,
+      "source": "pdf_text",
+      "context": "...ying strategic pressure and potential physical threat risks. Source - https://falconfeeds.io/blogs/handala-redwanted-platform-the-convergence-of-doxxing-psychological-warfare-and-kinetic-threat-facilitation Handala RedWanted uses cyber intrusions with open-source intelligenc...",
+      "confidence": "high"
+    },
+    {
+      "type": "url",
+      "value": "https://www.esentire.com/blog/north-korean-apt-malware-analysis-dev-popper-rat-and-omnistealer-everyday-im-shufflin",
+      "page_number": 4,
+      "source": "pdf_text",
+      "context": "...hain compromise through malicious open-source repositories. Source - https://www.esentire.com/blog/north-korean-apt-malware-analysis-dev-popper-rat-and-omnistealer-everyday-im-shufflin Supply Chain ATTACK TYPE Global REGION Waste disposal, Energy, Softwa...",
+      "confidence": "high"
+    },
+    {
+      "type": "url",
+      "value": "https://www.huntress.com/blog/muddywater-attack-chain",
+      "page_number": 5,
+      "source": "pdf_text",
+      "context": "...usion before defenders detected and contained the operation. Source - https://www.huntress.com/blog/muddywater-attack-chain Cyberespionage ATTACK TYPE Israel REGION IT, Government, Defence Indu...",
+      "confidence": "high"
+    },
+    {
+      "type": "url",
+      "value": "https://businessinsights.bitdefender.com/apt36-nightmare-vibeware",
+      "page_number": 6,
+      "source": "pdf_text",
+      "context": "...ping malicious traffic blend into routine network activity. Source - https://businessinsights.bitdefender.com/apt36-nightmare-vibeware Social engineering, Phishing, Malware, Cyberespionage, APT ATTACK TY...",
+      "confidence": "high"
+    },
+    {
+      "type": "url",
+      "value": "https://www.cyfirma.com/news/weekly-intelligence-report-05-march-2026/",
+      "page_number": 7,
+      "source": "pdf_text",
+      "context": "...ypt, particularly within the real estate and retail sectors. Source - https://www.cyfirma.com/news/weekly-intelligence-report-05-march-2026/ Ransomware ATTACK TYPE Egypt, Mexico REGION Real Estate, Retailer and...",
+      "confidence": "high"
+    },
+    {
+      "type": "url",
+      "value": "https://www.security.com/threat-intelligence/iran-cyber-threat-activity-us",
+      "page_number": 8,
+      "source": "pdf_text",
+      "context": "...ge-oriented intrusion techniques commonly used by the group. Source - https://www.security.com/threat-intelligence/iran-cyber-threat-activity-us Cyberespionage ATTACK TYPE Australia, Canada, Japan, UK, Belgium, Ge...",
+      "confidence": "high"
+    },
+    {
+      "type": "url",
+      "value": "https://blog.talosintelligence.com/uat-9244/",
+      "page_number": 9,
+      "source": "pdf_text",
+      "context": "...argeting services such as SSH, PostgreSQL and Apache Tomcat. Source - https://blog.talosintelligence.com/uat-9244/ Malware ATTACK TYPE South America REGION Telecommunications SECTOR Po...",
+      "confidence": "high"
+    },
+    {
+      "type": "url",
+      "value": "https://www.cloudsek.com/blog/redalert-trojan-campaign-fake-emergency-alert-app-spread-via-sms-spoofing-israeli-home-front-command",
+      "page_number": 10,
+      "source": "pdf_text",
+      "context": "...GION Government, Defence Industry SECTOR Android APPLICATION Source - https://www.cloudsek.com/blog/redalert-trojan-campaign-fake-emergency-alert-app-spread-via-sms-spoofing-israeli-home-front-command AI-ASSISTED MALWARE ABUSES TRUSTED CLOUD SERVICES FOR CREDENTIAL THEF...",
+      "confidence": "high"
+    },
+    {
+      "type": "cve",
+      "value": "CVE-2025-7544",
+      "page_number": 11,
+      "source": "pdf_text",
+      "context": "...T devices Security researchers have identified active exploitation of CVE-2025-7544 in Tenda AC1206 routers and CVE-2025-68613 in the n8n workflow autom...",
+      "confidence": "high"
+    },
+    {
+      "type": "cve",
+      "value": "CVE-2025-68613",
+      "page_number": 11,
+      "source": "pdf_text",
+      "context": "...fied active exploitation of CVE-2025-7544 in Tenda AC1206 routers and CVE-2025-68613 in the n8n workflow automation platform as part of a Mirai-derived Z...",
+      "confidence": "high"
+    },
+    {
+      "type": "url",
+      "value": "https://www.akamai.com/blog/security-research/zerobot-malware-targets-n8n-automation-platform",
+      "page_number": 11,
+      "source": "pdf_text",
+      "context": "...toward enterprise integration and automation environments. Source - https://www.akamai.com/blog/security-research/zerobot-malware-targets-n8n-automation-platform Vulnerability, Malware ATTACK TYPE Global REGION IT Services and Cons...",
+      "confidence": "high"
+    },
+    {
+      "type": "url",
+      "value": "https://securityonline.info/massive-sonicwall-reconnaissance-campaign-signals-imminent-ransomware-strikes/",
+      "page_number": 12,
+      "source": "pdf_text",
+      "context": "...s, indicating potential credential-based attacks may follow. Source - https://securityonline.info/massive-sonicwall-reconnaissance-campaign-signals-imminent-ransomware-strikes/ Vulnerability ATTACK TYPE Global REGION SECTOR Healthcare, Tourism, B...",
+      "confidence": "high"
+    }
+  ],
+  "processing_time_seconds": 0.137
+}

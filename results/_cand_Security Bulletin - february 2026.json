@@ -1,0 +1,436 @@
+[
+  {
+    "type": "cve",
+    "value": "CVE-2026-21902",
+    "llm": true,
+    "regex": true,
+    "context": "The security issue is identified as CVE-2026-21902 and is caused by incorrect permission assignment in the 'On-Box Anomaly Detection' framework"
+  },
+  {
+    "type": "cve",
+    "value": "CVE-2026-20127",
+    "llm": true,
+    "regex": true,
+    "context": "Cisco is warning that a critical authentication bypass vulnerability in Cisco Catalyst SD-WAN, tracked as CVE-2026-20127, was actively exploited in zero-day attacks"
+  },
+  {
+    "type": "url",
+    "value": "https://www.pillar.security/blog/n8n-sandbox-escape-critical-vulnerabilities-in-n8n-exposes-hundreds-of-thousands-of-enterprise-ai-systems-to-complete-takeover",
+    "llm": true,
+    "regex": false,
+    "context": "CERTVU recommends all users and organizations to read this vulnerability and follow the mitigation steps to mitigate these vulnerabilities. https://www.pillar.security/blog/n8n-sandbox-escape-critical-vulnerabilities-in-n8n-exposes-hundreds-of-thousands-of-enterprise-ai-systems-to-complete-takeover"
+  },
+  {
+    "type": "url",
+    "value": "https://www.securityweek.com/trend-micro-patches-critical-apex-one-vulnerabilities/",
+    "llm": true,
+    "regex": true,
+    "context": "CERTVU recommends all users and organizations to read this vulrability and follow the mitigation steps. https://www.securityweek.com/trend-micro-patches-critical-apex-one-vulnerabilities/"
+  },
+  {
+    "type": "url",
+    "value": "https://www.bleepingcomputer.com/news/security/critical-juniper-networks-ptx-flaw-allows-full-router-takeover/",
+    "llm": true,
+    "regex": false,
+    "context": "CERTVU recommends all users and organizations to read this advisory and follow the mitigation steps. https://www.bleepingcomputer.com/news/security/critical-juniper-networks-ptx-flaw-allows-full-router-takeover/"
+  },
+  {
+    "type": "url",
+    "value": "https://www.bleepingcomputer.com/news/security/critical-cisco-sd-wan-bug-exploited-in-zero-day-attacks-since-2023/",
+    "llm": true,
+    "regex": false,
+    "context": "CERTVU recommends all users and organizations to read this advisory and follow the mitigation steps. https://www.bleepingcomputer.com/news/security/critical-cisco-sd-wan-bug-exploited-in-zero-day-attacks-since-2023/"
+  },
+  {
+    "type": "url",
+    "value": "https://novee.security/blog/from-pdf-to-pwn-scalable-0day-discovery-in-pdf-engines-and-services-using-multi-agent-llms-2/",
+    "llm": true,
+    "regex": false,
+    "context": "CERTVU recommends all users and organizations to read this vulnerability and follow the mitigation steps. https://novee.security/blog/from-pdf-to-pwn-scalable-0day-discovery-in-pdf-engines-and-services-using-multi-agent-llms-2/"
+  },
+  {
+    "type": "email",
+    "value": "info@cert.gov.vu",
+    "llm": true,
+    "regex": true,
+    "context": "Information info@cert.gov.vu"
+  },
+  {
+    "type": "email",
+    "value": "incident@cert.gov.vu",
+    "llm": true,
+    "regex": true,
+    "context": "Incident Reports incident@cert.gov.vu"
+  },
+  {
+    "type": "cve",
+    "value": "CVE-2026-22769",
+    "llm": true,
+    "regex": true,
+    "context": "Mandiant and Google Threat Intelligence Group (GTIG) have identified the zero-day exploitation of a high-risk vulnerability in Dell RecoverPoint for Virtual Machines, tracked as CVE-2026-22769, with a CVSSv3.1 score of 10.0."
+  },
+  {
+    "type": "cve",
+    "value": "CVE-2026-0488",
+    "llm": true,
+    "regex": true,
+    "context": "The first critical security note released on SAP's February 2026 security patch day addresses CVE-2026-0488 (CVSS score of 9.9), a code injection bug in CRM and S/4HANA."
+  },
+  {
+    "type": "cve",
+    "value": "CVE-2026-1731",
+    "llm": true,
+    "regex": true,
+    "context": "Tracked as CVE-2026-1731, this pre-authentication remote code execution vulnerability stems from an OS command injection weakness discovered by Harsh Jaiswal and the Hacktron AI team."
+  },
+  {
+    "type": "url",
+    "value": "https://cloud.google.com/blog/topics/threat-intelligence/unc6201-exploiting-dell-recoverpoint-zero-day/",
+    "llm": true,
+    "regex": false,
+    "context": "CERTVU recommends all users and organizations to read this Vulnerability and follow the mitigation steps. https://cloud.google.com/blog/topics/threat-intelligence/unc6201-exploiting-dell-recoverpoint-zero-day/"
+  },
+  {
+    "type": "url",
+    "value": "https://www.wordfence.com/blog/2026/02/800000-wordpress-sites-affected-by-arbitrary-file-upload-vulnerability-in-wpvivid-backup-wordpress-plugin/",
+    "llm": true,
+    "regex": false,
+    "context": "CERTVU recommends all users and organizations to read this Vulnerability and follow the mitigation steps. https://www.wordfence.com/blog/2026/02/800000-wordpress-sites-affected-by-arbitrary-file-upload-vulnerability-in-wpvivid-backup-wordpress-plugin/"
+  },
+  {
+    "type": "url",
+    "value": "https://www.securityweek.com/sap-patches-critical-crm-s-4hana-netweaver-vulnerabilities/",
+    "llm": true,
+    "regex": false,
+    "context": "CERTVU recommends all users and organizations to read this Vulnerability and follow the mitigation steps. https://www.securityweek.com/sap-patches-critical-crm-s-4hana-netweaver-vulnerabilities/"
+  },
+  {
+    "type": "url",
+    "value": "https://www.bleepingcomputer.com/news/security/beyondtrust-warns-of-critical-rce-flaw-in-remote-support-software/",
+    "llm": true,
+    "regex": false,
+    "context": "CERTVU recommends all users and organizations to read this Vulnerability and follow the mitigation steps. https://www.bleepingcomputer.com/news/security/beyondtrust-warns-of-critical-rce-flaw-in-remote-support-software/"
+  },
+  {
+    "type": "cve",
+    "value": "CVE-2025-22225",
+    "llm": true,
+    "regex": true,
+    "context": "Broadcom patched this ESXi arbitrary-write vulnerability (tracked as CVE-2025-22225) in March 2025 alongside a memory leak (CVE-2025-22226) and a TOCTOU flaw (CVE-2025-22224), and tagged them all as actively exploited zero-days."
+  },
+  {
+    "type": "cve",
+    "value": "CVE-2025-22226",
+    "llm": true,
+    "regex": true,
+    "context": "Broadcom patched this ESXi arbitrary-write vulnerability (tracked as CVE-2025-22225) in March 2025 alongside a memory leak (CVE-2025-22226) and a TOCTOU flaw (CVE-2025-22224)."
+  },
+  {
+    "type": "cve",
+    "value": "CVE-2025-22224",
+    "llm": true,
+    "regex": true,
+    "context": "Broadcom patched this ESXi arbitrary-write vulnerability (tracked as CVE-2025-22225) in March 2025 alongside a memory leak (CVE-2025-22226) and a TOCTOU flaw (CVE-2025-22224)."
+  },
+  {
+    "type": "url",
+    "value": "https://sec.cloudapps.cisco.com/security/center/content/CiscoSecurityAdvisory/cisco-sa-sdwan-rpa-EHchtZk",
+    "llm": true,
+    "regex": false,
+    "context": "https://sec.cloudapps.cisco.com/security/center/content/CiscoSecurityAdvisory/cisco-sa-sdwan-rpa-EHchtZk"
+  },
+  {
+    "type": "url",
+    "value": "https://blog.talosintelligence.com/uat-8616-sd-wan/",
+    "llm": true,
+    "regex": true,
+    "context": "https://blog.talosintelligence.com/uat-8616-sd-wan/"
+  },
+  {
+    "type": "url",
+    "value": "https://www.cisa.gov/news-events/alerts/2026/02/25/cisa-and-partners-release-guidance-ongoing-global-exploitation-cisco-sd-wan-systems",
+    "llm": true,
+    "regex": false,
+    "context": "https://www.cisa.gov/news-events/alerts/2026/02/25/cisa-and-partners-release-guidance-ongoing-global-exploitation-cisco-sd-wan-systems"
+  },
+  {
+    "type": "url",
+    "value": "https://hackread.com/google-ads-claude-ai-macsync-malware-clickfix/",
+    "llm": true,
+    "regex": true,
+    "context": "https://hackread.com/google-ads-claude-ai-macsync-malware-clickfix/"
+  },
+  {
+    "type": "url",
+    "value": "https://cert.gov.vu/",
+    "llm": false,
+    "regex": true,
+    "context": "...urity preparedness. Contacts CERT Vanuatu (CERTVU) https://cert.gov.vu/ Information info@cert.gov.vu Incident Reports incident@cert..."
+  },
+  {
+    "type": "url",
+    "value": "https://cert.gov.vu/index.php/services/inci",
+    "llm": false,
+    "regex": true,
+    "context": "...mation info@cert.gov.vu Incident Reports incident@cert.gov.vu https://cert.gov.vu/index.php/services/inci dent-resolution Threat Intelligence Vul..."
+  },
+  {
+    "type": "url",
+    "value": "https://www.pillar.security/blog/n",
+    "llm": false,
+    "regex": true,
+    "context": "...follow the mitigation steps to mitigate these vulnerabilities. https://www.pillar.security/blog/n 8n-sandbox-escape-critical- vulnerabilities-in-n8n-exposes- hundreds-..."
+  },
+  {
+    "type": "url",
+    "value": "https://www.securityweek.com/tr",
+    "llm": false,
+    "regex": true,
+    "context": "...ollow the mitigation steps to mitigate these vulnerabilities. https://www.securityweek.com/tr end-micro-patches-critical-apex- one-vulnerabilities/ Critical..."
+  },
+  {
+    "type": "url",
+    "value": "https://www.bleepingcomputer.co",
+    "llm": false,
+    "regex": true,
+    "context": "...nd follow the mitigation steps to mitigate these vulnerabilities. https://www.bleepingcomputer.co m/news/security/critical-juniper- networks-ptx-flaw-allows-full- rout..."
+  },
+  {
+    "type": "url",
+    "value": "https://novee.security/blog/from-",
+    "llm": false,
+    "regex": true,
+    "context": "...follow the mitigation steps to mitigate these vulnerabilities. https://novee.security/blog/from- pdf-to-pwn-scalable-0day- discovery-in-pdf-engines-and- services-usin..."
+  },
+  {
+    "type": "url",
+    "value": "https://cloud.google.com/blog/top",
+    "llm": false,
+    "regex": true,
+    "context": "...ollow the mitigation steps to mitigate these vulnerabilities. https://cloud.google.com/blog/top ics/threat-intelligence/unc6201- exploiting-dell-recoverpoint-zero- d..."
+  },
+  {
+    "type": "url",
+    "value": "https://www.wordfence.com/blog/",
+    "llm": false,
+    "regex": true,
+    "context": "...d follow the mitigation steps to mitigate these vulnerabilities. https://www.wordfence.com/blog/ 2026/02/800000-wordpress-sites- affected-by-arbitrary-file-upload- vu..."
+  },
+  {
+    "type": "url",
+    "value": "https://www.securityweek.com/sa",
+    "llm": false,
+    "regex": true,
+    "context": "...follow the mitigation steps to mitigate these vulnerabilities. https://www.securityweek.com/sa p-patches-critical-crm-s-4hana- netweaver-vulnerabilities/ BeyondT..."
+  },
+  {
+    "type": "url",
+    "value": "https://www.infosecurity-",
+    "llm": false,
+    "regex": true,
+    "context": "...|© CERTVU 2026 6 https://www.infosecurity- magazine.com/news/zeroclick- flaw-claude-dxt/ Malware CISA: V..."
+  },
+  {
+    "type": "url",
+    "value": "https://hackread.com/google-ads-",
+    "llm": false,
+    "regex": true,
+    "context": "...r’s Terminal and the attack starts with a simple Google search.\" https://hackread.com/google-ads- claude-ai-macsync-malware- clickfix/"
+  },
+  {
+    "type": "url",
+    "value": "https://www.acronis.com/en/tru/p",
+    "llm": false,
+    "regex": true,
+    "context": "...rs, which makes it another prime target of ransomware attacks.\" https://www.acronis.com/en/tru/p osts/lockbit-strikes-with-new-50- version-targeting-windows-linux- an..."
+  },
+  {
+    "type": "url",
+    "value": "https://www.pillar.security/blog/n8n-sandbox-escape-critical-vulnerabilities-in-n8n-",
+    "llm": false,
+    "regex": true,
+    "context": "...|© CERTVU 2026 13 References 1. https://www.pillar.security/blog/n8n-sandbox-escape-critical-vulnerabilities-in-n8n- exposes-hundreds-of-thousands-of-enterprise-ai-systems-to-complete-ta..."
+  },
+  {
+    "type": "url",
+    "value": "https://www.bleepingcomputer.com/news/security/critical-n8n-flaws-disclosed-along-",
+    "llm": false,
+    "regex": true,
+    "context": "...reds-of-thousands-of-enterprise-ai-systems-to-complete-takeover 2. https://www.bleepingcomputer.com/news/security/critical-n8n-flaws-disclosed-along- with-public-exploits/ 3. https://www.infosecurity-magazine.com/..."
+  },
+  {
+    "type": "url",
+    "value": "https://www.infosecurity-magazine.com/news/two-critical-flaws-in-n8n-ai/",
+    "llm": false,
+    "regex": true,
+    "context": "...ty/critical-n8n-flaws-disclosed-along- with-public-exploits/ 3. https://www.infosecurity-magazine.com/news/two-critical-flaws-in-n8n-ai/ 4. https://www.securityweek.com/trend-micro-patches-critical-ape..."
+  },
+  {
+    "type": "url",
+    "value": "https://success.trendmicro.com/en-US/solution/KA-0022458",
+    "llm": false,
+    "regex": true,
+    "context": "...week.com/trend-micro-patches-critical-apex-one-vulnerabilities/ 5. https://success.trendmicro.com/en-US/solution/KA-0022458 7. https://www.bleepingcomputer.com/news/security/trend-micro-war..."
+  },
+  {
+    "type": "url",
+    "value": "https://www.bleepingcomputer.com/news/security/trend-micro-warns-of-critical-apex-",
+    "llm": false,
+    "regex": true,
+    "context": "...5. https://success.trendmicro.com/en-US/solution/KA-0022458 7. https://www.bleepingcomputer.com/news/security/trend-micro-warns-of-critical-apex- one-rce-vulnerabilities/ 8. https://securityaffairs.com/188572/sec..."
+  },
+  {
+    "type": "url",
+    "value": "https://securityaffairs.com/188572/security/trend-micro-fixes-two-critical-flaws-in-apex-",
+    "llm": false,
+    "regex": true,
+    "context": "...ty/trend-micro-warns-of-critical-apex- one-rce-vulnerabilities/ 8. https://securityaffairs.com/188572/security/trend-micro-fixes-two-critical-flaws-in-apex- one.html 9. https://www.bleepingcomputer.com/news/security/critic..."
+  },
+  {
+    "type": "url",
+    "value": "https://www.bleepingcomputer.com/news/security/critical-juniper-networks-ptx-flaw-",
+    "llm": false,
+    "regex": true,
+    "context": "...ecurity/trend-micro-fixes-two-critical-flaws-in-apex- one.html 9. https://www.bleepingcomputer.com/news/security/critical-juniper-networks-ptx-flaw- allows-full-router-takeover/ 10. https://supportportal.juniper.net..."
+  },
+  {
+    "type": "url",
+    "value": "https://supportportal.juniper.net/s/article/2026-02-Out-of-Cycle-Security-Bulletin-",
+    "llm": false,
+    "regex": true,
+    "context": "...itical-juniper-networks-ptx-flaw- allows-full-router-takeover/ 10. https://supportportal.juniper.net/s/article/2026-02-Out-of-Cycle-Security-Bulletin- Junos-OS-Evolved-PTX-Series-A-vulnerability-allows-a-unauthenticated-..."
+  },
+  {
+    "type": "url",
+    "value": "https://www.bleepingcomputer.com/news/security/critical-cisco-sd-wan-bug-exploited-",
+    "llm": false,
+    "regex": true,
+    "context": "...-network-based- attacker-to-execute-code-as-root-CVE-2026-21902 11. https://www.bleepingcomputer.com/news/security/critical-cisco-sd-wan-bug-exploited- in-zero-day-attacks-since-2023/ 12.https://sec.cloudapps.cisco.com/..."
+  },
+  {
+    "type": "url",
+    "value": "https://sec.cloudapps.cisco.com/security/center/content/CiscoSecurityAdvisory/cisco-sa-",
+    "llm": false,
+    "regex": true,
+    "context": "...ical-cisco-sd-wan-bug-exploited- in-zero-day-attacks-since-2023/ 12.https://sec.cloudapps.cisco.com/security/center/content/CiscoSecurityAdvisory/cisco-sa- sdwan-rpa-EHchtZk 13. https://blog.talosintelligence.com/uat-8616-..."
+  },
+  {
+    "type": "url",
+    "value": "https://www.cisa.gov/news-events/alerts/2026/02/25/cisa-and-partners-release-",
+    "llm": false,
+    "regex": true,
+    "context": "...tZk 13. https://blog.talosintelligence.com/uat-8616-sd-wan/ 14. https://www.cisa.gov/news-events/alerts/2026/02/25/cisa-and-partners-release- guidance-ongoing-global-exploitation-cisco-sd-wan-systems 15. https..."
+  },
+  {
+    "type": "url",
+    "value": "https://cyberscoop.com/cisco-zero-days-cisa-emergency-directive-five-eyes/",
+    "llm": false,
+    "regex": true,
+    "context": "...ease- guidance-ongoing-global-exploitation-cisco-sd-wan-systems 15. https://cyberscoop.com/cisco-zero-days-cisa-emergency-directive-five-eyes/ 16. https://www.helpnetsecurity.com/2026/02/25/cisco-sd-wan-zero-da..."
+  },
+  {
+    "type": "url",
+    "value": "https://www.helpnetsecurity.com/2026/02/25/cisco-sd-wan-zero-day-",
+    "llm": false,
+    "regex": true,
+    "context": "...erscoop.com/cisco-zero-days-cisa-emergency-directive-five-eyes/ 16. https://www.helpnetsecurity.com/2026/02/25/cisco-sd-wan-zero-day-cve-2026-20127/ 17. https://www.bleepingcomputer.com/news/security..."
+  },
+  {
+    "type": "url",
+    "value": "https://sec.cloudapps.cisco.com/security/center/content/CiscoSecurityAdvisory/cisco-",
+    "llm": false,
+    "regex": true,
+    "context": "...cal-cisco-sd-wan-bug-exploited- in-zero-day-attacks-since-2023/ 18. https://sec.cloudapps.cisco.com/security/center/content/CiscoSecurityAdvisory/cisco- sa-sdwan-rpa-EHchtZk 19. https://blog.talosintelligence.com/uat-86..."
+  },
+  {
+    "type": "url",
+    "value": "https://novee.security/blog/from-pdf-to-pwn-scalable-0day-discovery-in-pdf-engines-",
+    "llm": false,
+    "regex": true,
+    "context": "...ecurity.com/2026/02/25/cisco-sd-wan-zero-day-cve-2026-20127/ 23. https://novee.security/blog/from-pdf-to-pwn-scalable-0day-discovery-in-pdf-engines- and-services-using-multi-agent-llms-2/ 24. https://www.securityweek..."
+  },
+  {
+    "type": "url",
+    "value": "https://www.securityweek.com/vulnerabilities-in-popular-pdf-platforms-allowed-",
+    "llm": false,
+    "regex": true,
+    "context": "...iscovery-in-pdf-engines- and-services-using-multi-agent-llms-2/ 24. https://www.securityweek.com/vulnerabilities-in-popular-pdf-platforms-allowed- account-takeover-data-exfiltration/"
+  },
+  {
+    "type": "url",
+    "value": "https://cloud.google.com/blog/topics/threat-intelligence/unc6201-exploiting-dell-",
+    "llm": false,
+    "regex": true,
+    "context": "...|© CERTVU 2026 14 25. https://cloud.google.com/blog/topics/threat-intelligence/unc6201-exploiting-dell- recoverpoint-zero-day/ 26. https://www.wordfence.com/blog/2026/02/8..."
+  },
+  {
+    "type": "url",
+    "value": "https://www.wordfence.com/blog/2026/02/800000-wordpress-sites-affected-by-",
+    "llm": false,
+    "regex": true,
+    "context": "...at-intelligence/unc6201-exploiting-dell- recoverpoint-zero-day/ 26. https://www.wordfence.com/blog/2026/02/800000-wordpress-sites-affected-by- arbitrary-file-upload-vulnerability-in-wpvivid-backup-wordpress-plugi..."
+  },
+  {
+    "type": "url",
+    "value": "https://www.securityweek.com/sap-patches-critical-crm-s-4hana-netweaver-",
+    "llm": false,
+    "regex": true,
+    "context": "...y-file-upload-vulnerability-in-wpvivid-backup-wordpress-plugin/ 27. https://www.securityweek.com/sap-patches-critical-crm-s-4hana-netweaver- vulnerabilities/ 28. https://www.infosecurity-magazine.com/news/zer..."
+  },
+  {
+    "type": "url",
+    "value": "https://www.infosecurity-magazine.com/news/zeroclick-flaw-claude-dxt/",
+    "llm": false,
+    "regex": true,
+    "context": "...om/sap-patches-critical-crm-s-4hana-netweaver- vulnerabilities/ 28. https://www.infosecurity-magazine.com/news/zeroclick-flaw-claude-dxt/ 29. https://www.bleepingcomputer.com/news/security/beyondtrust-warns..."
+  },
+  {
+    "type": "url",
+    "value": "https://www.bleepingcomputer.com/news/security/beyondtrust-warns-of-critical-rce-",
+    "llm": false,
+    "regex": true,
+    "context": "...://www.infosecurity-magazine.com/news/zeroclick-flaw-claude-dxt/ 29. https://www.bleepingcomputer.com/news/security/beyondtrust-warns-of-critical-rce- flaw-in-remote-support-software/ 30. https://www.bleepingcomputer.c..."
+  },
+  {
+    "type": "url",
+    "value": "https://www.bleepingcomputer.com/news/security/cisa-vmware-esxi-flaw-now-",
+    "llm": false,
+    "regex": true,
+    "context": "...ndtrust-warns-of-critical-rce- flaw-in-remote-support-software/ 30. https://www.bleepingcomputer.com/news/security/cisa-vmware-esxi-flaw-now- exploited-in-ransomware-attacks/ 31. https://securityaffairs.com/18..."
+  },
+  {
+    "type": "url",
+    "value": "https://securityaffairs.com/187637/security/",
+    "llm": false,
+    "regex": true,
+    "context": "...ity/cisa-vmware-esxi-flaw-now- exploited-in-ransomware-attacks/ 31. https://securityaffairs.com/187637/security/cve-2025-22225-in-vmware-esxi-now-used- in-active-ransomware-attacks.h..."
+  },
+  {
+    "type": "url",
+    "value": "https://www.bleepingcomputer.com/news/security/hackers-compromise-nginx-servers-",
+    "llm": false,
+    "regex": true,
+    "context": "...2225-in-vmware-esxi-now-used- in-active-ransomware-attacks.html 34. https://www.bleepingcomputer.com/news/security/hackers-compromise-nginx-servers- to-redirect-user-traffic/ 35. https://www.acronis.com/en/tru/posts/..."
+  },
+  {
+    "type": "url",
+    "value": "https://www.acronis.com/en/tru/posts/lockbit-strikes-with-new-50-version-targeting-",
+    "llm": false,
+    "regex": true,
+    "context": "...ity/hackers-compromise-nginx-servers- to-redirect-user-traffic/ 35. https://www.acronis.com/en/tru/posts/lockbit-strikes-with-new-50-version-targeting- windows-linux-and-esxi-systems/ 36. https://www.helpnetsecurity.com..."
+  },
+  {
+    "type": "url",
+    "value": "https://www.helpnetsecurity.com/2026/02/16/lockbit-5-0-ransomware-windows-linux-",
+    "llm": false,
+    "regex": true,
+    "context": "...-with-new-50-version-targeting- windows-linux-and-esxi-systems/ 36. https://www.helpnetsecurity.com/2026/02/16/lockbit-5-0-ransomware-windows-linux- esxi/ 37. https://hackread.com/google-ads-claude-ai-macsync-malwar..."
+  },
+  {
+    "type": "url",
+    "value": "https://www.cto.int/event-details/the-commonwealth-digital-roadshow-vanuatu",
+    "llm": false,
+    "regex": true,
+    "context": "...file:///C:/Users/Jmalwerssets/Downloads/Top%20Tips_Bislama.pdf 39. https://www.cto.int/event-details/the-commonwealth-digital-roadshow-vanuatu"
+  }
+]

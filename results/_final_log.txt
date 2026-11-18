@@ -1,0 +1,62 @@
+﻿=== RE-EXTRACT (rule-7) 4 reports ===
+--- MALWARE-ANALYSIS-REPORT-BRICKSTORM-BACKDOOR ---
+└─────────────────────────────────────────────────┴──────────┴───────┴────────┘
+
+66 IOC(s) across 1 document(s).
+--- tracking-iran-apt-screening-serpens ---
+└─────────────────────────────────────────┴────────┴───────────────────┴──────┘
+
+24 IOC(s) across 1 document(s).
+--- 2026-VulnCheck-Exploit-Intelligence-Report ---
+└────────────────────────────────────────────────┴──────┴────────────┴────────┘
+
+83 IOC(s) across 1 document(s).
+--- Security Bulletin - february 2026 ---
+└───────────────────────────────────────┴──────┴─────────────────────┴────────┘
+
+14 IOC(s) across 1 document(s).
+=== FINAL EVAL (LLM rule-7) ===
+python : WARNING No ground truth for 2025_Threat_Analysis_2026_Predictions_en.pdf
+At line:17 char:1
++ python evaluate.py predictions ground_truth --output results/final_ev ...
++ ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (WARNING No grou...dictions_en.pdf:String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 
+WARNING No ground truth for 2026-Cyber-Security-Report.pdf
+WARNING No ground truth for avc_apts_2026.pdf
+WARNING No ground truth for CYBER_ASP Cyber Threat Assessment Report_2025_2026_v4.pdf
+WARNING No ground truth for Flashpoint_2026_Global_Threat_Intelligence_Report.pdf
+WARNING No ground truth for GRIT-2026-Ransomware-and-Cyber-Threat-Report.pdf
+WARNING No ground truth for Iranian_APT_TTP_Report_2026.pdf
+WARNING No ground truth for NUKIB-Quarterly-Q12026.pdf
+WARNING No ground truth for Reversec-Threat_reality_report-Q2-2026.pdf
+WARNING No ground truth for Sophos-Threat-Report-2025.pdf
+WARNING No ground truth for Threat Group Card - Volt Typhoon.pdf
+WARNING No ground truth for threat-intelligence-advisory-17-mar-2026.pdf
+Saved results -> results\final_eval.json
+                IOC Extraction Evaluation                 
+┌───────────┬───────────┬────────┬───────┬─────┬────┬────┐
+│ IOC Type  │ Precision │ Recall │    F1 │  TP │ FP │ FN │
+├───────────┼───────────┼────────┼───────┼─────┼────┼────┤
+│ cve       │     1.000 │  0.978 │ 0.989 │  89 │  0 │  2 │
+│ domain    │     1.000 │  0.852 │ 0.920 │  23 │  0 │  4 │
+│ hash      │     1.000 │  0.839 │ 0.912 │  73 │  0 │ 14 │
+│ ipv4      │     0.818 │  1.000 │ 0.900 │   9 │  2 │  0 │
+│ registry  │     0.000 │  0.000 │ 0.000 │   0 │  1 │  0 │
+│ url       │     0.552 │  1.000 │ 0.711 │  16 │ 13 │  0 │
+├───────────┼───────────┼────────┼───────┼─────┼────┼────┤
+│ MICRO AVG │     0.929 │  0.913 │ 0.921 │ 210 │ 16 │ 20 │
+│ MACRO AVG │     0.728 │  0.778 │ 0.739 │   - │  - │  - │
+└───────────┴───────────┴────────┴───────┴─────┴────┴────┘
+Documents evaluated: 5
+No ground truth for: 2025_Threat_Analysis_2026_Predictions_en.pdf, 
+2026-Cyber-Security-Report.pdf, avc_apts_2026.pdf, CYBER_ASP Cyber Threat 
+Assessment Report_2025_2026_v4.pdf, 
+Flashpoint_2026_Global_Threat_Intelligence_Report.pdf, 
+GRIT-2026-Ransomware-and-Cyber-Threat-Report.pdf, 
+Iranian_APT_TTP_Report_2026.pdf, NUKIB-Quarterly-Q12026.pdf, 
+Reversec-Threat_reality_report-Q2-2026.pdf, Sophos-Threat-Report-2025.pdf, 
+Threat Group Card - Volt Typhoon.pdf, 
+threat-intelligence-advisory-17-mar-2026.pdf
+=== ALL DONE ===

@@ -1,0 +1,13 @@
+{
+  "filename": "Threat Group Card - Volt Typhoon.pdf",
+  "total_chunks": 2,
+  "iocs": [
+    {
+      "type": "cve",
+      "value": "CVE-2023-27997",
+      "context": "Analysis of CVE-2023-27997 and Clarifications on Volt Typhoon Campaign",
+      "confidence": "high"
+    }
+  ],
+  "processing_time_seconds": 9.184
+}

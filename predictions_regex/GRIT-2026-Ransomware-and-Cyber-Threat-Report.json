@@ -1,0 +1,122 @@
+{
+  "file_name": "GRIT-2026-Ransomware-and-Cyber-Threat-Report.pdf",
+  "total_iocs": 13,
+  "iocs_by_type": {
+    "cve": 11,
+    "md5": 0,
+    "sha1": 0,
+    "sha256": 0,
+    "ipv4": 0,
+    "ipv6": 0,
+    "domain": 1,
+    "url": 0,
+    "email": 1
+  },
+  "iocs": [
+    {
+      "type": "email",
+      "value": "gritblog@guidepointsecurity.com",
+      "page_number": 3,
+      "source": "pdf_text",
+      "context": "...e we can’t guarantee a response to everything, you can contact us at GRITBlog@guidepointsecurity.com Happy Hunting. - GRIT A Note From GRIT 3",
+      "confidence": "medium"
+    },
+    {
+      "type": "domain",
+      "value": "ransomlook.io",
+      "page_number": 17,
+      "source": "pdf_text",
+      "context": "...ictims. One of Qilin’s logos from the group’s Data Leak Site Source: Ransomlook.io Threat Actor Spotlight: Qilin 17",
+      "confidence": "medium"
+    },
+    {
+      "type": "cve",
+      "value": "CVE-2024-21762",
+      "page_number": 19,
+      "source": "pdf_text",
+      "context": "...’s affiliates has been observed exploiting Fortinet vulnerabilities (CVE-2024-21762, CVE-2024-55591) in automated attacks targeting FortiOS/FortiProxy S...",
+      "confidence": "high"
+    },
+    {
+      "type": "cve",
+      "value": "CVE-2024-55591",
+      "page_number": 19,
+      "source": "pdf_text",
+      "context": "...s been observed exploiting Fortinet vulnerabilities (CVE-2024-21762, CVE-2024-55591) in automated attacks targeting FortiOS/FortiProxy SSL-VPN devices,...",
+      "confidence": "high"
+    },
+    {
+      "type": "cve",
+      "value": "CVE-2025-31324",
+      "page_number": 19,
+      "source": "pdf_text",
+      "context": "...as pre-disclosure vulnerabilities in SAP NetWeaver Visual Composer (CVE-2025-31324). A logo and graphics from Qilin’s data leak site Source: ransomlook....",
+      "confidence": "high"
+    },
+    {
+      "type": "cve",
+      "value": "CVE-2025-61882",
+      "page_number": 25,
+      "source": "pdf_text",
+      "context": "...such as Clop’s exploitation of Oracle E-Business Suite (EBS) flaws (CVE-2025-61882 and CVE-2025-61884), but also the consistent high-volume monetizatio...",
+      "confidence": "high"
+    },
+    {
+      "type": "cve",
+      "value": "CVE-2025-61884",
+      "page_number": 25,
+      "source": "pdf_text",
+      "context": "...loitation of Oracle E-Business Suite (EBS) flaws (CVE-2025-61882 and CVE-2025-61884), but also the consistent high-volume monetization of critical, unpat...",
+      "confidence": "high"
+    },
+    {
+      "type": "cve",
+      "value": "CVE-2024-40766",
+      "page_number": 25,
+      "source": "pdf_text",
+      "context": "...ure, such as through Akira’s ongoing targeting of SonicWall systems (CVE-2024-40766). The 2025 Ransomware Ecosystem and Vulnerability Focus There was si...",
+      "confidence": "high"
+    },
+    {
+      "type": "cve",
+      "value": "CVE-2025-29824",
+      "page_number": 26,
+      "source": "pdf_text",
+      "context": "...valence of Windows-based exploitations observed in groups like PLAY (CVE-2025-29824) and compared to overall market share being predominantly Microsoft a...",
+      "confidence": "high"
+    },
+    {
+      "type": "cve",
+      "value": "CVE-2025-32756",
+      "page_number": 28,
+      "source": "pdf_text",
+      "context": "...ain persistent access. • Additionally, Qilin was observed exploiting CVE-2025-32756, a stack-based buffer overflow flaw (CVSS 9.8) in multiple Fortinet...",
+      "confidence": "high"
+    },
+    {
+      "type": "cve",
+      "value": "CVE-2024-57727",
+      "page_number": 31,
+      "source": "pdf_text",
+      "context": "...5, the group was also observed exploiting a vulnerability tracked as CVE-2024-57727 (CVSS 7.5) in the remote monitoring and management (RMM) tool Simple...",
+      "confidence": "high"
+    },
+    {
+      "type": "cve",
+      "value": "CVE-2024-1709",
+      "page_number": 34,
+      "source": "pdf_text",
+      "context": "...EV catalog in late 2024 (e.g., CVE-2024-40766) and early 2024 (e.g., CVE-2024-1709) continued throughout 2025. This demonstrates that vulnerabilities d...",
+      "confidence": "high"
+    },
+    {
+      "type": "cve",
+      "value": "CVE-2024-1853",
+      "page_number": 36,
+      "source": "pdf_text",
+      "context": "...somware ecosystem. By mid-2024, multiple major groups such as Qilin (CVE-2024-1853) and RansomHub had integrated similar capabilities. The ransomware t...",
+      "confidence": "high"
+    }
+  ],
+  "processing_time_seconds": 0.398
+}

@@ -1,0 +1,79 @@
+{
+  "filename": "Flashpoint_2026_Global_Threat_Intelligence_Report.pdf",
+  "total_chunks": 8,
+  "iocs": [
+    {
+      "type": "cve",
+      "value": "CVE-2025-5777",
+      "context": "CVE-2025-5777 CitrixBleed2 with CVSS scores 10.0, 9.8, 9.3 — Exploited in the Wild",
+      "confidence": "high"
+    },
+    {
+      "type": "cve",
+      "value": "CVE-2025-53770",
+      "context": "CVE-2025-53770 ToolShell with CVSS scores 10.0, 9.8, 9.4 — Exploited in the Wild",
+      "confidence": "high"
+    },
+    {
+      "type": "cve",
+      "value": "CVE-2025-14847",
+      "context": "CVE-2025-14847 Mongobleed with CVSS scores 5.0, 7.5, 8.7 — Exploited in the Wild",
+      "confidence": "high"
+    },
+    {
+      "type": "cve",
+      "value": "CVE-2025-55182",
+      "context": "CVE-2025-55182 React2Shell with CVSS scores 10.0, 10.0, 10.0 — Exploited in the Wild",
+      "confidence": "high"
+    },
+    {
+      "type": "cve",
+      "value": "CVE-2025-66478",
+      "context": "CVE-2025-66478 Langflow with CVSS score 10.0",
+      "confidence": "high"
+    },
+    {
+      "type": "cve",
+      "value": "CVE-2025-31564",
+      "context": "CVE-2025-31564 AI Auto Tool Content Writing Assistant Plugin for WordPress Unspecified SQL Injection",
+      "confidence": "high"
+    },
+    {
+      "type": "cve",
+      "value": "CVE-2025-54795",
+      "context": "CVE-2025-54795 Claude Code Echo Command Handling Confirmation Prompt Bypass Unspecified Arbitrary OS Command Execution",
+      "confidence": "high"
+    },
+    {
+      "type": "cve",
+      "value": "CVE-2025-59828",
+      "context": "CVE-2025-59828 Claude Code Yarn Plugin Autoloading Arbitrary Code Execution",
+      "confidence": "high"
+    },
+    {
+      "type": "cve",
+      "value": "CVE-2025-62222",
+      "context": "CVE-2025-62222 Microsoft Visual Studio Copilot Chat Extension Agentic AI Unspecified GitHub Issue Arbitrary Command Execution",
+      "confidence": "high"
+    },
+    {
+      "type": "cve",
+      "value": "CVE-2025-11445",
+      "context": "CVE-2025-11445 Kilo Code AI Agent Extension for VS Code webview/ClineProvider[.]ts ClineProvider Function Prompt Injection Arbitrary Code Execution",
+      "confidence": "high"
+    },
+    {
+      "type": "cve",
+      "value": "CVE-2025-11749",
+      "context": "CVE-2025-11749 AI Engine Plugin for WordPress labs/mcp.php Meow_MWAI_Labs_MCP::rest_api_init() Function Improper Access Restriction Remote Bearer Token Disclosure",
+      "confidence": "high"
+    },
+    {
+      "type": "cve",
+      "value": "CVE-2025-61882",
+      "context": "RaaS groups such as Clop have been particularly effective in leveraging zero-days such as CVE-2025-61882, which have allowed them to victimize multiple organizations, especially within the financial sector.",
+      "confidence": "high"
+    }
+  ],
+  "processing_time_seconds": 23.117
+}

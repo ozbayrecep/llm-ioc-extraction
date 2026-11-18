@@ -1,0 +1,314 @@
+{
+  "file_name": "2025_Threat_Analysis_2026_Predictions_en.pdf",
+  "total_iocs": 37,
+  "iocs_by_type": {
+    "cve": 33,
+    "md5": 0,
+    "sha1": 0,
+    "sha256": 0,
+    "ipv4": 0,
+    "ipv6": 0,
+    "domain": 1,
+    "url": 2,
+    "email": 1
+  },
+  "iocs": [
+    {
+      "type": "cve",
+      "value": "CVE-2023-46805",
+      "page_number": 7,
+      "source": "pdf_text",
+      "context": "...ications infrastructure. They exploited vulnerabilities in Ivanti VPN(CVE-2023-46805, CVE-2024-21887), Fortinet EMS(CVE-2023-48788), Sophos Firewall(CVE...",
+      "confidence": "high"
+    },
+    {
+      "type": "cve",
+      "value": "CVE-2024-21887",
+      "page_number": 7,
+      "source": "pdf_text",
+      "context": "...ucture. They exploited vulnerabilities in Ivanti VPN(CVE-2023-46805, CVE-2024-21887), Fortinet EMS(CVE-2023-48788), Sophos Firewall(CVE-2022-3236), and...",
+      "confidence": "high"
+    },
+    {
+      "type": "cve",
+      "value": "CVE-2023-48788",
+      "page_number": 7,
+      "source": "pdf_text",
+      "context": "...bilities in Ivanti VPN(CVE-2023-46805, CVE-2024-21887), Fortinet EMS(CVE-2023-48788), Sophos Firewall(CVE-2022-3236), and Microsoft Exchange ProxyLogon....",
+      "confidence": "high"
+    },
+    {
+      "type": "cve",
+      "value": "CVE-2022-3236",
+      "page_number": 7,
+      "source": "pdf_text",
+      "context": "...805, CVE-2024-21887), Fortinet EMS(CVE-2023-48788), Sophos Firewall(CVE-2022-3236), and Microsoft Exchange ProxyLogon. Evidence indicates that the com...",
+      "confidence": "high"
+    },
+    {
+      "type": "cve",
+      "value": "CVE-2023-28461",
+      "page_number": 19,
+      "source": "pdf_text",
+      "context": "...bles. Zero-day vulnerabilities in SSL VPN and file storage services (CVE-2023-28461, CVE-2023-27997) were exploited to breach systems, with MirrorSteale...",
+      "confidence": "high"
+    },
+    {
+      "type": "cve",
+      "value": "CVE-2023-27997",
+      "page_number": 19,
+      "source": "pdf_text",
+      "context": "...ulnerabilities in SSL VPN and file storage services (CVE-2023-28461, CVE-2023-27997) were exploited to breach systems, with MirrorStealer, Lodeinfo, an...",
+      "confidence": "high"
+    },
+    {
+      "type": "cve",
+      "value": "CVE-2018-0171",
+      "page_number": 20,
+      "source": "pdf_text",
+      "context": "...own vulnerabilities in exposed servers and network appliances (e.g., CVE-2018-0171, CVE-2023-20198). Lateral movement within networks involved WMIC.ex...",
+      "confidence": "high"
+    },
+    {
+      "type": "cve",
+      "value": "CVE-2023-20198",
+      "page_number": 20,
+      "source": "pdf_text",
+      "context": "...ies in exposed servers and network appliances (e.g., CVE-2018-0171, CVE-2023-20198). Lateral movement within networks involved WMIC.exe and PSEXEC.exe....",
+      "confidence": "high"
+    },
+    {
+      "type": "cve",
+      "value": "CVE-2025-3928",
+      "page_number": 20,
+      "source": "pdf_text",
+      "context": "...uscation to evade detection. In May 2025, they exploited a zero-day (CVE-2025-3928) in the Commvault Metallic SaaS platform to breach Microsoft 365. Th...",
+      "confidence": "high"
+    },
+    {
+      "type": "cve",
+      "value": "CVE-2023-38831",
+      "page_number": 21,
+      "source": "pdf_text",
+      "context": "...or initial access, they conducted email phishing and exploitation of CVE-2023-38831, CVE-2023-23397, and email server vulnerabilities in Outlook, Roundc...",
+      "confidence": "high"
+    },
+    {
+      "type": "cve",
+      "value": "CVE-2023-23397",
+      "page_number": 21,
+      "source": "pdf_text",
+      "context": "...s, they conducted email phishing and exploitation of CVE-2023-38831, CVE-2023-23397, and email server vulnerabilities in Outlook, Roundcube, and Zimbra....",
+      "confidence": "high"
+    },
+    {
+      "type": "cve",
+      "value": "CVE-2024-40766",
+      "page_number": 28,
+      "source": "pdf_text",
+      "context": "...launching global attacks on SonicWall SSL VPN devices by exploiting CVE-2024-40766. By August, U.S. organizations reported sequential network scanning,...",
+      "confidence": "high"
+    },
+    {
+      "type": "cve",
+      "value": "CVE-2024-50623",
+      "page_number": 29,
+      "source": "pdf_text",
+      "context": "...dramatically returned in Q1 2025, exploiting two Cleo MFT zero-days (CVE-2024-50623, CVE-2024-55956). Cleo patched the first flaw in October, but CLOP b...",
+      "confidence": "high"
+    },
+    {
+      "type": "cve",
+      "value": "CVE-2024-55956",
+      "page_number": 29,
+      "source": "pdf_text",
+      "context": "...urned in Q1 2025, exploiting two Cleo MFT zero-days (CVE-2024-50623, CVE-2024-55956). Cleo patched the first flaw in October, but CLOP bypassed the fix...",
+      "confidence": "high"
+    },
+    {
+      "type": "cve",
+      "value": "CVE-2025-0411",
+      "page_number": 38,
+      "source": "pdf_text",
+      "context": "...manipulate LNK file structures and exploit the 7-ZIP vulnerability (CVE-2025-0411) to remove MoTW, allowing malicious files to run without alerts. As...",
+      "confidence": "high"
+    },
+    {
+      "type": "cve",
+      "value": "CVE-2025-2630",
+      "page_number": 38,
+      "source": "pdf_text",
+      "context": "...e campaigns and the exploitation of the vulnerability in NI LabVIEW (CVE-2025-2630). Attackers place malicious DLLs in vulnerable directories to mainta...",
+      "confidence": "high"
+    },
+    {
+      "type": "cve",
+      "value": "CVE-2025-22457",
+      "page_number": 39,
+      "source": "pdf_text",
+      "context": "...urce SW Supply Chain 1. \u0007Ivanti Connect Secure VPN (CVE-2024-21887, CVE-2025-22457) Ivanti Connect Secure VPN’s authentication bypass vulnerability (CV...",
+      "confidence": "high"
+    },
+    {
+      "type": "cve",
+      "value": "CVE-2025-24472",
+      "page_number": 39,
+      "source": "pdf_text",
+      "context": "...ng governments and financial institutions. 2. FortiOS and FortiProxy (CVE-2025-24472) In early 2025, an authentication bypass vulnerability in FortiOS and...",
+      "confidence": "high"
+    },
+    {
+      "type": "cve",
+      "value": "CVE-2024-0012",
+      "page_number": 39,
+      "source": "pdf_text",
+      "context": "...the release of the vulnerability PoC. 3. \u0007PAN-OS and GlobalProtect (CVE-2024-0012) Palo Alto Networks PAN-OS vulnerabilities (CVE-2024-0012, CVE- 2025-...",
+      "confidence": "high"
+    },
+    {
+      "type": "cve",
+      "value": "CVE-2025-0108",
+      "page_number": 39,
+      "source": "pdf_text",
+      "context": "...-2024-0012) Palo Alto Networks PAN-OS vulnerabilities (CVE-2024-0012, CVE- 2025-0108) were chained with a privilege-escalation flaw (CVE- 2024-9474) and a...",
+      "confidence": "high"
+    },
+    {
+      "type": "cve",
+      "value": "CVE-2024-9474",
+      "page_number": 39,
+      "source": "pdf_text",
+      "context": "...-0012, CVE- 2025-0108) were chained with a privilege-escalation flaw (CVE- 2024-9474) and an authenticated file-read vulnerability (CVE-2025- 0111) to obt...",
+      "confidence": "high"
+    },
+    {
+      "type": "cve",
+      "value": "CVE-2025-0111",
+      "page_number": 39,
+      "source": "pdf_text",
+      "context": "...n flaw (CVE- 2024-9474) and an authenticated file-read vulnerability (CVE-2025- 0111) to obtain root privileges, modify configurations, and access sensit...",
+      "confidence": "high"
+    },
+    {
+      "type": "cve",
+      "value": "CVE-2024-3400",
+      "page_number": 39,
+      "source": "pdf_text",
+      "context": "...access sensitive data. The zero-day vulnerability in GlobalProtect (CVE-2024- 3400) was exploited to facilitate remote shell establishment and lateral...",
+      "confidence": "high"
+    },
+    {
+      "type": "cve",
+      "value": "CVE-2025-20333",
+      "page_number": 39,
+      "source": "pdf_text",
+      "context": "...al movement within internal networks. 4. \u0007Cisco ASA and Firepower (CVE-2025-20333, CVE-2025-20362) Zero-day and N-day vulnerabilities exploited by Arca...",
+      "confidence": "high"
+    },
+    {
+      "type": "cve",
+      "value": "CVE-2025-20362",
+      "page_number": 39,
+      "source": "pdf_text",
+      "context": "...hin internal networks. 4. \u0007Cisco ASA and Firepower (CVE-2025-20333, CVE-2025-20362) Zero-day and N-day vulnerabilities exploited by ArcaneDoor were dis...",
+      "confidence": "high"
+    },
+    {
+      "type": "cve",
+      "value": "CVE-2024-5806",
+      "page_number": 40,
+      "source": "pdf_text",
+      "context": "...manipulating the Autorun directory configuration. MOVEit Transfer’s CVE-2024-5806, a SFTP authentication flaw, also allowed authentication bypass. As...",
+      "confidence": "high"
+    },
+    {
+      "type": "cve",
+      "value": "CVE-2025-534690",
+      "page_number": 40,
+      "source": "pdf_text",
+      "context": "...Traitor. Other Threat Trend – Vulnerabilities Top 10 6. Sitecore RCE (CVE-2025-534690) The ViewState deserialization vulnerability in Sitecore (CVE- 2025-5...",
+      "confidence": "high"
+    },
+    {
+      "type": "cve",
+      "value": "CVE-2024-4947",
+      "page_number": 40,
+      "source": "pdf_text",
+      "context": "...iguration files and secret keys. 7. \u0007Web Browser Zero-Day (Chrome: CVE-2024-4947, Firefox CVE-2024-9680) Zero-day vulnerabilities in web browsers have...",
+      "confidence": "high"
+    },
+    {
+      "type": "cve",
+      "value": "CVE-2024-9680",
+      "page_number": 40,
+      "source": "pdf_text",
+      "context": "...cret keys. 7. \u0007Web Browser Zero-Day (Chrome: CVE-2024-4947, Firefox CVE-2024-9680) Zero-day vulnerabilities in web browsers have been exploited in rea...",
+      "confidence": "high"
+    },
+    {
+      "type": "cve",
+      "value": "CVE-2025-38352",
+      "page_number": 41,
+      "source": "pdf_text",
+      "context": "...t Landscape & 2026 Outlook 8. \u0007Android Privilege Escalation (Android CVE-2025-38352) Threat actors have exploited the Android vulnerability (CVE- 2025-38...",
+      "confidence": "high"
+    },
+    {
+      "type": "cve",
+      "value": "CVE-2025-8088",
+      "page_number": 41,
+      "source": "pdf_text",
+      "context": "...ulnerabilities Top 10 9. \u0007File Compression Software (CVE-2025-0411, CVE-2025-8088) Attackers are increasingly exploiting vulnerabilities in compression...",
+      "confidence": "high"
+    },
+    {
+      "type": "cve",
+      "value": "CVE-2025-6128",
+      "page_number": 41,
+      "source": "pdf_text",
+      "context": "...anizations. WinRAR was found to contain path search vulnerabilities (CVE- 2025-6128, CVE-2025-8088). In particular, RomCom has exploited CVE-2025-8088 i...",
+      "confidence": "high"
+    },
+    {
+      "type": "cve",
+      "value": "CVE-2024-43093",
+      "page_number": 43,
+      "source": "pdf_text",
+      "context": "...overlays to steal sensitive data such as MFA codes. Another case is CVE-2024-43093, an elevation-of-privilege vulnerability that exploits “Contacts Dir...",
+      "confidence": "high"
+    },
+    {
+      "type": "email",
+      "value": "global.sales@ahnlab.com",
+      "page_number": 54,
+      "source": "pdf_text",
+      "context": "...rea Tel: +82-31-722-8000 | Fax: +82-31-722-8901 | Business Inquiries: global.sales@ahnlab.com Website: https://www.ahnlab.com/en | LinkedIn: www.linkedIn.com/compa...",
+      "confidence": "medium"
+    },
+    {
+      "type": "url",
+      "value": "https://www.ahnlab.com/en",
+      "page_number": 54,
+      "source": "pdf_text",
+      "context": "...82-31-722-8901 | Business Inquiries: global.sales@ahnlab.com Website: https://www.ahnlab.com/en | LinkedIn: www.linkedIn.com/company/ahnlab-inc. | YouTube: https://w...",
+      "confidence": "high"
+    },
+    {
+      "type": "domain",
+      "value": "www.linkedin",
+      "page_number": 54,
+      "source": "pdf_text",
+      "context": "...lobal.sales@ahnlab.com Website: https://www.ahnlab.com/en | LinkedIn: www.linkedIn.com/company/ahnlab-inc. | YouTube: https://www.youtube.com/@AhnLabGlo...",
+      "confidence": "medium"
+    },
+    {
+      "type": "url",
+      "value": "https://www.youtube.com/@AhnLabGlobal",
+      "page_number": 54,
+      "source": "pdf_text",
+      "context": "...ab.com/en | LinkedIn: www.linkedIn.com/company/ahnlab-inc. | YouTube: https://www.youtube.com/@AhnLabGlobal © AhnLab, Inc. All rights reserved.",
+      "confidence": "high"
+    }
+  ],
+  "processing_time_seconds": 0.587
+}

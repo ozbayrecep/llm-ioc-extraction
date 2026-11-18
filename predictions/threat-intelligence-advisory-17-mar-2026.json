@@ -1,0 +1,55 @@
+{
+  "filename": "threat-intelligence-advisory-17-mar-2026.pdf",
+  "total_chunks": 7,
+  "iocs": [
+    {
+      "type": "url",
+      "value": "https://falconfeeds.io/blogs/handala-redwanted-platform-the-convergence-of-doxxing-psychological-warfare-and-kinetic-threat-facilitation",
+      "context": "Source - https://falconfeeds.io/blogs/handala-redwanted-platform-the-convergence-of-doxxing-psychological-warfare-and-kinetic-threat-facilitation",
+      "confidence": "medium"
+    },
+    {
+      "type": "url",
+      "value": "https://www.security.com/threat-intelligence/iran-cyber-threat-activity-us",
+      "context": "Source - https://www.security.com/threat-intelligence/iran-cyber-threat-activity-us",
+      "confidence": "medium"
+    },
+    {
+      "type": "url",
+      "value": "https://blog.talosintelligence.com/uat-9244/",
+      "context": "Source - https://blog.talosintelligence.com/uat-9244/",
+      "confidence": "medium"
+    },
+    {
+      "type": "url",
+      "value": "https://www.cloudsek.com/blog/redalert-trojan-campaign-fake-emergency-alert-app-spread-via-sms-spoofing-israeli-home-front-command",
+      "context": "Source - https://www.cloudsek.com/blog/redalert-trojan-campaign-fake-emergency-alert-app-spread-via-sms-spoofing-israeli-home-front-command",
+      "confidence": "medium"
+    },
+    {
+      "type": "cve",
+      "value": "CVE-2025-7544",
+      "context": "Security researchers have identified active exploitation of CVE-2025-7544 in Tenda AC1206 routers and CVE-2025-68613 in the n8n workflow automation platform as part of a Mirai-derived Zerobot campaign.",
+      "confidence": "high"
+    },
+    {
+      "type": "cve",
+      "value": "CVE-2025-68613",
+      "context": "Security researchers have identified active exploitation of CVE-2025-7544 in Tenda AC1206 routers and CVE-2025-68613 in the n8n workflow automation platform as part of a Mirai-derived Zerobot campaign.",
+      "confidence": "high"
+    },
+    {
+      "type": "url",
+      "value": "https://www.akamai.com/blog/security-research/zerobot-malware-targets-n8n-automation-platform",
+      "context": "Source - https://www.akamai.com/blog/security-research/zerobot-malware-targets-n8n-automation-platform",
+      "confidence": "medium"
+    },
+    {
+      "type": "url",
+      "value": "https://securityonline.info/massive-sonicwall-reconnaissance-campaign-signals-imminent-ransomware-strikes/",
+      "context": "Source - https://securityonline.info/massive-sonicwall-reconnaissance-campaign-signals-imminent-ransomware-strikes/",
+      "confidence": "medium"
+    }
+  ],
+  "processing_time_seconds": 38.482
+}

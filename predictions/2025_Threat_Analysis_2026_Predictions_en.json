@@ -1,0 +1,205 @@
+{
+  "filename": "2025_Threat_Analysis_2026_Predictions_en.pdf",
+  "total_chunks": 20,
+  "iocs": [
+    {
+      "type": "cve",
+      "value": "CVE-2023-46805",
+      "context": "They exploited vulnerabilities in Ivanti VPN(CVE-2023-46805, CVE-2024-21887)",
+      "confidence": "high"
+    },
+    {
+      "type": "cve",
+      "value": "CVE-2024-21887",
+      "context": "They exploited vulnerabilities in Ivanti VPN(CVE-2023-46805, CVE-2024-21887)",
+      "confidence": "high"
+    },
+    {
+      "type": "cve",
+      "value": "CVE-2023-48788",
+      "context": "Fortinet EMS(CVE-2023-48788)",
+      "confidence": "high"
+    },
+    {
+      "type": "cve",
+      "value": "CVE-2022-3236",
+      "context": "Sophos Firewall(CVE-2022-3236)",
+      "confidence": "high"
+    },
+    {
+      "type": "cve",
+      "value": "CVE-2023-28461",
+      "context": "Zero-day vulnerabilities in SSL VPN and file storage services (CVE-2023-28461, CVE-2023-27997) were exploited to breach systems",
+      "confidence": "high"
+    },
+    {
+      "type": "cve",
+      "value": "CVE-2023-27997",
+      "context": "Zero-day vulnerabilities in SSL VPN and file storage services (CVE-2023-28461, CVE-2023-27997) were exploited to breach systems",
+      "confidence": "high"
+    },
+    {
+      "type": "cve",
+      "value": "CVE-2018-0171",
+      "context": "They conducted initial access by exploiting known vulnerabilities in exposed servers and network appliances (e.g., CVE-2018-0171, CVE-2023-20198)",
+      "confidence": "high"
+    },
+    {
+      "type": "cve",
+      "value": "CVE-2023-20198",
+      "context": "They conducted initial access by exploiting known vulnerabilities in exposed servers and network appliances (e.g., CVE-2018-0171, CVE-2023-20198)",
+      "confidence": "high"
+    },
+    {
+      "type": "cve",
+      "value": "CVE-2025-3928",
+      "context": "In May 2025, they exploited a zero-day (CVE-2025-3928) in the Commvault Metallic SaaS platform to breach Microsoft 365.",
+      "confidence": "high"
+    },
+    {
+      "type": "cve",
+      "value": "CVE-2023-38831",
+      "context": "they conducted email phishing and exploitation of CVE-2023-38831, CVE-2023-23397, and email server vulnerabilities in Outlook, Roundcube, and Zimbra.",
+      "confidence": "high"
+    },
+    {
+      "type": "cve",
+      "value": "CVE-2023-23397",
+      "context": "they conducted email phishing and exploitation of CVE-2023-38831, CVE-2023-23397, and email server vulnerabilities in Outlook, Roundcube, and Zimbra.",
+      "confidence": "high"
+    },
+    {
+      "type": "cve",
+      "value": "CVE-2024-40766",
+      "context": "Its most notable campaign activity started in July, launching global attacks on SonicWall SSL VPN devices by exploiting CVE-2024-40766.",
+      "confidence": "high"
+    },
+    {
+      "type": "cve",
+      "value": "CVE-2024-50623",
+      "context": "CLOP dramatically returned in Q1 2025, exploiting two Cleo MFT zero-days (CVE-2024-50623, CVE-2024-55956).",
+      "confidence": "high"
+    },
+    {
+      "type": "cve",
+      "value": "CVE-2024-55956",
+      "context": "CLOP dramatically returned in Q1 2025, exploiting two Cleo MFT zero-days (CVE-2024-50623, CVE-2024-55956).",
+      "confidence": "high"
+    },
+    {
+      "type": "cve",
+      "value": "CVE-2025-0411",
+      "context": "They manipulate LNK file structures and exploit the 7-ZIP vulnerability (CVE-2025-0411) to remove MoTW, allowing malicious files to run without alerts.",
+      "confidence": "high"
+    },
+    {
+      "type": "cve",
+      "value": "CVE-2025-2630",
+      "context": "It has been observed in ShadowPad ransomware campaigns and the exploitation of the vulnerability in NI LabVIEW (CVE-2025-2630).",
+      "confidence": "high"
+    },
+    {
+      "type": "cve",
+      "value": "CVE-2025-22457",
+      "context": "UNC5221, an APT group, exploited an overflow–based remote code execution vulnerability disclosed in April 2025 (CVE-2025-22457).",
+      "confidence": "high"
+    },
+    {
+      "type": "cve",
+      "value": "CVE-2025-24472",
+      "context": "In early 2025, an authentication bypass vulnerability in FortiOS and FortiProxy (CVE-2025-24472) was disclosed, allowing attackers to obtain super-admin privileges and full control over targeted networks.",
+      "confidence": "high"
+    },
+    {
+      "type": "cve",
+      "value": "CVE-2024-0012",
+      "context": "Palo Alto Networks PAN-OS vulnerabilities (CVE-2024-0012, CVE-2025-0108) were chained with a privilege-escalation flaw (CVE-2024-9474)",
+      "confidence": "high"
+    },
+    {
+      "type": "cve",
+      "value": "CVE-2025-0108",
+      "context": "Palo Alto Networks PAN-OS vulnerabilities (CVE-2024-0012, CVE-2025-0108) were chained with a privilege-escalation flaw",
+      "confidence": "high"
+    },
+    {
+      "type": "cve",
+      "value": "CVE-2024-9474",
+      "context": "were chained with a privilege-escalation flaw (CVE-2024-9474) and an authenticated file-read vulnerability (CVE-2025-0111)",
+      "confidence": "high"
+    },
+    {
+      "type": "cve",
+      "value": "CVE-2025-0111",
+      "context": "and an authenticated file-read vulnerability (CVE-2025-0111) to obtain root privileges, modify configurations, and access sensitive data.",
+      "confidence": "high"
+    },
+    {
+      "type": "cve",
+      "value": "CVE-2024-3400",
+      "context": "The zero-day vulnerability in GlobalProtect (CVE-2024-3400) was exploited to facilitate remote shell establishment and lateral movement within internal networks.",
+      "confidence": "high"
+    },
+    {
+      "type": "cve",
+      "value": "CVE-2025-20333",
+      "context": "CVE-2025-20333 enables remote code execution through a VPN web server flaw, while CVE-2025-20362 allows invalid access to restricted URLs.",
+      "confidence": "high"
+    },
+    {
+      "type": "cve",
+      "value": "CVE-2025-20362",
+      "context": "CVE-2025-20333 enables remote code execution through a VPN web server flaw, while CVE-2025-20362 allows invalid access to restricted URLs.",
+      "confidence": "high"
+    },
+    {
+      "type": "cve",
+      "value": "CVE-2024-5806",
+      "context": "MOVEit Transfer's CVE-2024-5806, a SFTP authentication flaw, also allowed authentication bypass.",
+      "confidence": "high"
+    },
+    {
+      "type": "cve",
+      "value": "CVE-2025-534690",
+      "context": "The ViewState deserialization vulnerability in Sitecore (CVE-2025-534690) enables remote code execution without prior authentication.",
+      "confidence": "high"
+    },
+    {
+      "type": "cve",
+      "value": "CVE-2024-4947",
+      "context": "The Chrome V8 engine vulnerability (CVE-2024-4947) enables code execution by visiting a crafted webpage. Lazarus-affiliated threat actors have exploited it in campaigns targeting the financial sector.",
+      "confidence": "high"
+    },
+    {
+      "type": "cve",
+      "value": "CVE-2024-9680",
+      "context": "RomCom, the Russian APT group, exploited Firefox's use-after-free vulnerability (CVE-2024-9680) to deploy backdoors during espionage campaigns across Europe and North America.",
+      "confidence": "high"
+    },
+    {
+      "type": "cve",
+      "value": "CVE-2025-38352",
+      "context": "Threat actors have exploited the Android vulnerability (CVE-2025-38352) for local privilege escalation, enabling malicious apps to expand their device permissions.",
+      "confidence": "high"
+    },
+    {
+      "type": "cve",
+      "value": "CVE-2025-6128",
+      "context": "WinRAR was found to contain path search vulnerabilities (CVE-2025-6128, CVE-2025-8088).",
+      "confidence": "high"
+    },
+    {
+      "type": "cve",
+      "value": "CVE-2025-8088",
+      "context": "RomCom has exploited CVE-2025-8088 in attacks targeting logistics, manufacturing, financial, and defense companies across Europe and Canada.",
+      "confidence": "high"
+    },
+    {
+      "type": "cve",
+      "value": "CVE-2024-43093",
+      "context": "CVE-2024-43093, an elevation-of-privilege vulnerability that exploits 'Contacts Directory' to automatically launch apps without user interaction.",
+      "confidence": "high"
+    }
+  ],
+  "processing_time_seconds": 60.803
+}

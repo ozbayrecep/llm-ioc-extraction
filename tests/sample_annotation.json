@@ -1,0 +1,12 @@
+{
+  "filename": "demo_sample.txt",
+  "iocs": [
+    {"type": "ipv4", "value": "185.220.101.45"},
+    {"type": "domain", "value": "cdn-update.badsite.com"},
+    {"type": "email", "value": "billing@invoice-secure.net"},
+    {"type": "url", "value": "https://files.badsite.com/q1/report_2024.exe"},
+    {"type": "hash", "value": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"},
+    {"type": "cve", "value": "CVE-2023-23397"},
+    {"type": "registry", "value": "HKCU\\Software\\Microsoft\\Windows\\CurrentVersion\\Run\\Updater"}
+  ]
+}

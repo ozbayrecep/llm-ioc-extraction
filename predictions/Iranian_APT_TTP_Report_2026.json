@@ -1,0 +1,169 @@
+{
+  "filename": "Iranian_APT_TTP_Report_2026.pdf",
+  "total_chunks": 10,
+  "iocs": [
+    {
+      "type": "cve",
+      "value": "CVE-2024-30088",
+      "context": "CVE-2024-30088 Exploitation — Windows Kernel TOCTOU race condition (CVSS 7.0) exploited to gain SYSTEM privileges; deployed STEALHOOK backdoor via Microsoft Exchange servers against UAE and Gulf governments.",
+      "confidence": "high"
+    },
+    {
+      "type": "cve",
+      "value": "CVE-2017-11882",
+      "context": "Malicious Office docs exploiting CVE-2017-11882; CVE-2017-11882 — Microsoft Office Equation Editor memory corruption RCE",
+      "confidence": "high"
+    },
+    {
+      "type": "cve",
+      "value": "CVE-2019-0604",
+      "context": "CVE-2019-0604 — Microsoft SharePoint RCE",
+      "confidence": "high"
+    },
+    {
+      "type": "cve",
+      "value": "CVE-2020-0688",
+      "context": "CVE-2020-0688 — Microsoft Exchange Server EoP",
+      "confidence": "high"
+    },
+    {
+      "type": "cve",
+      "value": "CVE-2021-26855",
+      "context": "CVE-2021-26855 — Microsoft Exchange Server SSRF (ProxyLogon) — part of web shell deployment chain",
+      "confidence": "high"
+    },
+    {
+      "type": "cve",
+      "value": "CVE-2024-55591",
+      "context": "Fortinet Mass Exploitation — CVE-2024-55591 (CVSS 9.8), CVE-2024-23113 (CVSS 9.8), CVE-2022-42475 for edge device RCE",
+      "confidence": "high"
+    },
+    {
+      "type": "cve",
+      "value": "CVE-2024-23113",
+      "context": "Fortinet Mass Exploitation — CVE-2024-55591 (CVSS 9.8), CVE-2024-23113 (CVSS 9.8), CVE-2022-42475 for edge device RCE",
+      "confidence": "high"
+    },
+    {
+      "type": "cve",
+      "value": "CVE-2022-42475",
+      "context": "Fortinet Mass Exploitation — CVE-2024-55591 (CVSS 9.8), CVE-2024-23113 (CVSS 9.8), CVE-2022-42475 for edge device RCE",
+      "confidence": "high"
+    },
+    {
+      "type": "cve",
+      "value": "CVE-2025-9316",
+      "context": "N-able N-central Exploitation (2025) — CVE-2025-9316 mass exploitation against Managed Service Providers (MSPs)",
+      "confidence": "high"
+    },
+    {
+      "type": "cve",
+      "value": "CVE-2023-27350",
+      "context": "CVE-2023-27350 — PaperCut NG/MF unauthenticated RCE (CVSS 9.8) — exploited 2023",
+      "confidence": "high"
+    },
+    {
+      "type": "cve",
+      "value": "CVE-2020-1472",
+      "context": "CVE-2020-1472 — Zerologon, Windows Netlogon EoP to domain compromise (CVSS 10.0)",
+      "confidence": "high"
+    },
+    {
+      "type": "cve",
+      "value": "CVE-2017-11774",
+      "context": "CVE-2017-11774 — Microsoft Outlook home page property RCE (persistence mechanism)",
+      "confidence": "high"
+    },
+    {
+      "type": "cve",
+      "value": "CVE-2018-20250",
+      "context": "CVE-2018-20250 — WinRAR ACE archive code execution",
+      "confidence": "high"
+    },
+    {
+      "type": "registry",
+      "value": "HKCU\\Software\\Microsoft\\Windows\\CurrentVersion\\Run\\SharePoint.exe",
+      "context": "Persists via Run registry key as 'SharePoint.exe'. C2 hosted on attacker-controlled Azure subscriptions to blend with legitimate Microsoft traffic.",
+      "confidence": "high"
+    },
+    {
+      "type": "cve",
+      "value": "CVE-2019-11510",
+      "context": "CVE-2019-11510 — Pulse Connect Secure arbitrary file read, pre-auth credential theft (CVSS 10.0)",
+      "confidence": "high"
+    },
+    {
+      "type": "cve",
+      "value": "CVE-2019-19781",
+      "context": "CVE-2019-19781 — Citrix NetScaler ADC/Gateway path traversal to RCE (CVSS 9.8)",
+      "confidence": "high"
+    },
+    {
+      "type": "cve",
+      "value": "CVE-2020-5902",
+      "context": "CVE-2020-5902 — F5 BIG-IP TMUI RCE (CVSS 9.8)",
+      "confidence": "high"
+    },
+    {
+      "type": "cve",
+      "value": "CVE-2022-1388",
+      "context": "CVE-2022-1388 — F5 BIG-IP iControl REST API authentication bypass to RCE (CVSS 9.8)",
+      "confidence": "high"
+    },
+    {
+      "type": "cve",
+      "value": "CVE-2023-3519",
+      "context": "CVE-2023-3519 — Citrix NetScaler ADC/Gateway unauthenticated RCE (CVSS 9.8)",
+      "confidence": "high"
+    },
+    {
+      "type": "cve",
+      "value": "CVE-2024-21887",
+      "context": "CVE-2024-21887 — Ivanti Connect Secure command injection (CVSS 9.1); paired with CVE-2024-21893 (SSRF, CVSS 8.2)",
+      "confidence": "high"
+    },
+    {
+      "type": "cve",
+      "value": "CVE-2024-21893",
+      "context": "paired with CVE-2024-21893 (SSRF, CVSS 8.2)",
+      "confidence": "high"
+    },
+    {
+      "type": "cve",
+      "value": "CVE-2024-3400",
+      "context": "CVE-2024-3400 — Palo Alto PAN-OS GlobalProtect OS command injection (CVSS 10.0)",
+      "confidence": "high"
+    },
+    {
+      "type": "cve",
+      "value": "CVE-2023-30799",
+      "context": "CVE-2023-30799 MikroTik RouterOS Priv Esc (auth req'd) 9.1 Multiple (C2 relay)",
+      "confidence": "high"
+    },
+    {
+      "type": "cve",
+      "value": "CVE-2022-40684",
+      "context": "CVE-2022-40684 Fortinet FortiOS/FGT/FSM Auth Bypass 9.8 Multiple Yes",
+      "confidence": "high"
+    },
+    {
+      "type": "cve",
+      "value": "CVE-2021-44228",
+      "context": "CVE-2021-44228 Apache Log4j (Log4Shell) RCE via JNDI Injection 10.0 IRGC-Affiliated Yes",
+      "confidence": "high"
+    },
+    {
+      "type": "cve",
+      "value": "CVE-2021-34473",
+      "context": "CVE-2021-34473 listed in the weaponized CVE inventory table",
+      "confidence": "high"
+    },
+    {
+      "type": "cve",
+      "value": "CVE-2021-36260",
+      "context": "HIKVISION IP Cameras Default Creds, CVE-2021-36260 CyberAv3ngers MEDIUM",
+      "confidence": "high"
+    }
+  ],
+  "processing_time_seconds": 79.109
+}
